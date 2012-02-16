@@ -1,6 +1,6 @@
 Implementation of XDI messaging, including message envelopes, messages, and operations.
 
-### Example use
+### Example Use
 
 	import java.io.FileReader;
 	
