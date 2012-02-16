@@ -14,6 +14,7 @@ Welcome to the XDI² Wiki.
 Just run
     mvn clean install
 
+To build all components.
 
 ## How to run the XDI web tools
     cd webtools
