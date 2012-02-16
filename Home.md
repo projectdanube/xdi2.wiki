@@ -1,4 +1,8 @@
 Welcome to the XDI² Wiki.
+	
+[XDI²](http://github.com/peacekeeper/xdi2) is a general purpose XDI library for Java, supporting both a traditional client/server model and distributed peer-to-peer data exchange.
+
+It is the basis for [Project Danube](http://www.projectdanube.org/).
 
 ## Components
 
