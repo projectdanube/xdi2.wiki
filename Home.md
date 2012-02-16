@@ -1,6 +1,6 @@
 Welcome to the XDI² Wiki.
 
-# Components
+## Components
 
 * [[xdi2-core]]
 * [[xdi2-messaging]]
@@ -9,13 +9,13 @@ Welcome to the XDI² Wiki.
 * [[xdi2-webtools]]
 * [[xdi2-p2p]]
 
-# How to build
+## How to build
 
 Just run
     mvn clean install.
 
 
-# How to run the XDI web tools
+## How to run the XDI web tools
     cd webtools
     mvn jetty:run
 
@@ -23,7 +23,7 @@ Then go to
     http://localhost:8080/
 
 
-# How to run the standalone XDI server
+## How to run the standalone XDI server
 
     cd server
     mvn jetty:run
@@ -34,7 +34,7 @@ http://localhost:8080/xdi/bdb-graph/
 http://localhost:8080/xdi/file-graph/
 
 
-# Try it
+## Try it
 
 A sample deployment is available at
 http://xdi2.projectdanube.org/
