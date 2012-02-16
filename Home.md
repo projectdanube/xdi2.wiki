@@ -4,6 +4,8 @@ Welcome to the XDI² Wiki.
 
 It is the basis for [Project Danube](http://www.projectdanube.org/).
 
+A sample deployment is available at [[http://xdi2.projectdanube.org]].
+
 ### Components
 
 * [[xdi2-core]]
@@ -41,9 +43,3 @@ Then XDI endpoints are available at:
     http://localhost:8080/xdi/mem-graph/
     http://localhost:8080/xdi/bdb-graph/
     http://localhost:8080/xdi/file-graph/
-
-### Try it
-
-A sample deployment is available at
-
-[[http://xdi2.projectdanube.org]]
