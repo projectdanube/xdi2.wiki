@@ -12,6 +12,7 @@ Welcome to the XDI² Wiki.
 ## How to build
 
 Just run
+
      mvn clean install
 
 To build all components.
