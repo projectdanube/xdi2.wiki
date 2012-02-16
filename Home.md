@@ -12,7 +12,7 @@ Welcome to the XDI² Wiki.
 ## How to build
 
 Just run
-    mvn clean install.
+> mvn clean install.
 
 
 ## How to run the XDI web tools
