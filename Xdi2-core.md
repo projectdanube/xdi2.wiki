@@ -3,9 +3,9 @@ Basic implementation of the graph model.
 Interfaces relation to the graph model:
 
     xdi2.core.Graph: XDI graph interface
-    xdi2.core.ContextNode: XDI graph interface
-    xdi2.core.Relation: XDI graph interface
-    xdi2.core.Literal: XDI graph interface
+    xdi2.core.ContextNode: XDI context node interface
+    xdi2.core.Relation: XDI relation interface
+    xdi2.core.Literal: XDI literal interface
 
 Store implementations:
 
