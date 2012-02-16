@@ -1,3 +1,40 @@
-Welcome to the xdi2 wiki!
+Welcome to the XDI² Wiki.
 
-Take a look at [[Building]] or [[Components]].
+# Components
+
+* [[xdi2-core]]
+* [[xdi2-messaging]]
+* [[xdi2-client]]
+* [[xdi2-server]]
+* [[xdi2-webtools]]
+* [[xdi2-p2p]]
+
+# How to build
+
+Just run
+    mvn clean install.
+
+
+# How to run the XDI web tools
+    cd webtools
+    mvn jetty:run
+
+Then go to
+    http://localhost:8080/
+
+
+# How to run the standalone XDI server
+
+    cd server
+    mvn jetty:run
+
+Then XDI endpoints are available at:
+http://localhost:8080/xdi/mem-graph/
+http://localhost:8080/xdi/bdb-graph/
+http://localhost:8080/xdi/file-graph/
+
+
+# Try it
+
+A sample deployment is available at
+http://xdi2.projectdanube.org/
