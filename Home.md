@@ -46,4 +46,4 @@ Then XDI endpoints are available at:
 
 A sample deployment is available at
 
-    http://xdi2.projectdanube.org/
+[[http://xdi2.projectdanube.org]]
