@@ -4,7 +4,7 @@ Welcome to the XDI² Wiki.
 
 It is the basis for [Project Danube](http://www.projectdanube.org/).
 
-## Components
+### Components
 
 * [[xdi2-core]]
 * [[xdi2-messaging]]
@@ -13,7 +13,7 @@ It is the basis for [Project Danube](http://www.projectdanube.org/).
 * [[xdi2-webtools]]
 * [[xdi2-p2p]]
 
-## How to build
+### How to build
 
 Just run
 
@@ -21,7 +21,7 @@ Just run
 
 To build all components.
 
-## How to run the XDI web tools
+### How to run the XDI web tools
 
     cd webtools
     mvn jetty:run
@@ -31,7 +31,7 @@ Then go to
     http://localhost:8080/
 
 
-## How to run the standalone XDI server
+### How to run the standalone XDI server
 
     cd server
     mvn jetty:run
@@ -42,7 +42,7 @@ Then XDI endpoints are available at:
     http://localhost:8080/xdi/bdb-graph/
     http://localhost:8080/xdi/file-graph/
 
-## Try it
+### Try it
 
 A sample deployment is available at
 
