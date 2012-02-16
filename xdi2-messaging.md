@@ -1,6 +1,7 @@
 Implementation of XDI messaging, including message envelopes, messages, and operations.
 
 Example use:
+
 	import java.io.FileReader;
 	
 	import xdi2.core.Graph;
