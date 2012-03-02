@@ -16,3 +16,5 @@ The XDI server can be configured with the file WEB-INF/applicationContext.xml, e
 	</bean>
 
 	</beans>
+
+The above configuration file sets up an XDI endpoint backed by an in-memory store at path /mem-graph
