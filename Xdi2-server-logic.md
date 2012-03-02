@@ -1,0 +1,1 @@
+The XDI endpoint logic behind an [[XDI server]].
