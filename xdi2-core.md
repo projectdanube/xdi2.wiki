@@ -52,3 +52,26 @@ Other functionality:
 			XDIWriterRegistry.forFormat("STATEMENTS").write(graph, System.out, null);
 		}
 	}
+
+
+### Output
+
+
+	Serialization in XDI/JSON: 
+	
+	{
+	"()/()": [
+	   "=markus"
+	],
+	"=markus/()": [
+	   "+email",
+	   "+name"
+	],
+	"=markus+email/!" : [ "markus.sabadello@gmail.com" ],
+	"=markus+name/!" : [ "Markus Sabadello" ]
+	}
+
+	Serialization in XDI statements:
+
+	=markus+email/!/(data:,markus.sabadello@gmail.com)
+	=markus+name/!/(data:;base64,TWFya3VzIFNhYmFkZWxsbw==)
