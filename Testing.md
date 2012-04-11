@@ -1,5 +1,7 @@
 XDI² contains tests for basic testing of low-level functionality.
 
+Besides the programmatic tests, XDI² also contains the [[xdi2-webtools]] component, which sets up XDI endpoints as well as several web-based tools that can be used to test XDI manually.
+
 ***
 
 For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/core/src/test/java/xdi2/messaging/tests]] for the code):
@@ -23,13 +25,13 @@ The cycle is repeated for all XDI base graphs, and for all back-end store implem
 
 ***
 
-For [[xdi2-client]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/client/src/test/java/xdi2/messaging/tests]] for the code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/client/src/test/resources/xdi2/messaging/tests]] for the test resources):
+For [[xdi2-client]]:
 
 * Testing mechanism is TBD
 
 
 ***
 
-For [[xdi2-server]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/server/src/test/java/xdi2/messaging/tests]] for the code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/server/src/test/resources/xdi2/messaging/tests]] for the test resources):
+For [[xdi2-server]]:
 
 * Testing mechanism is TBD
