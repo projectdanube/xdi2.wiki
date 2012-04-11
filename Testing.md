@@ -20,3 +20,16 @@ Testing of XDI messaging is done in a cycle consisting of 4 steps:
 1. An arbitrary number of XDI **$get** messages are applied to the base graph. Each one of the message is expected to return an empty graph.
 
 The cycle is repeated for all XDI base graphs, and for all back-end store implementations (in-memory, BDB, etc.)
+
+***
+
+For [[xdi2-client]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/client/src/test/java/xdi2/messaging/tests]] for the code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/client/src/test/resources/xdi2/messaging/tests]] for the test resources):
+
+* Testing mechanism is TBD
+
+
+***
+
+For [[xdi2-server]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/server/src/test/java/xdi2/messaging/tests]] for the code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/server/src/test/resources/xdi2/messaging/tests]] for the test resources):
+
+* Testing mechanism is TBD
