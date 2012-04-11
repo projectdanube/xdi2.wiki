@@ -36,7 +36,7 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
 			MessageContainer messageContainer = messageEnvelope.getMessageContainer(new XRI3Segment("=sender"), true);
 			Message message = messageContainer.createMessage();
-			message.createGetOperation(messageEnvelope.getGraph().getRootContextNode());
+			message.createGetOperation(messageEnvelope.getGraph().getRootContextNode().getXri());
 	
 			// execute the message
 			
