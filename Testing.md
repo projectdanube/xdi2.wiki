@@ -2,7 +2,7 @@ XDI² contains tests for basic testing of low-level functionality.
 
 ***
 
-For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/core/src/test/java/xdi2/messaging/tests]] for the code):
+For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/core/src/test/java/xdi2/core/tests]] for the test code):
 
 * Tests for all low-level graph operations on all back-end store implementations (in-memory, BDB, etc.)
 * Tests to read and write XDI graphs in all supported formats
@@ -10,7 +10,7 @@ For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/co
 
 ***
 
-For [[xdi2-messaging]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/messaging/src/test/java/xdi2/messaging/tests]] for the code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/messaging/src/test/resources/xdi2/messaging/tests]] for the test resources):
+For [[xdi2-messaging]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/messaging/src/test/java/xdi2/messaging/tests]] for the test code, and [[here|https://github.com/peacekeeper/xdi2/tree/master/messaging/src/test/resources/xdi2/messaging/tests]] for the test resources):
 
 Testing of XDI messaging is done in a cycle consisting of 4 steps:
 
