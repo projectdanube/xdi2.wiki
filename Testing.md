@@ -2,7 +2,7 @@ XDI² contains tests for basic testing of low-level functionality.
 
 ***
 
-For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/core/src/test/java/xdi2/core/tests]] for the test code):
+For [[xdi2-core]] (see [[here|https://github.com/peacekeeper/xdi2/tree/master/core/src/test/java/xdi2/tests]] for the test code):
 
 * Tests for all low-level graph operations on all back-end store implementations (in-memory, BDB, etc.)
 * Tests to read and write XDI graphs in all supported formats
