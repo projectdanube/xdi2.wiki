@@ -1,1 +1,1 @@
-The XDI endpoint logic for the [[xdi2 server]] component.
+The XDI endpoint logic for the [[xdi2-server]] component.
