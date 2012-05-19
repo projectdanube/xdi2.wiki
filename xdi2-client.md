@@ -2,49 +2,77 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 
 ### Example Use
 
-	import java.io.FileReader;
+	import org.apache.log4j.Level;
+	import org.apache.log4j.LogManager;
 	
-	import xdi2.core.Graph;
-	import xdi2.core.impl.memory.MemoryGraphFactory;
-	import xdi2.core.io.XDIReader;
-	import xdi2.core.io.XDIReaderRegistry;
+	import xdi2.client.XDIClient;
+	import xdi2.client.http.XDIHttpClient;
+	import xdi2.core.Statement;
 	import xdi2.core.io.XDIWriter;
 	import xdi2.core.io.XDIWriterRegistry;
 	import xdi2.core.xri3.impl.XRI3Segment;
 	import xdi2.messaging.Message;
-	import xdi2.messaging.MessageContainer;
 	import xdi2.messaging.MessageEnvelope;
 	import xdi2.messaging.MessageResult;
-	import xdi2.messaging.target.impl.graph.GraphMessagingTarget;
 	
-	public class Test {
+	public class ClientTest {
+	
+		static XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
+	
+		static XDIClient client = new XDIHttpClient("http://localhost:8080/xdi/mem-graph");
+	
+		static void doAdd() throws Exception {
+	
+			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
+			Statement statement = messageEnvelope.getGraph().addStatement("=markus+name/!/(data:,Markus)");
+			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+			message.createAddOperation(statement.getSubject().getXri());
+	
+			client.send(messageEnvelope, null);
+		}
+	
+		static void doGet() throws Exception {
+	
+			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
+			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+			message.createGetOperation(new XRI3Segment("()"));
+	
+			MessageResult messageResult = MessageResult.newInstance();
+			client.send(messageEnvelope, messageResult);
+			writer.write(messageResult.getGraph(), System.out, null);
+		}
+	
+		static void doDel() throws Exception {
+	
+			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
+			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+			message.createDelOperation(new XRI3Segment("()"));
+	
+			client.send(messageEnvelope, null);
+		}
 	
 		public static void main(String[] args) throws Exception {
 	
-			XDIReader reader = XDIReaderRegistry.forFormat("XDI/JSON");
-			XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
+			LogManager.getLogger("xdi2").setLevel(Level.OFF);
 	
-			// load an XDI graph and create a messaging target
-			
-			Graph graph = MemoryGraphFactory.getInstance().openGraph();
-			reader.read(graph, new FileReader("test.json"), null);
-			GraphMessagingTarget graphMessagingTarget = new GraphMessagingTarget();
-			graphMessagingTarget.setGraph(graph);
-			
-			// create a message
-			
-			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
-			MessageContainer messageContainer = messageEnvelope.getMessageContainer(new XRI3Segment("=sender"), true);
-			Message message = messageContainer.createMessage();
-			message.createGetOperation(messageEnvelope.getGraph().getRootContextNode().getXri());
+			// run a $add message
 	
-			// execute the message
-			
-			MessageResult messageResult = MessageResult.newInstance();
-			graphMessagingTarget.execute(messageEnvelope, messageResult, null);
-			
-			// serialize the result
-			
-			writer.write(messageResult.getGraph(), System.out, null);
+			System.out.println("Running $add");
+			doAdd();
+	
+			// run a $get message
+	
+			System.out.println("Running $get");
+			doGet();
+	
+			// run a $del message
+	
+			System.out.println("Running $del");
+			doDel();
+	
+			// run a $get message
+	
+			System.out.println("Running $get");
+			doGet();
 		}
 	}
