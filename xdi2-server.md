@@ -1,5 +1,18 @@
 Implementation of an XDI server capable of responding to messages from XDI clients.
 
+### How to run the standalone XDI server
+
+    cd server
+    mvn jetty:run
+
+Then XDI endpoints are available at:
+
+    http://localhost:8080/xdi/mem-graph/
+    http://localhost:8080/xdi/bdb-graph/
+    http://localhost:8080/xdi/file-graph/
+
+### Server configuration
+
 An XDI server is backed by one or more XDI messaging targets, which in turn are typically backed by XDI graphs.
 
 The XDI server can be configured with the file WEB-INF/applicationContext.xml, e.g.:
