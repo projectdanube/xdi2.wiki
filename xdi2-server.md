@@ -5,7 +5,7 @@ Implementation of an XDI server capable of responding to messages from XDI clien
     cd server
     mvn jetty:run
 
-Then XDI endpoints are available at:
+Then (with default configuration) XDI endpoints are available at:
 
     http://localhost:8080/xdi/mem-graph/
     http://localhost:8080/xdi/bdb-graph/
