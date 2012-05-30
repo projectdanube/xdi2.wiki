@@ -7,7 +7,6 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 	
 	import xdi2.client.XDIClient;
 	import xdi2.client.http.XDIHttpClient;
-	import xdi2.core.Statement;
 	import xdi2.core.io.XDIWriter;
 	import xdi2.core.io.XDIWriterRegistry;
 	import xdi2.core.xri3.impl.XRI3Segment;
@@ -24,9 +23,8 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 		static void doAdd() throws Exception {
 	
 			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
-			Statement statement = messageEnvelope.getGraph().addStatement("=markus+name/!/(data:,Markus)");
 			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-			message.createAddOperation(statement.getSubject().getXri());
+			message.createAddOperation(new XRI3Segment("(=markus+name/!/(data:,Markus))"));
 	
 			client.send(messageEnvelope, null);
 		}
