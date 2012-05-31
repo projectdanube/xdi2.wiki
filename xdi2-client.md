@@ -1,5 +1,14 @@
 Implementation of an XDI client capable of sending messages to an XDI server.
 
+### How to include with Maven
+
+	<dependency>
+		<groupId>xdi2</groupId>
+		<artifactId>xdi2-client</artifactId>
+		<version>0.1-SNAPSHOT</version>
+		<scope>compile</scope>
+	</dependency>
+
 ### Example Use
 
 	import org.apache.log4j.Level;
