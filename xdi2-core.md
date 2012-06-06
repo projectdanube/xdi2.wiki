@@ -20,7 +20,7 @@ Other functionality:
 
 * **xdi2.core.xri3**: XRI 3.0 syntax parser
 * **xdi2.core.io**: (De-)serialization of XDI graphs
-* **xdi2.core.util**: Various XDI relation tools
+* **xdi2.core.util**: Various XDI related tools
 
 ### How to include with Maven
 
