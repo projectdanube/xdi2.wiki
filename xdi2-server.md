@@ -13,6 +13,37 @@ Then (with default configuration) XDI endpoints are available at:
 
 ### Server configuration
 
+The XDI server's WEB-INF/web.xml should look like this (the root path /xdi/ may be modified):
+
+	<?xml version="1.0" encoding="UTF-8"?>
+	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xmlns="http://java.sun.com/xml/ns/javaee" xmlns:web="http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+		xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
+		id="WebApp_ID" version="2.5">
+	
+		<display-name>xdi2-server</display-name>
+	
+		<!-- XDI SERVER -->
+	
+		<servlet>
+			<servlet-name>EndpointServlet</servlet-name>
+			<servlet-class>org.springframework.web.context.support.HttpRequestHandlerServlet</servlet-class>
+		</servlet>
+	
+		<servlet-mapping>
+			<servlet-name>EndpointServlet</servlet-name>
+			<url-pattern>/xdi/*</url-pattern>
+			<url-pattern>/xdi/</url-pattern>
+		</servlet-mapping>
+	
+		<!-- SPRING -->
+	
+		<listener>
+			<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
+		</listener>
+	
+	</web-app>
+
 An XDI server is backed by one or more XDI messaging targets, which in turn are typically backed by XDI graphs.
 
 The XDI server can be configured with the file WEB-INF/applicationContext.xml, e.g.:
