@@ -13,7 +13,7 @@ Then (with default configuration) XDI endpoints are available at:
 
 ### Server configuration
 
-The XDI server's WEB-INF/web.xml should look like this (the root path /xdi/ may be modified):
+The **WEB-INF/web.xml** file should look like this (the root path **/xdi/** may be modified):
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -46,7 +46,7 @@ The XDI server's WEB-INF/web.xml should look like this (the root path /xdi/ may 
 
 An XDI server is backed by one or more XDI messaging targets, which in turn are typically backed by XDI graphs.
 
-The XDI server can be configured with the file WEB-INF/applicationContext.xml, e.g.:
+The main configuration file of the XDI server is **WEB-INF/applicationContext.xml**:
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
@@ -67,4 +67,4 @@ The XDI server can be configured with the file WEB-INF/applicationContext.xml, e
 
 	</beans>
 
-The above configuration file sets up an XDI endpoint backed by an in-memory store at path /mem-graph
+The above configuration sets up an XDI endpoint backed by an in-memory store at path /xdi/mem-graph
