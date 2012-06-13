@@ -21,7 +21,7 @@ Send an XDI message like the following to an instance of this component.
     ()/()/=markus
     =markus/$is/=!91F2.8153.F600.AE24
 
-### Example use of xdi2-client XdiResolver
+### Example use of XdiResolver
 
 The [[xdi2-client]] component has a class called XdiResolver to facilitate talking to an instance of this XDI discovery proxy service.
 
