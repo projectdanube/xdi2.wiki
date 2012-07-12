@@ -4,7 +4,7 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 
 	<dependency>
 		<groupId>xdi2</groupId>
-		<artifactId>xdi2-messaging>/artifactId>
+		<artifactId>xdi2-messaging</artifactId>
 		<version>0.1-SNAPSHOT</version>
 		<scope>compile</scope>
 	</dependency>
