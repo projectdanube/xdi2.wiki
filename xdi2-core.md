@@ -44,7 +44,7 @@ Other functionality:
 	import xdi2.core.io.XDIWriterRegistry;
 	import xdi2.core.xri3.impl.XRI3SubSegment;
 	
-	public class SimpleGraphSample {
+	public class SimpleCoreSample {
 	
 	    public static void main(String[] args) throws Exception {
 	
