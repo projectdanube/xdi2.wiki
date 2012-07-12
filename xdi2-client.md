@@ -11,6 +11,10 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 
 ### Example Use
 
+This assumes that an XDI server is running at localhost:8080
+
+	package xdi2.samples;
+	
 	import org.apache.log4j.Level;
 	import org.apache.log4j.LogManager;
 	
@@ -23,63 +27,63 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 	import xdi2.messaging.MessageEnvelope;
 	import xdi2.messaging.MessageResult;
 	
-	public class ClientTest {
+	public class SimpleClientExample {
 	
-		static XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
+	    static XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
 	
-		static XDIClient client = new XDIHttpClient("http://localhost:8080/xdi/mem-graph");
+	    static XDIClient client = new XDIHttpClient("http://localhost:8080/xdi/mem-graph");
 	
-		static void doAdd() throws Exception {
+	    static void doAdd() throws Exception {
 	
-			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
-			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-			message.createAddOperation(new XRI3Segment("(=markus+name/!/(data:,Markus))"));
+	        MessageEnvelope messageEnvelope = new MessageEnvelope();
+	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+	        message.createAddOperation(new XRI3Segment("(=markus+name/!/(data:,Markus))"));
 	
-			client.send(messageEnvelope, null);
-		}
+	        client.send(messageEnvelope, null);
+	    }
 	
-		static void doGet() throws Exception {
+	    static void doGet() throws Exception {
 	
-			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
-			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-			message.createGetOperation(new XRI3Segment("()"));
+	        MessageEnvelope messageEnvelope = new MessageEnvelope();
+	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+	        message.createGetOperation(new XRI3Segment("()"));
 	
-			MessageResult messageResult = MessageResult.newInstance();
-			client.send(messageEnvelope, messageResult);
-			writer.write(messageResult.getGraph(), System.out, null);
-		}
+	        MessageResult messageResult = new MessageResult();
+	        client.send(messageEnvelope, messageResult);
+	        writer.write(messageResult.getGraph(), System.out, null);
+	    }
 	
-		static void doDel() throws Exception {
+	    static void doDel() throws Exception {
 	
-			MessageEnvelope messageEnvelope = MessageEnvelope.newInstance();
-			Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-			message.createDelOperation(new XRI3Segment("()"));
+	        MessageEnvelope messageEnvelope = new MessageEnvelope();
+	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
+	        message.createDelOperation(new XRI3Segment("()"));
 	
-			client.send(messageEnvelope, null);
-		}
+	        client.send(messageEnvelope, null);
+	    }
 	
-		public static void main(String[] args) throws Exception {
+	    public static void main(String[] args) throws Exception {
 	
-			LogManager.getLogger("xdi2").setLevel(Level.OFF);
+	        LogManager.getLogger("xdi2").setLevel(Level.OFF);
 	
-			// run a $add message
+	        // run a $add message
 	
-			System.out.println("Running $add");
-			doAdd();
+	        System.out.println("Running $add");
+	        doAdd();
 	
-			// run a $get message
+	        // run a $get message
 	
-			System.out.println("Running $get");
-			doGet();
+	        System.out.println("Running $get");
+	        doGet();
 	
-			// run a $del message
+	        // run a $del message
 	
-			System.out.println("Running $del");
-			doDel();
+	        System.out.println("Running $del");
+	        doDel();
 	
-			// run a $get message
+	        // run a $get message
 	
-			System.out.println("Running $get");
-			doGet();
-		}
+	        System.out.println("Running $get");
+	        doGet();
+	    }
 	}
