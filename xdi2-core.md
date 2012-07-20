@@ -35,7 +35,6 @@ Other functionality:
 
 ### Example Use
 
-
 	package xdi2.samples;
 	
 	import xdi2.core.ContextNode;
@@ -58,10 +57,10 @@ Other functionality:
 	        email.createLiteral("markus.sabadello@gmail.com");
 	
 	        System.out.println("Serialization in XDI/JSON: \n");
-	        XDIWriterRegistry.forFormat("XDI/JSON").write(graph, System.out, null);
+	        XDIWriterRegistry.forFormat("XDI/JSON", null).write(graph, System.out);
 	        System.out.println();
 	
 	        System.out.println("Serialization in XDI statements:\n");
-	        XDIWriterRegistry.forFormat("STATEMENTS").write(graph, System.out, null);
+	        XDIWriterRegistry.forFormat("XDI DISPLAY", null).write(graph, System.out);
 	    }
 	}
