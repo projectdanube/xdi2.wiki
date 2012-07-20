@@ -27,9 +27,9 @@ This assumes that an XDI server is running at localhost:8080
 	import xdi2.messaging.MessageEnvelope;
 	import xdi2.messaging.MessageResult;
 	
-	public class SimpleClientExample {
+	public class SimpleClientSample {
 	
-	    static XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
+	    static XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON", null);
 	
 	    static XDIClient client = new XDIHttpClient("http://localhost:8080/xdi/mem-graph");
 	
@@ -50,7 +50,7 @@ This assumes that an XDI server is running at localhost:8080
 	
 	        MessageResult messageResult = new MessageResult();
 	        client.send(messageEnvelope, messageResult);
-	        writer.write(messageResult.getGraph(), System.out, null);
+	        writer.write(messageResult.getGraph(), System.out);
 	    }
 	
 	    static void doDel() throws Exception {
