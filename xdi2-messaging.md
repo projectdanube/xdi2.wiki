@@ -13,8 +13,6 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 
 	package xdi2.samples;
 	
-	import java.io.FileReader;
-	
 	import xdi2.core.Graph;
 	import xdi2.core.impl.memory.MemoryGraphFactory;
 	import xdi2.core.io.XDIReader;
@@ -32,13 +30,13 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 	
 	    public static void main(String[] args) throws Exception {
 	
-	        XDIReader reader = XDIReaderRegistry.forFormat("XDI/JSON");
-	        XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON");
+	        XDIReader reader = XDIReaderRegistry.forFormat("XDI DISPLAY", null);
+	        XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON", null);
 	
 	        // load an XDI graph and create a messaging target
 	
 	        Graph graph = MemoryGraphFactory.getInstance().openGraph();
-	        reader.read(graph, new FileReader("test.json"), null);
+	        reader.read(graph, SimpleMessagingSample.class.getResourceAsStream("simple.xdi"));
 	        GraphMessagingTarget graphMessagingTarget = new GraphMessagingTarget();
 	        graphMessagingTarget.setGraph(graph);
 	
@@ -56,6 +54,6 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 	
 	        // serialize the result
 	
-	        writer.write(messageResult.getGraph(), System.out, null);
+	        writer.write(messageResult.getGraph(), System.out);
 	    }
 	}
