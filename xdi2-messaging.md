@@ -1,4 +1,4 @@
-Implementation of XDI messaging, including message envelopes, messages, and operations.
+Implementation of XDI messaging functionality [.jar] 
 
 ### How to include with Maven
 
@@ -8,6 +8,13 @@ Implementation of XDI messaging, including message envelopes, messages, and oper
 		<version>0.1-SNAPSHOT</version>
 		<scope>compile</scope>
 	</dependency>
+
+### Topics
+
+* [[Overview of xdi-messaging]]
+* [[Messaging targets]
+* [[Interceptors]]
+* [[Error handling]]
 
 ### Example Use
 
