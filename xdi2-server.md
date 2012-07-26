@@ -5,7 +5,7 @@ An XDI server exposing XDI endpoints that can process incoming XDI messages [.wa
 * [[Configuration of static XDI messaging targets]]
 * [[Configuration of dynamic XDI messaging targets]]
 
-### Running with Maven/Jetty
+### Quickstart
 
     cd server
     mvn jetty:run
