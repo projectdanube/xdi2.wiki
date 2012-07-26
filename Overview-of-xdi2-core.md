@@ -20,17 +20,6 @@ Other functionality:
 * **xdi2.core.io**: (De-)serialization of XDI graphs
 * **xdi2.core.util**: Various XDI related tools
 
-### How to include with Maven
-
-
-	<dependency>
-		<groupId>xdi2</groupId>
-		<artifactId>xdi2-core</artifactId>
-		<version>0.1-SNAPSHOT</version>
-		<scope>compile</scope>
-	</dependency>
-
-
 ### Example Use
 
 	package xdi2.samples;
