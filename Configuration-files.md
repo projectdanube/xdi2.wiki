@@ -2,7 +2,7 @@ The [[xdi2-server]] uses the following configuration files:
 
 ### WEB-INF/web.xml
 
-The **WEB-INF/web.xml** file should look like this:
+This file should look as follows:
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
