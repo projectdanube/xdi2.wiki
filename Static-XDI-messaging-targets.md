@@ -1,4 +1,4 @@
-The [[xdi2-server]] component uses the ***WEB-INF/applicationContext.xml*** file to configure static XDI messaging targets.
+The [[xdi2-server]] component uses the **WEB-INF/applicationContext.xml** file to configure static XDI messaging targets.
 
 ### Example 1
 
