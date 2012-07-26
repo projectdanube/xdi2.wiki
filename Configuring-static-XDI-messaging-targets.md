@@ -12,9 +12,9 @@ Many important classes of the XDI² library are compatible with the Spring bean 
 
 The simplest way to set up an XDI endpoint is as follows:
 
-1. Instantiate an implementation of the GraphFactory interface as a Spring bean.
-1. Use the openGraph() method of the GraphFactory bean to instantiate an implementation of the Graph interface.
-1. Instantiate the GraphMessagingTarget class and set its "graph" property to the Graph bean.
+1. Instantiate an implementation of the **GraphFactory** interface as a Spring bean.
+1. Use the **openGraph()** method of the **GraphFactory** bean to instantiate an implementation of the **Graph** interface.
+1. Instantiate the **GraphMessagingTarget** class and set its "graph" property to the **Graph** bean.
 
 The following configuration sets up a simple XDI endpoint backed by an in-memory graph at the relative path **mem-graph/**.
 
