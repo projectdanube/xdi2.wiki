@@ -7,7 +7,6 @@ Implementation of XDI messaging functionality [.jar]
 * [[Interceptors]]
   * [[BootstrapInterceptor]]
   * [[CheckOwnerInterceptor]]
-    * test
   * [[LinkContractsInterceptor]]
   * [[ReadOnlyInterceptor]]
   * [[VariablesInterceptor]]
