@@ -37,37 +37,45 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	</beans>
 
-### Interceptors
+### A more complex XDI endpoint
 
 [[Messaging targets]] can be assigned a list of [[Interceptors]] that add specific functionality.
 
-	<!-- Set up a full-featured GraphMessagingTarget for =markus -->
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
 
-	<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory">
-	</bean>
+		<!-- XDI Servlet -->
 
-	<bean id="graph" factory-bean="graphfactory" factory-method="openGraph" />
+		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" />
 
-	<bean name="/=markus" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
-		<property name="graph" ref="graph" />
-		<property name="interceptors">
-			<util:list>
-				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-					<property name="bootstrapOwner" value="=!91F2.8153.F600.AE24" />
-					<property name="bootstrapOwnerSynonyms">
-						<util:list>
-							<value>=markus</value>
-						</util:list>
-					</property>
-					<property name="bootstrapSharedSecret" value="s3cret" />
-					<property name="bootstrapLinkContract" value="true" />
-				</bean>
-				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.CheckOwnerInterceptor" />
-				<bean
-					class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
-					<property name="linkContractsGraph" ref="graph" />
-				</bean>
-			</util:list>
-		</property>
-	</bean>
+		<!-- Messaging Targets -->
+	
+		<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory">
+		</bean>
+	
+		<bean id="graph" factory-bean="graphfactory" factory-method="openGraph" />
+	
+		<bean name="/=markus" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
+			<property name="graph" ref="graph" />
+			<property name="interceptors">
+				<util:list>
+					<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
+						<property name="bootstrapOwner" value="=!91F2.8153.F600.AE24" />
+						<property name="bootstrapOwnerSynonyms">
+							<util:list>
+								<value>=markus</value>
+							</util:list>
+						</property>
+						<property name="bootstrapSharedSecret" value="s3cret" />
+						<property name="bootstrapLinkContract" value="true" />
+					</bean>
+					<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
+					<bean class="xdi2.messaging.target.interceptor.impl.CheckOwnerInterceptor" />
+					<bean class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
+						<property name="linkContractsGraph" ref="graph" />
+					</bean>
+				</util:list>
+			</property>
+		</bean>
+
+	</beans>
