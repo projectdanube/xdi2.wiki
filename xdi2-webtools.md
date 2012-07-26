@@ -9,6 +9,6 @@ A collection of web-based XDI tools for testing [.war]
     cd webtools
     mvn jetty:run
 
-Then go to
+Then go to:
 
     http://localhost:8080/
