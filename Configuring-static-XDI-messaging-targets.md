@@ -8,7 +8,7 @@ Every Spring bean in the **WEB-INF/applicationContext.xml** whose name starts wi
 
 Many important classes of the XDI² library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces.
 
-### A Simple XDI endpoint
+### A Simple XDI Endpoint
 
 The simplest way to set up an XDI endpoint is as follows:
 
@@ -37,7 +37,7 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	</beans>
 
-### A more complex XDI endpoint
+### A More Complex XDI Endpoint
 
 [[Messaging targets]] can be assigned a list of [[Interceptors]] that add specific functionality.
 
