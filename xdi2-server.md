@@ -2,8 +2,10 @@ An XDI server exposing XDI endpoints that can process incoming XDI messages [.wa
 
 ### Topics
 
-* [[Configuration of static XDI messaging targets]]
-* [[Configuration of dynamic XDI messaging targets]]
+* [[The XDI server]]
+* [[Configuration files]]
+* [[Static XDI messaging targets]]
+* [[Dynamic XDI messaging targets]]
 
 ### Quickstart
 
