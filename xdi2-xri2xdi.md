@@ -1,4 +1,4 @@
-A proxy XDI discovery service based on the XRI registry [.war]
+A proxy XDI discovery service based on the global XRI registry [.war]
 
 ### Topics
 
