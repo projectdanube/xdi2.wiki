@@ -2,7 +2,7 @@ Implementation of the XDI graph model and basic features [.jar]
 
 ### Topics
 
-* [[Overview of xdi2-core]]
+* [[Implementation of the XDI graph model]]
 * [[How to start working with an XDI graph]]
 * [[Available backend storage for XDI graphs]]
 * [[How to (de-)serialize XDI graphs]]
