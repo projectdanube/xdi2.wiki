@@ -1,3 +1,5 @@
+The [[xdi2-server]] uses the following configuration files:
+
 ### WEB-INF/web.xml
 
 The **WEB-INF/web.xml** file should look like this 
