@@ -1,6 +1,6 @@
 A collection of web-based XDI tools for testing [.war]
 
-###
+### Topics
 
 * [[The XDI web tools]]
 
