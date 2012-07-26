@@ -2,8 +2,9 @@ An XDI client that can send messages to an XDI endpoint [.jar]
 
 ### Topics
 
-* [[How to apply XDI messages to a local XDI graph]]
-* [[How to send XDI messages to an XDI endpoint]]
+* [[Applying XDI messages to a local XDI graph]]
+* [[Sending XDI messages to an XDI endpoint]]
+* [[Resolving XRIs to XDI addresses]]
 
 ### Maven Dependency
 
