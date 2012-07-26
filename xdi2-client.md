@@ -1,4 +1,4 @@
-Implementation of an XDI client capable of sending messages to an XDI server.
+An XDI client that can send messages to an XDI endpoint [.jar] 
 
 ### Topics
 
