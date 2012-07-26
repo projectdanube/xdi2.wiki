@@ -2,13 +2,7 @@ The [[xdi2-server]] uses the following configuration files:
 
 ### WEB-INF/web.xml
 
-The **WEB-INF/web.xml** file should look like this 
-
-
-
-(the root path **/xdi/** may be modified):
-
-The file should look like this:
+The **WEB-INF/web.xml** file should look like this:
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -39,12 +33,31 @@ The file should look like this:
 	
 	</web-app>
 
+The "root path" of the server may be modified by adjusting the **<url-pattern />** as necessary.
+
+Other than that, no change to this file should be necessary under normal circumstances.
+
 ### WEB-INF/applicationContext.xml
 
-The main configuration file of the XDI server is **WEB-INF/applicationContext.xml**.
+The primary configuration file of the XDI server is **WEB-INF/applicationContext.xml**.
 
-Its purpose is to "mount" [[Messaging targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
+Its purpose is to "mount" [[Messaging Targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
+
+Its basic structure is as follows:
+
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
+
+	<!-- XDI Servlet -->
+
+	<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" />
+
+	<!-- Messaging Targets -->
+
+	<!-- CONFIGURE MESSAGING TARGETS HERE -->
+
+	</beans>
 
 For more information, see:
-* [[Static XDI messaging targets]]
-* [[Dynamic XDI messaging targets]]
+* [[Static XDI Messaging Targets]]
+* [[Dynamic XDI Messaging Targets]]
