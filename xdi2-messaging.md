@@ -1,8 +1,8 @@
-Implementation of XDI Messaging functionality [.jar] 
+Implementation of XDI messaging functionality [.jar] 
 
 ### Topics
 
-* [[Implementation of XDI Messaging]]
+* [[Implementation of XDI mssaging]]
 * [[Messaging Targets]]
 * [[Interceptors]]
 * [[Error handling]]
