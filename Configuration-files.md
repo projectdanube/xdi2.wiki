@@ -33,7 +33,7 @@ This file should look as follows:
 	
 	</web-app>
 
-The "root path" of the server may be modified by adjusting the **<url-pattern />** as necessary.
+The "root path" of the server may be modified by adjusting the **&lt;url-pattern /&gt;** as necessary.
 
 Other than that, no change to this file should be necessary under normal circumstances.
 
