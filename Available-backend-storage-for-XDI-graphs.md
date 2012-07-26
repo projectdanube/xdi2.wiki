@@ -1,6 +1,4 @@
-### Structure
-
-Interfaces and Classes related to graph storage:
+### Interfaces and Classes
 
 * **xdi2.core.impl.memory**: In-memory store
 * **xdi2.core.impl.keyvalue.map**: Store based on Java's Map and Set interfaces
