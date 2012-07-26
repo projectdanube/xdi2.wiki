@@ -5,12 +5,12 @@ Implementation of XDI messaging functionality [.jar]
 * [[Implementation of XDI messaging]]
 * [[Messaging targets]]
 * [[Interceptors]]
- * [[BootstrapInterceptor]]
- * [[CheckOwnerInterceptor]]
-  * test
- * [[LinkContractsInterceptor]]
- * [[ReadOnlyInterceptor]]
- * [[VariablesInterceptor]]
+  * [[BootstrapInterceptor]]
+  * [[CheckOwnerInterceptor]]
+    * test
+  * [[LinkContractsInterceptor]]
+  * [[ReadOnlyInterceptor]]
+  * [[VariablesInterceptor]]
 * [[Error handling]]
 
 ### Maven Dependency
