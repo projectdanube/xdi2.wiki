@@ -1,1 +1,19 @@
-The XDI endpoint logic for the [[xdi2-server]] component.
+An XDI server exposing XDI endpoints that can process incoming XDI messages [.jar]
+
+### Topics
+
+* [[The EndpointServlet]]
+* [[The EndpointRegistry]]
+
+### Maven Dependency
+
+	<dependency>
+		<groupId>xdi2</groupId>
+		<artifactId>xdi2-server-logic</artifactId>
+		<version>0.1-SNAPSHOT</version>
+		<scope>compile</scope>
+	</dependency>
+
+### Quick Example
+
+TODO
