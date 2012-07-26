@@ -36,7 +36,7 @@ Other than that, no change to this file should be necessary under normal circums
 
 ### WEB-INF/applicationContext.xml
 
-The primary configuration file of the XDI server is **WEB-INF/applicationContext.xml**.
+This is the primary configuration file of the XDI server.
 
 Its purpose is to "mount" [[Messaging Targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
 
