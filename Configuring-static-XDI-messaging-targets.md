@@ -27,12 +27,12 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 		<!-- Messaging Targets -->
 
-		<bean id="graphfactory1" class="xdi2.core.impl.memory.MemoryGraphFactory" />
+		<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory" />
 
-		<bean id="graph1" factory-bean="graphfactory1" factory-method="openGraph" />
+		<bean id="graph" factory-bean="graphfactory" factory-method="openGraph" />
 
 		<bean name="/mem-graph" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
-			<property name="graph" ref="graph1" />
+			<property name="graph" ref="graph" />
 		</bean>
 
 	</beans>
