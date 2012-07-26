@@ -1,4 +1,4 @@
-The [[xdi2-xri2xdi]] component contains an XDI discovery proxy service, which can resolve XRIs to their XDI endpoint URLs, based on the data in the XRI Global Registry Service (GRS). One instance of this service is deployed at http://xri2xdi.net for public use.
+The [[xdi2-xri2xdi]] component contains an XDI discovery proxy service, which can resolve XRIs to their XDI endpoint URLs, based on the data in the XRI Global Registry Service (GRS). One instance of this XDI discovery proxy service is deployed at http://xri2xdi.net for public use.
 
 The [[xdi2-client]] component contains a resolver class which facilitates talking to the XDI discovery proxy service.
 
