@@ -1,6 +1,6 @@
-Several web-based tools for working with XDI, e.g. XDI Validator, XDI Converter, XDI Messenger.
+A collection of web-based XDI tools for testing [.war]
 
-### How to run the XDI web tools
+### Quickstart
 
     cd webtools
     mvn jetty:run
