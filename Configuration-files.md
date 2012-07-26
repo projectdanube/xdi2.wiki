@@ -44,5 +44,5 @@ The main configuration file of the XDI server is **WEB-INF/applicationContext.xm
 Its purpose is to "mount" [[Messaging targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
 
 For more information, see:
-* Static XDI messaging targets
-* Dynamic XDI messaging targets
+* [[Static XDI messaging targets]]
+* [[Dynamic XDI messaging targets]]
