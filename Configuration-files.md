@@ -38,7 +38,7 @@ Other than that, no change to this file should be necessary under normal circums
 
 This is the primary configuration file of the XDI server.
 
-Its purpose is to "mount" [[Messaging Targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
+Its purpose is to "mount" [[messaging targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
 
 Its basic structure is as follows:
 
@@ -56,5 +56,5 @@ Its basic structure is as follows:
 	</beans>
 
 For more information, see:
-* [[Static XDI Messaging Targets]]
-* [[Dynamic XDI Messaging Targets]]
+* [[Configuring static XDI messaging targets]]
+* [[Configuring dynamic XDI messaging targets]]
