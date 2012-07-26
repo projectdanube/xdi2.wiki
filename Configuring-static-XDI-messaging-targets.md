@@ -1,6 +1,6 @@
 The [[xdi2-server]] component uses its [[configuration files]] to configure static XDI [[messaging targets]].
 
-### Use of Spring
+### Spring Beans
 
 The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging targets.
 
@@ -8,7 +8,7 @@ Every Spring bean in the **WEB-INF/applicationContext.xml** whose name starts wi
 
 Many important classes of the XDI² library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces.
 
-### A simple XDI endpoint
+### A Simple XDI endpoint
 
 The simplest way to set up an XDI endpoint is as follows:
 
