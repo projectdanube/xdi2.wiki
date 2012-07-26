@@ -1,5 +1,9 @@
 A collection of web-based XDI tools for testing [.war]
 
+###
+
+* [[The XDI web tools]]
+
 ### Quickstart
 
     cd webtools
