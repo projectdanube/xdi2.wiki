@@ -1,6 +1,8 @@
-### Example use of XdiResolver
+The [[xdi2-xri2xdi]] component contains an XDI discovery proxy service, which can resolve XRIs to their XDI endpoint URLs, based on the data in the XRI Global Registry Service (GRS). One instance of this service is deployed at http://xri2xdi.net for public use.
 
-The [[xdi2-client]] component has a class called XdiResolver to facilitate talking to an instance of this XDI discovery proxy service.
+### Interfaces and Classes
+
+* **xdi2.resolution.XDIResolver**: XDI resolver that can talk to an XDI discovery proxy service.
 
 ### Example use
 
