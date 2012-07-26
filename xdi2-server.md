@@ -4,8 +4,8 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 
 * [[The XDI server]]
 * [[Configuration files]]
-* [[Static XDI messaging targets]]
-* [[Dynamic XDI messaging targets]]
+* [[Configuring static XDI messaging targets]]
+* [[Configuring dynamic XDI messaging targets]]
 
 ### Quickstart
 
