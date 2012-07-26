@@ -5,8 +5,7 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 * [[How to apply XDI messages to a local XDI graph]]
 * [[How to send XDI messages to an XDI endpoint]]
 
-
-### How to include with Maven
+### Maven Dependency
 
 	<dependency>
 		<groupId>xdi2</groupId>
@@ -15,7 +14,7 @@ Implementation of an XDI client capable of sending messages to an XDI server.
 		<scope>compile</scope>
 	</dependency>
 
-### Quick example
+### Quick Example
 
 This assumes that an XDI server is running at localhost:8080
 
