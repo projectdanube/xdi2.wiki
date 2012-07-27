@@ -2,8 +2,8 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 
 ### Topics
 
-* [[The EndpointServlet]]
-* [[The EndpointRegistry]]
+* [[The endpoint servlet]]
+* [[The endpoint registry]]
 
 ### Maven Dependency
 
