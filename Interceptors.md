@@ -9,9 +9,9 @@ A single class can implement multiple interceptor interfaces. For example, an in
 ### Interfaces and Classes
 
 * **[xdi2.messaging.target.interceptor.MessagingTargetInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/MessagingTargetInterceptor.html)**: Interceptor that is executed when a messaging target is initialized and shut down.
-* **xdi2.messaging.target.interceptor.MessageEnvelopeInterceptor**: Interceptor that is executed before and after a message envelope is executed, as well as when an exception occurs while executing the message envelope.
-* **xdi2.messaging.target.interceptor.MessageInterceptor**: Interceptor that is executed before and after a message is executed.
-* **xdi2.messaging.target.interceptor.OperationInterceptor**: Interceptor that is executed before and after an operation is executed.
-* **xdi2.messaging.target.interceptor.TargetInterceptor**: Interceptor that is executed when an operation is executed on an XDI statement or an XDI address.
-* **xdi2.messaging.target.interceptor.ResultInterceptor**: Interceptor that is executed on a message result after a message envelope has been executed.
-* **xdi2.server.interceptor.EndpointServletInterceptor**: Interceptor that is executed when the EndpointServlet is initialized, destroyed, or when it receives an incoming HTTP request.
+* **[xdi2.messaging.target.interceptor.MessageEnvelopeInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/MessageEnvelopeInterceptor.html)**: Interceptor that is executed before and after a message envelope is executed, as well as when an exception occurs while executing the message envelope.
+* **[xdi2.messaging.target.interceptor.MessageInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/MessageInterceptor.html)**: Interceptor that is executed before and after a message is executed.
+* **[xdi2.messaging.target.interceptor.OperationInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/OperationInterceptor.html)**: Interceptor that is executed before and after an operation is executed.
+* **[xdi2.messaging.target.interceptor.TargetInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/TargetInterceptor.html)**: Interceptor that is executed when an operation is executed on an XDI statement or an XDI address.
+* **[xdi2.messaging.target.interceptor.ResultInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/ResultInterceptor.html)**: Interceptor that is executed on a message result after a message envelope has been executed.
+* **[xdi2.server.interceptor.EndpointServletInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/interceptor/EndpointServletInterceptor.html)**: Interceptor that is executed when the EndpointServlet is initialized, destroyed, or when it receives an incoming HTTP request.
