@@ -24,7 +24,7 @@ This [[interceptor]] can initialize an empty XDI graph with basic bootstrapping 
 
 With the above information, the following data will be added to an empty graph:
 
-{
+	{
 	"(=!91F2.8153.F600.AE24)/$is" : [ "()" ],
 	"$do$!($if)$*($and)$!2db39321-f1af-4228-903c-3628b89de1cb/!" : [ "xdi.getGraphValue('$secret$!($token)') == xdi.getMessageProperty('$secret$!($token)')" ],
 	"$do/$all" : [ "()" ],
@@ -32,4 +32,4 @@ With the above information, the following data will be added to an empty graph:
 	"$secret$!($token)/!" : [ "s3cret" ],
 	"=markus/$is" : [ "=!91F2.8153.F600.AE24" ],
 	"()/$is$is" : [ "(=!91F2.8153.F600.AE24)" ]
-}
+	}
