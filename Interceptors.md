@@ -8,7 +8,7 @@ A single class can implement multiple interceptor interfaces. For example, an in
 
 ### Interfaces and Classes
 
-* **xdi2.messaging.target.interceptor.MessagingTargetInterceptor**: Interceptor that is executed when a messaging target is initialized and shut down.
+* **[xdi2.messaging.target.interceptor.MessagingTargetInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/MessagingTargetInterceptor.html)**: Interceptor that is executed when a messaging target is initialized and shut down.
 * **xdi2.messaging.target.interceptor.MessageEnvelopeInterceptor**: Interceptor that is executed before and after a message envelope is executed, as well as when an exception occurs while executing the message envelope.
 * **xdi2.messaging.target.interceptor.MessageInterceptor**: Interceptor that is executed before and after a message is executed.
 * **xdi2.messaging.target.interceptor.OperationInterceptor**: Interceptor that is executed before and after an operation is executed.
