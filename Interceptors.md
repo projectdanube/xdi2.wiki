@@ -1,5 +1,11 @@
 Interceptors are an important concept of the [[xdi2-messaging]] and [[xdi2-server-logic]] components. They are used as an extensibility mechanism.
 
+### Implementation and Use of Interceptors
+
+The interceptors of the [[xdi2-messaging]] component can augment the functionality of [[messaging targets]]. The EndpointServletInterceptor of the [[xdi2-server-logic]] component can augment the functionality to the [[EndpointServlet]].
+
+A single class can implement multiple interceptor interfaces. For example, an interceptor might need to be called before each message is executed, and when an operation is executed on an XDI statement or an XDI address. Therefore, this interceptor would implement the MessageInterceptor and the TargetInterceptor interfaces.
+
 ### Interfaces and Classes
 
 * **xdi2.messaging.target.interceptor.MessagingTargetInterceptor**: Interceptor that is executed when a messaging target is initialized and shut down.
@@ -9,9 +15,3 @@ Interceptors are an important concept of the [[xdi2-messaging]] and [[xdi2-serve
 * **xdi2.messaging.target.interceptor.TargetInterceptor**: Interceptor that is executed when an operation is executed on an XDI statement or an XDI address.
 * **xdi2.messaging.target.interceptor.ResultInterceptor**: Interceptor that is executed on a message result after a message envelope has been executed.
 * **xdi2.server.interceptor.EndpointServletInterceptor**: Interceptor that is executed when the EndpointServlet is initialized, destroyed, or when it receives an incoming HTTP request.
-
-### Implementation and Use of Interceptors
-
-The interceptors of the [[xdi2-messaging]] component are attached to [[messaging targets]]. The EndpointServletInterceptor of the [[xdi2-server-logic]] component are attached to the [[EndpointServlet]].
-
-A single class can implement multiple interceptor interfaces. For example, an interceptor might need to be called before each message is executed, and when an operation is executed on an XDI statement or an XDI address. Therefore, this interceptor would implement the MessageInterceptor and the TargetInterceptor interfaces.
