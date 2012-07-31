@@ -3,7 +3,7 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 ### Topics
 
 * [[The XDI server]]
-* [[Startup/Shutdown]]
+* [[Startup and shutdown]]
 * [[Configuration files]]
 * [[Configuring static XDI messaging targets]]
 * [[Configuring dynamic XDI messaging targets]]
