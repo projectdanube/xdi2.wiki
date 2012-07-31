@@ -1,4 +1,4 @@
-Interceptors are an important concept of the [[xdi2-messaging]] and [[xdi2-server-logic]] components. They are used as an extensibility mechanism to augment the functionality of the server. For example, they can be used to implement security checks or trigger actions when certain events occur. They may also contribute data to the result of a message, however this is not their main purpose.
+Interceptors are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are used as an extensibility mechanism to augment the functionality of the server. For example, they can be used to implement security checks or trigger actions when certain events occur. They may also contribute data to the result of a message, however this is not their main purpose.
 
 ### Implementation and Use of Interceptors
 
