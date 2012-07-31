@@ -3,17 +3,13 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 ### Topics
 
 * [[The XDI server]]
+* [[Startup/Shutdown]]
 * [[Configuration files]]
 * [[Configuring static XDI messaging targets]]
 * [[Configuring dynamic XDI messaging targets]]
-* [[The endpoint servlet]]
-* [[The endpoint registry]]
-
-### Diagrams
-
-* [[Diagram: xdi2-server Startup/Shutdown]]
-* [[Diagram: xdi2-server HTTP POST]]
-* [[Diagram: xdi2-server Messaging Target Execution]]
+* [[Endpoint servlet]]
+* [[Endpoint registry]]
+* [[HTTP POST processing]]
 
 ### Quickstart
 
