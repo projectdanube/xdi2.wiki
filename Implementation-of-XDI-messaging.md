@@ -5,7 +5,7 @@
 * **[xdi2.messaging.Message](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/Message.html)**: An XDI message, represented as a context node.
 * **[xdi2.messaging.Operation](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/Operation.html)**: An XDI messaging operation, represented as a relation.
 * **[xdi2.messaging.MessageResult](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/MessageResult.html)**: An XDI message result, represented as a graph.
-* **[xdi2.messaging.target.MessagingTarget](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/taget/MessagingTarget.html)**: A MessagingTarget can process XDI messages and produce a result graph.
+* **[xdi2.messaging.target.MessagingTarget](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/MessagingTarget.html)**: A MessagingTarget can process XDI messages and produce a result graph.
 * **[xdi2.messaging.target.AddressHandler](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/AddressHandler.html)**: An AddressHandler can handle an XDI operation on an XDI address.
 * **[xdi2.messaging.target.StatementHandler](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/StatementHandler.html)**: An StatementHandler can handle an XDI operation on an XDI statement.
 
