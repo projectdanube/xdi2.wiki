@@ -9,6 +9,6 @@
 
 ### Diagram
 
-This diagram shows how the [[xdi2-server]] executes an XDI message envelope against a [[messaging target]] to produce an XDI message result.
+This diagram shows how the [[xdi2-server]] executes an XDI message envelope against a [[messaging target|messaging targets]] to produce an XDI message result.
 
 ![XDI2 HTTP POST processing](http://peacekeeper.github.com/xdi2/images/XDI2-MESSAGINGTARGET.png)
