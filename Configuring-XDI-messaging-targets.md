@@ -1,4 +1,4 @@
-The [[xdi2-server]] component uses its [[configuration files]] to configure static XDI [[messaging targets]].
+The [[xdi2-server]] component uses its [[configuration files]] to configure XDI [[messaging targets]].
 
 ### Spring Beans
 
