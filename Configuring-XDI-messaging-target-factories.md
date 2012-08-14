@@ -12,7 +12,7 @@ Many important classes of the XDI² library are compatible with the Spring bean 
 
 This is a useful messaging target factory that uses an XDI graph as a basis to decide what messaging targets to instantiate. Basically, every remote root node in that "registry graph" becomes a messaging target. Like any other graph, it can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can be supported by [[contributors]] and [[interceptors]].
 
-The following configuration sets up the RegistryGraphMessagingTargetFactory at the relative path **/users/***.
+The following configuration sets up the RegistryGraphMessagingTargetFactory at the relative path **/users/***:
 
 	<!-- MESSAGING TARGET FACTORY at /users/* -->
 
@@ -29,9 +29,9 @@ The following configuration sets up the RegistryGraphMessagingTargetFactory at t
 		<property name="registryGraph" ref="registrygraph" />
 	</bean>
 
-Note that since this messaging target factory uses a special "registry graph", that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging. See for example the following configuration:
+Note that since this messaging target factory uses a special "registry graph", that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging.
 
-The following configuration sets up an XDI endpoint for the registry graph at the relative path **/registry**.
+The following configuration sets up an XDI endpoint for the registry graph at the relative path **/registry**:
 
 	<!-- MESSAGING TARGET at /registry -->
 	<!-- MessagingTarget: GraphMessagingTarget backed by a FileGraph -->
