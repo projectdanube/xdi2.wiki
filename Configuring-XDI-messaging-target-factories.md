@@ -2,7 +2,7 @@ The [[xdi2-server]] component uses its [[configuration files]] to configure XDI 
 
 ### Spring Beans
 
-The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging targets.
+The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging target factories.
 
 Every Spring bean in the **WEB-INF/applicationContext.xml** whose name starts with a slash ('/') and ends with a '/*' is expected to be a messaging target factory. The bean name becomes the relative path at which the messaging target factory is "mounted". The path also becomes the root for the messaging targets that are instantiated by the messaging target factory.
 
