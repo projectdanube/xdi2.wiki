@@ -18,6 +18,7 @@ The following configuration sets up the RegistryGraphMessagingTargetFactory at t
 
 	<bean id="registrygraphfactory" class="xdi2.core.impl.file.FileGraphFactory">
 		<property name="path" value="registry.xdi" />
+		<property name="mimeType" value="text/xdi;contexts=0;ordered=1" />
 	</bean>
 
 	<bean id="registrygraph" factory-bean="registrygraphfactory" factory-method="openGraph" />
@@ -53,13 +54,16 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 				</bean>
 				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.CheckOwnerInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
+					<property name="linkContractsGraph" ref="registrygraph" />
+				</bean>
 			</util:list>
 		</property>
 	</bean>
 
 ### Adding a new messaging target
 
-With the above configuration in place, an XDI client could send an XDI message like the following add a remote root to the registry graph, which effectively instantiates a new messaging target:
+With the above configuration in place, an XDI client could send an XDI message like the following to add a remote root to the registry graph, which effectively instantiates a new messaging target:
 
 	@!9999$($msg)$(!1)/$is()/(@!9999)
 	@!9999$($msg)$(!1)/$do/$do
