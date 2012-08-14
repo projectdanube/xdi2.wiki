@@ -4,6 +4,7 @@ Implementation of XDI messaging functionality [.jar]
 
 * [[Implementation of XDI messaging]]
 * [[Messaging targets]]
+* [[Messaging target factories]]
 * [[Contributors]]
 * [[Interceptors]]
   * [[BootstrapInterceptor]]
