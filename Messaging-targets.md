@@ -1,4 +1,4 @@
-Messaging targets are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are the primary mechanism for providing the data behind an XDI graph, and they are responsible for executing messages and producing message results.
+Messaging targets are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are the primary mechanism for providing the data behind an XDI endpoint, and they are responsible for executing messages and producing message results.
 
 A messaging target can be mounted by the [[xdi2-server]] component and exposed as an XDI endpoint that can receive and process XDI messages.
 
