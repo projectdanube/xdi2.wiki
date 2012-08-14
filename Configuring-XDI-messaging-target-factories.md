@@ -56,3 +56,16 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 			</util:list>
 		</property>
 	</bean>
+
+### Adding a new messaging target
+
+With the above configuration in place, an XDI client could send an XDI message like the following add a remote root to the registry graph, which effectively instantiates a new messaging target:
+
+	@!9999$($msg)$(!1)/$is()/(@!9999)
+	@!9999$($msg)$(!1)/$do/$do
+	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
+	@!9999$($msg)$(!1)$do/$add/(()/()/(=!3333))
+	@!9999$($msg)$(!1)$do/$add/((=newuser)/$is/(=!3333))
+	@!9999$($msg)$(!1)$do/$add/(=!3333$secret$!($token)/!/(data:,newsecret))
+
+The new messaging target then becomes available at the relative path **/users/=!3333** and is initialized with a [[BootstrapInterceptor]].
