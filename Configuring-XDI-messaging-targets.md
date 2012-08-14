@@ -16,7 +16,7 @@ The simplest way to set up an XDI endpoint is as follows:
 1. Use the **openGraph()** method of the **GraphFactory** bean to instantiate an implementation of the **Graph** interface.
 1. Instantiate the **GraphMessagingTarget** class and set its "graph" property to the **Graph** bean.
 
-The following configuration sets up a simple XDI endpoint backed by an in-memory graph at the relative path **mem-graph/**.
+The following configuration sets up a simple XDI endpoint backed by an in-memory graph at the relative path **/mem-graph**.
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
@@ -39,7 +39,7 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 ### A More Complex XDI Endpoint
 
-[[Messaging targets]] can be assigned a list of [[Interceptors]] that add specific functionality.
+[[Messaging targets]] can be assigned a list of [[interceptors]] that add specific functionality.
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
