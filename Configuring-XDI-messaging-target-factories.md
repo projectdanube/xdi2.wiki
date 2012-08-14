@@ -31,6 +31,8 @@ The following configuration sets up the RegistryGraphMessagingTargetFactory at t
 
 Note that since this messaging target factory uses a graph, that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging. See for example the following configuration:
 
+The following configuration sets up an XDI endpoint for the registry graph at the relative path **/registry**.
+
 	<!-- MESSAGING TARGET at /registry -->
 	<!-- MessagingTarget: GraphMessagingTarget backed by a FileGraph -->
 	<!-- Interceptors: (none) -->
