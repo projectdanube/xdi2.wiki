@@ -13,9 +13,9 @@
 
 This diagram shows how the [[xdi2-server]] executes an XDI message envelope against a [[messaging target|messaging targets]] to produce an XDI message result.
 
-Several hook methods such as before() and after() are provided that can be overridden by subclasses.
+Several hook methods such as **before()** and **after()** are provided that can be overridden by subclasses.
 
-The primary mechanism within a messaging target to execute XDI operations is via the AddressHandler and StatementHandler interfaces, which are called depending on whether a given XDI operation applies to an XDI address or XDI statement.
+The primary mechanism within a messaging target to execute XDI operations is via the **AddressHandler** and **StatementHandler** interfaces, which are called depending on whether a given XDI operation applies to an XDI address or XDI statement.
 
 [[Contributors]] can also handle XDI operations and typically add special functionality to certain parts of an XDI graph.
 
