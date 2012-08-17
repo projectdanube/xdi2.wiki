@@ -7,5 +7,9 @@ A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFacto
 * **[xdi2.core.impl.memory.MemoryGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
 * **[xdi2.core.impl.keyvalue.map.MapGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapGraphFactory.html)**: Store based on Java's Map and Set interfaces
 * **[xdi2.core.impl.keyvalue.properties.PropertiesGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesGraphFactory.html)**: Store based on .properties files
-* **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based store
+* **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based key/value store
 * **[xdi2.core.impl.file.FileGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/file/FileGraphFactory.html)**: Store based text files containing serialized XDI data
+
+Ideas for future backend storage mechanisms:
+* [Redis](http://redis.io/) - In-memory key/value store
+* [Cassandra](http://cassandra.apache.org/) - Scalable, distributed key/value store
