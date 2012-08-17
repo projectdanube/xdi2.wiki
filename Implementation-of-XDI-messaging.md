@@ -21,6 +21,6 @@ The primary mechanism within a messaging target to execute XDI operations is via
 
 [[Interceptors]] can be attached at all important points to influence the overall execution process.
 
-![XDI2-MESSAGING-TARGET](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-MESSAGING-TARGET.png)
+![XDI2-MESSAGINGTARGET](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-MESSAGINGTARGET.png)
 
 Source: [XDI2.vsd](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2.vsd)
