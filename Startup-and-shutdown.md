@@ -4,7 +4,7 @@ This page describes different ways of starting the XDI2 server, as well as what 
 
 The XDI2 server is at its core simply a Java web application that can be started in a number of different ways.
 
-All of these ways use the main XDI2 applicationContext.xml configuration file.
+All of these ways use the main XDI2 **applicationContext.xml** configuration file, which always stays the same independent of how the server is started. See [here](Configuration files) for a description of this and other configuration files.
 
 ### mvn jetty:run
 
@@ -13,7 +13,7 @@ The simplest way to start the XDI2 server for testing purposes it to use the Mav
 	cd server-war
 	mvn jetty:run
 
-The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application, i.e. at src/main/webapp/WEB-INF/ in the source tree.
+The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application, i.e. at src/main/webapp/WEB-INF/ in the source tree. The web.xml configuration file in that directory is also used.
 
 ### Deployed .war file
 
@@ -24,7 +24,7 @@ In production mode, the typical way of starting the XDI2 server is to deploy a .
 
 The process of deploying the .war file varies depending on your servlet container.
 
-The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application.
+The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application. The web.xml configuration file in that directory is also used.
 
 ### Command line
 
