@@ -58,13 +58,7 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 	
 		<!-- XDI SERVLET -->
 	
-		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy">
-			<property name="interceptors">
-				<util:list>
-					<bean class="xdi2.server.interceptor.impl.DebugEndpointServletInterceptor" />
-				</util:list>
-			</property>
-		</bean>
+		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy" />
 
 		<!-- MESSAGING TARGET at /=markus -->
 	
