@@ -1,8 +1,43 @@
 The [[xdi2-server]] uses the following configuration files:
 
-### WEB-INF/web.xml
+## applicationContext.xml
 
-This file should look as follows:
+This is the main configuration file of the XDI2 server.
+
+Its purpose is to "mount" [[messaging targets]] and [[messaging target factories]] at the specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
+
+Its basic structure is as follows:
+
+	<?xml version="1.0" encoding="UTF-8" ?>
+	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
+	
+		<!-- XDI FILTER -->
+	
+		<bean id="EndpointFilter" class="xdi2.server.EndpointFilter">
+			<property name="endpointServlet" ref="EndpointServlet" />
+		</bean>
+	
+		<!-- XDI SERVLET -->
+	
+		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy">
+			<property name="interceptors">
+				<util:list>
+					<bean class="xdi2.server.interceptor.impl.DebugEndpointServletInterceptor" />
+				</util:list>
+			</property>
+		</bean>
+
+		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
+
+	</beans>
+
+For more information, see:
+* [[Configuring XDI messaging targets]]
+* [[Configuring XDI messaging target factories]]
+
+## WEB-INF/web.xml
+
+This configuration file is used if the server is started as a web application (see [[Startup and shutdown]]). It should look as follows:
 
 	<?xml version="1.0" encoding="UTF-8"?>
 	<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -53,37 +88,6 @@ The "root path" of the server may be modified by adjusting the **&lt;url-pattern
 
 Other than that, no change to this file should be necessary under normal circumstances.
 
-### WEB-INF/applicationContext.xml
+## jetty-applicationContext.xml
 
-This is the primary configuration file of the XDI server.
-
-Its purpose is to "mount" [[messaging targets]] at specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
-
-Its basic structure is as follows:
-
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
-	
-		<!-- XDI FILTER -->
-	
-		<bean id="EndpointFilter" class="xdi2.server.EndpointFilter">
-			<property name="endpointServlet" ref="EndpointServlet" />
-		</bean>
-	
-		<!-- XDI SERVLET -->
-	
-		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy">
-			<property name="interceptors">
-				<util:list>
-					<bean class="xdi2.server.interceptor.impl.DebugEndpointServletInterceptor" />
-				</util:list>
-			</property>
-		</bean>
-
-		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
-
-	</beans>
-
-For more information, see:
-* [[Configuring XDI messaging targets]]
-* [[Configuring XDI messaging target factories]]
+This configuration file is used if the server is started from the command line or in embedded mode (see [[Startup and shutdown]]). It should look as follows:
