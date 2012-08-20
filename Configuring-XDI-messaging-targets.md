@@ -4,7 +4,7 @@ The [[xdi2-server]] component uses its [[configuration files]] to configure XDI 
 
 The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging targets.
 
-Every Spring bean in the **WEB-INF/applicationContext.xml** whose name starts with a slash ('/') is expected to be a messaging target. The bean name becomes the relative path at which the messaging target is "mounted" and exposed as an XDI endpoint that can receive and process incoming XDI messages.
+Every Spring bean in the **applicationContext.xml** configuration file whose name starts with a slash ('/') is expected to be a messaging target. The bean name becomes the relative path at which the messaging target is "mounted" and exposed as an XDI endpoint that can receive and process incoming XDI messages.
 
 Many important classes of the XDI² library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces.
 
