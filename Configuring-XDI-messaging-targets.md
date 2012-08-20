@@ -20,12 +20,18 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
+	
+		<!-- XDI FILTER -->
+	
+		<bean id="EndpointFilter" class="xdi2.server.EndpointFilter">
+			<property name="endpointServlet" ref="EndpointServlet" />
+		</bean>
+	
+		<!-- XDI SERVLET -->
+	
+		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy" />
 
-		<!-- XDI Servlet -->
-
-		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" />
-
-		<!-- Messaging Targets -->
+		<!-- MESSAGING TARGET at /mem-graph -->
 
 		<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory" />
 
@@ -43,12 +49,24 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
+	
+		<!-- XDI FILTER -->
+	
+		<bean id="EndpointFilter" class="xdi2.server.EndpointFilter">
+			<property name="endpointServlet" ref="EndpointServlet" />
+		</bean>
+	
+		<!-- XDI SERVLET -->
+	
+		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy">
+			<property name="interceptors">
+				<util:list>
+					<bean class="xdi2.server.interceptor.impl.DebugEndpointServletInterceptor" />
+				</util:list>
+			</property>
+		</bean>
 
-		<!-- XDI Servlet -->
-
-		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" />
-
-		<!-- Messaging Targets -->
+		<!-- MESSAGING TARGET at /=markus -->
 	
 		<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory">
 		</bean>
