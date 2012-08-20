@@ -1,3 +1,5 @@
+This page describes different ways of starting the XDI2 server, as well as what happens during the startup process.
+
 ## Ways of starting the XDI2 server
 
 The XDI2 server is at its core simply a Java web application that can be started in a number of different ways.
