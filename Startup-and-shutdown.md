@@ -13,7 +13,7 @@ The simplest way to start the XDI2 server for testing purposes it to use the Mav
 	cd server-war
 	mvn jetty:run
 
-The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application, i.e. at src/main/webapp/WEB-INF/ in the source tree. The web.xml configuration file in that directory is also used.
+The main XDI2 applicationContext.xml configuration file is expected to be in the **WEB-INF/** directory of the web application, i.e. at **src/main/webapp/WEB-INF/** in the source tree. The **web.xml** configuration file in that directory is also used.
 
 ### Deployed .war file
 
@@ -24,7 +24,7 @@ In production mode, the typical way of starting the XDI2 server is to deploy a .
 
 The process of deploying the .war file varies depending on your servlet container.
 
-The main XDI2 applicationContext.xml configuration file is expected to be in the WEB-INF/ directory of the web application. The web.xml configuration file in that directory is also used.
+The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/* directory of the web application. The **web.xml** configuration file in that directory is also used.
 
 ### Command line
 
@@ -33,7 +33,7 @@ The XDI2 server can be launched from the command line by executing a single .jar
 	cd server-standalone
 	java -jar target/xdi2-server-standalone-XXX.one-jar.jar
 
-This requires 2 configuration files: The main XDI2 applicationContext.xml configuration file, and a jetty-applicationContext.xml configuration file for the embedded Jetty server. Both files are expected to be in the current working directory, but their paths can also be passed on the command line, e.g.
+This requires 2 configuration files: The main XDI2 **applicationContext.xml** configuration file, and a **jetty-applicationContext.xml** configuration file for the embedded Jetty server. Both files are expected to be in the current working directory, but their paths can also be passed on the command line, e.g.
 
 	java -jar target/xdi2-server-standalone-XXX.one-jar.jar <path-to-applicationContext.xml> <path-to-jetty-applicationContext.xml>
 
@@ -65,7 +65,7 @@ You can then start and configure the XDI2 server as follows:
 		}
 	}
 
-Instead of configuring the embedded XDI2 server programmatically, you can also use the same 2 configuration files that are used in the command line mode: The main XDI2 applicationContext.xml configuration file, and a jetty-applicationContext.xml configuration file for the embedded Jetty server.
+Instead of configuring the embedded XDI2 server programmatically, you can also use the same 2 configuration files that are used in the command line mode: The main XDI2 **applicationContext.xml** configuration file, and a **jetty-applicationContext.xml** configuration file for the embedded Jetty server.
 
 	public class ConfiguredEndpointServerSample {
 
