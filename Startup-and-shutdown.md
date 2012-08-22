@@ -26,7 +26,7 @@ The process of deploying the .war file varies depending on your servlet containe
 
 The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/* directory of the web application. The **web.xml** configuration file in that directory is also used.
 
-### Command line
+### Standalone mode
 
 The XDI2 server can be launched from the command line by executing a single .jar file (built with One-JAR). To do so, run the following command:
 
