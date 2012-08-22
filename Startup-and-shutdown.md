@@ -57,6 +57,9 @@ You can then start and configure the XDI2 server as follows:
 			// create the XDI2 server
 			EndpointServer endpointServer = EndpointServer.newServer();
 
+			// create a messaging target
+			MessagingTarget messagingTarget = ...;
+
 			// configure the XDI2 server, e.g. mount a messaging target, add interceptors, etc.
 			endpointServer.getEndpointServlet().getEndpointRegistry().mountMessagingTarget("/", messagingTarget);
 
