@@ -37,7 +37,7 @@ This requires 2 configuration files: The main XDI2 **applicationContext.xml** co
 
 	java -jar target/xdi2-server-standalone-XXX.one-jar.jar <path-to-applicationContext.xml> <path-to-jetty-applicationContext.xml>
 
-### Embedded
+### Embedded mode
 
 The XDI2 server can be launched in embedded mode from within your Java application. To do so, it must be on your classpath, e.g. by adding a Maven dependency like the following to your project:
 
