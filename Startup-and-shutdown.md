@@ -4,7 +4,7 @@ This page describes different ways of starting the XDI2 server, as well as what 
 
 The XDI2 server is at its core simply a Java web application that can be started in a number of different ways.
 
-All of these ways use the main XDI2 **applicationContext.xml** configuration file, which always stays the same independently of how the server is started (See [Configuration files] for a description of this and other configuration files)
+All of these ways use the main XDI2 **applicationContext.xml** configuration file, which always stays the same independently of how the server is started (See [[Configuration files]] for a description of this and other configuration files)
 
 ### mvn jetty:run
 
