@@ -1,4 +1,4 @@
-An XDI server exposing XDI endpoints that can receive and process incoming XDI messages [.war] 
+An XDI server exposing XDI endpoints that can receive and process incoming XDI messages.
 
 ### Topics
 
