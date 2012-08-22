@@ -13,7 +13,7 @@ The simplest way to start the XDI2 server for testing purposes it to use the Mav
 	cd server-war
 	mvn jetty:run
 
-The main XDI2 applicationContext.xml configuration file is expected to be in the **WEB-INF/** directory of the web application, i.e. at **src/main/webapp/WEB-INF/** in the source tree. The **web.xml** configuration file in that directory is also used.
+The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/** directory of the web application, i.e. at **src/main/webapp/WEB-INF/** in the source tree. The **web.xml** configuration file in that directory is also used.
 
 ### Deployed .war file
 
