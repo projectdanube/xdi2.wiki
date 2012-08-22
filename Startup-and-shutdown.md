@@ -24,7 +24,7 @@ In production mode, the typical way of starting the XDI2 server is to deploy a .
 
 The process of deploying the .war file varies depending on your servlet container.
 
-The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/* directory of the web application. The **web.xml** configuration file in that directory is also used.
+The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/** directory of the web application. The **web.xml** configuration file in that directory is also used.
 
 ### Standalone mode
 
