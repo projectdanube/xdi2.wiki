@@ -8,7 +8,7 @@ All of these ways use the main XDI2 **applicationContext.xml** configuration fil
 
 ### mvn jetty:run
 
-The simplest way to start the XDI2 server for testing purposes it to use the Maven Jetty plugin:
+The simplest way to start the XDI2 server for testing purposes is to use the Maven Jetty plugin:
 
 	cd server-war
 	mvn jetty:run
