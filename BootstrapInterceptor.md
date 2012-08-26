@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.interceptor.impl.BootstrapInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/BootstrapInterceptor.html)**: An XDI messaging target backed by some implementation of the Graph interface. 
+* **[xdi2.messaging.target.interceptor.impl.BootstrapInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/BootstrapInterceptor.html)**
 
 ### Properties
 
