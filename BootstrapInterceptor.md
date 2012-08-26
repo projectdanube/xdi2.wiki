@@ -1,4 +1,8 @@
-This [[interceptor|interceptors]] can initialize an empty XDI graph with basic bootstrapping data, such as the owner XRI of the graph, a shared secret, and an initial "root" link contract".
+This [[interceptor|interceptors]] can initialize an empty XDI graph with basic bootstrapping data, such as the owner XRI of the graph, a shared secret, and an initial "root link contract".
+
+### Interfaces and Classes
+
+* **[xdi2.messaging.target.interceptor.impl.BootstrapInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/graph/BootstrapInterceptor.html)**: An XDI messaging target backed by some implementation of the Graph interface. 
 
 ### Properties
 
