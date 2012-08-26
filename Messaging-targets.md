@@ -2,6 +2,8 @@ Messaging targets are an important concept of the [[xdi2-messaging]] and [[xdi2-
 
 A messaging target can be mounted by the [[endpoint registry]] of the [[xdi2-server]] component and exposed as an XDI endpoint that can receive and process XDI messages.
 
+Some messaging targets have an owner, which is expressed as an XRI.
+
 The by far most important messaging target is the [[GraphMessagingTarget]], which can expose a native XDI graph from the [[xdi2-core]] component.
 
 ### Interfaces and Classes
