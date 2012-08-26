@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] can initialize an empty XDI graph with basic bootstrapping data, such as the owner XRI of the graph, a shared secret, and an initial "root link contract".
+This [[interceptor|interceptors]] throws an exception when $add, $mod or $del operations are attempted on certain XDI addresses.
 
 ### Interfaces and Classes
 
