@@ -29,14 +29,14 @@ With the above information, the following data will be added to an empty graph:
 	()/()/(=!91F2.8153.F600.AE24)
 	()/()/=!91F2.8153.F600.AE24
 	()/()/=markus
-	$do/()/$!($if)
-	$do$!($if)/()/$*($and)
-	$do$!($if)$*($and)/()/$!2db39321-f1af-4228-903c-3628b89de1cb
+	$do/()/$if
+	$do$if/()/$*($and)
+	$do$if$*($and)/()/$!7f378d9f-02ec-4273-84e0-ffbf81a42e15
 	$secret/()/$!($token)
 	()/$is$is/(=!91F2.8153.F600.AE24)
 	$do/$all/()
 	$do/$is$do/=!91F2.8153.F600.AE24
 	(=!91F2.8153.F600.AE24)/$is/()
 	=markus/$is/=!91F2.8153.F600.AE24
-	$do$!($if)$*($and)$!2db39321-f1af-4228-903c-3628b89de1cb/!/(data:,xdi.getGraphValue%28'$secret$!%28$token%29'%29%20==%20xdi.getMessageProperty%28'$secret$!%28$token%29'%29)
+	$do$if$*($and)$!7f378d9f-02ec-4273-84e0-ffbf81a42e15/!/(data:,xdi.getGraphValue%28'$secret$!%28$token%29'%29%20==%20xdi.getMessageProperty%28'$secret$!%28$token%29'%29)
 	$secret$!($token)/!/(data:,s3cret)
