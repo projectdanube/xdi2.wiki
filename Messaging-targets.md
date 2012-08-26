@@ -6,7 +6,7 @@ The by far most important MessagingTarget is the GraphMessagingTarget, which can
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.MessagingTarget](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/MessagingTarget.html)**: A MessagingGraph can process XDI messages and produce a result graph. 
+* **[xdi2.messaging.target.MessagingTarget](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/MessagingTarget.html)**: A MessagingTarget can process XDI messages and produce a result graph. 
 * **[xdi2.messaging.target.AddressHandler](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/AddressHandler.html)**: An AddressHandler can execute an XDI operation against an address.
 * **[xdi2.messaging.target.StatementHandler](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/StatementHandler.html)**: A StatementHandler can execute an XDI operation against a statement given in a cross-reference.
 * **[xdi2.messaging.target.ExecutionContext](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/ExecutionContext.html)**: MessagingTargets as well as Contributors and Interceptors can use the ExecutionContext to store and share state. 
