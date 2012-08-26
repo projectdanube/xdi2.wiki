@@ -1,4 +1,4 @@
-This is an important [[messaging target]], which can expose a native XDI graph from the [[xdi2-core]] component.
+This is an important [messaging target](messaging targets), which can expose a native XDI graph from the [[xdi2-core]] component.
 
 ### Interfaces and Classes
 
