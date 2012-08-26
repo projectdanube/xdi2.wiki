@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] checks if the recipient authority of a message matches the owner of the messaging target.
+This [[interceptor|interceptors]] checks if the recipient authority of a message matches the owner of the [messaging target](messaging targets).
 
 ### Interfaces and Classes
 
