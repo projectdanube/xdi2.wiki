@@ -10,6 +10,10 @@ This [messaging target](messaging targets) can expose a native XDI graph from th
 
 ### Example Spring Bean
 
+	<bean id="graphfactory1" class="xdi2.core.impl.memory.MemoryGraphFactory" />
+
+	<bean id="graph1" factory-bean="graphfactory1" factory-method="openGraph" />
+
 	<bean name="/mem-graph" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
 		<property name="graph" ref="graph1" />
 	</bean>
