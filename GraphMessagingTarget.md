@@ -1,4 +1,4 @@
-This [messaging target](messaging targets) can expose a native XDI graph from the [[xdi2-core]] component.
+This [messaging target](messaging targets) can expose a native XDI graph from the [[xdi2-core]] component at an XDI endpoint.
 
 ### Interfaces and Classes
 
