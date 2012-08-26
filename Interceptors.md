@@ -2,7 +2,7 @@ Interceptors are an important concept of the [[xdi2-messaging]] and [[xdi2-serve
 
 ### Implementation and Use of Interceptors
 
-The interceptors of the [[xdi2-messaging]] component can augment the functionality of [[messaging targets]]. The EndpointServletInterceptor of the [[xdi2-server-logic]] component can augment the functionality to the [[endpoint servlet]].
+The interceptors of the [[xdi2-messaging]] component can augment the functionality of [[messaging targets]]. The EndpointServletInterceptor of the [[xdi2-server]] component can augment the functionality to the [[endpoint servlet]].
 
 A single class can implement multiple interceptor interfaces. For example, an interceptor might need to be called before each message is executed, and when an operation is executed on an XDI statement or an XDI address. Therefore, this interceptor would implement the MessageInterceptor and the TargetInterceptor interfaces.
 
