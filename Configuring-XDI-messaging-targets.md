@@ -6,7 +6,7 @@ The [Java Spring Framework](http://www.springsource.org/) and its Inversion of C
 
 Every Spring bean in the **applicationContext.xml** configuration file whose name starts with a slash ('/') is expected to be a messaging target. The bean name becomes the relative path at which the messaging target is "mounted" and exposed as an XDI endpoint that can receive and process incoming XDI messages.
 
-Many important classes of the XDI² library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces.
+Many important classes of the XDI² library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces of the [[xdi2-core]] component.
 
 ## A Simple XDI Endpoint
 
