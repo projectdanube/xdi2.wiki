@@ -61,7 +61,7 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 		</property>
 	</bean>
 
-### Adding a new messaging target
+### Adding a new messaging target to the registry
 
 With the above configuration in place, an XDI client could send an XDI message like the following to add a remote root to the registry graph, which effectively instantiates a new messaging target:
 
@@ -74,7 +74,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 
 The new messaging target then becomes available at the relative path **/users/=!3333** and is initialized with a [[BootstrapInterceptor]].
 
-### Removing a messaging target
+### Removing a messaging target from the registry
 
 An XDI client can also send an XDI message to remove a remote root from the registry graph, which effectively removes the corresponding messaging target:
 
