@@ -14,3 +14,4 @@ A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFacto
 
 * [Redis](http://redis.io/) - In-memory key/value store
 * [Cassandra](http://cassandra.apache.org/) - Scalable, distributed key/value store
+* [PostgreSQL](http://www.postgresql.org/) - Well-established relational database server
