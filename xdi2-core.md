@@ -7,6 +7,7 @@ Implementation of the XDI graph model and basic features [.jar]
 * [[How to (de-)serialize XDI graphs]]
 * [[How to work with multiplicity]]
 * [[How to work with dictionaries]]
+* [[How to work with literal data types]]
 * [[How to work with link contracts and policies]]
 
 ### Maven Dependency
