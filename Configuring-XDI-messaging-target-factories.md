@@ -73,3 +73,14 @@ With the above configuration in place, an XDI client could send an XDI message l
 	@!9999$($msg)$(!1)$do/$add/(=!3333$secret$!($token)/!/(data:,newsecret))
 
 The new messaging target then becomes available at the relative path **/users/=!3333** and is initialized with a [[BootstrapInterceptor]].
+
+### Removing a messaging target
+
+An XDI client can also send an XDI message to remove a remote root from the registry graph, which effectively removes the corresponding messaging target:
+
+	@!9999$($msg)$(!1)/$is()/(@!9999)
+	@!9999$($msg)$(!1)/$do/$do
+	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
+	@!9999$($msg)$(!1)$do/$del/(=!3333)
+
+After this, the messaging target at the relative path **/users/=!3333** no longer exists, and the server would return an HTTP 404 error.
