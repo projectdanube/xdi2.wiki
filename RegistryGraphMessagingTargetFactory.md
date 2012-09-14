@@ -4,6 +4,11 @@ This is a useful [messaging target factory](messaging target factories) that use
 
 * **[xdi2.server.factory.impl.RegistryGraphMessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/impl/graph/RegistryGraphMessagingTargetFactory.html)**
 
+### Properties
+
+* **graphFactory**: The **GraphFactory** to use for creating new instances of the [[GraphMessagingTarget]].
+* **registryGraph** The **Graph** to use to determine what messaging targets to create.
+
 ### Example Configuration
 
 The following configuration sets up the RegistryGraphMessagingTargetFactory at the relative path **/users/***:
