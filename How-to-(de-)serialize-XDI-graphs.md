@@ -65,4 +65,7 @@ For example, to serialize a graph with implied context statements and pretty-pri
 
 ### See also
 
-* [XdiGraphModel](https://wiki.oasis-open.org/xdi/XdiGraphModel) on the OASIS XDI TC wiki
+* [https://wiki.oasis-open.org/xdi/SerializationFormats](https://wiki.oasis-open.org/xdi/https://wiki.oasis-open.org/xdi/SerializationFormats) on the OASIS XDI TC wiki
+* [https://wiki.oasis-open.org/xdi/XdiDisplayFormat](https://wiki.oasis-open.org/xdi/https://wiki.oasis-open.org/xdi/XdiDisplayFormat) on the OASIS XDI TC wiki
+* [https://wiki.oasis-open.org/xdi/JSONSerializationRules](https://wiki.oasis-open.org/xdi/https://wiki.oasis-open.org/xdi/JSONSerializationRules) on the OASIS XDI TC wiki
+* [https://wiki.oasis-open.org/xdi/SerializationStatementOrder](https://wiki.oasis-open.org/xdi/https://wiki.oasis-open.org/xdi/SerializationStatementOrder) on the OASIS XDI TC wiki
