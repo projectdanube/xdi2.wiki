@@ -37,7 +37,7 @@ Or the **parseGraph()** methods on the **GraphFactory** interface:
 
 	String graphString = ...;
 	GraphFactory graphFactory = MemoryGraphFactory.getInstance();
-	Graph graph = graphFactory.parseGraph(graphString, "XDI/JSON", null);
+	Graph graph = graphFactory.parseGraph(graphString, "XDI/JSON", null);	// opens a graph and fills it with serialized data from a string
 
 ### See also
 
