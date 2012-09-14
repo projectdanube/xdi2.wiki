@@ -9,9 +9,7 @@ Given an implementation of the **Graph** interface, the [[xdi2-core]] component 
 
 ### Example
 
-To de-serialize a graph (i.e. read a graph from a string, file, stream, etc.), an instance of the **XDIReader** interface is needed. An **XDIReader** can be obtained in a number of ways using the **XDIReaderRegistry**.
-
-Example:
+To de-serialize a graph (i.e. read a graph from a string, file, stream, etc.), an instance of the **XDIReader** interface is needed. An **XDIReader** can be obtained in a number of ways using the **XDIReaderRegistry**:
 
 	Graph graph = MemoryGraphFactory.getInstance().openGraph();
 	XDIReader reader = XDIReaderRegistry.forFormat("XDI/JSON", null);
@@ -21,9 +19,7 @@ There is also an implementation of **XDIReader** that attempts to detect the ser
 
 	XDIReader autoReader = XDIReaderRegistry.getAuto();
 
-To serialize a graph (i.e. write a graph to a string, file, stream, etc.), an instance of the **XDIWriter** interface is needed. An **XDIWriter** can be obtained in a number of ways using the **XDIWriterRegistry**.
-
-Example
+To serialize a graph (i.e. write a graph to a string, file, stream, etc.), an instance of the **XDIWriter** interface is needed. An **XDIWriter** can be obtained in a number of ways using the **XDIWriterRegistry**:
 
 	Graph graph = ...;
 	XDIWriter writer = XDIWriterRegistry.forFormat("XDI DISPLAY", null);
