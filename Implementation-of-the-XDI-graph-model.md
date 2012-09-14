@@ -1,4 +1,4 @@
-In XDI2, the XDI graph model is implemented by a small set of Java interfaces, which are implemented by a number of different [backend storage mechanisms](Available-backend-storage-for-XDI-graphs).
+In XDI2, the XDI graph is modeled by a small set of Java interfaces, which are implemented by a number of different [backend storage mechanisms](Available-backend-storage-for-XDI-graphs).
 
 To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
 
