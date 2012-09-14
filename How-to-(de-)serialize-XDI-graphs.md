@@ -1,4 +1,4 @@
-Given an implementation of the **Graph** interface, the [[xdi2-core]] component provides classes to (de-)serialize that graph, i.e. to read/write it from/to a string. This is done using one of the supported serialization formats, such as **XDI/JSON** or **XDI DISPLAY**. Note that these serialization formats are loss-less, i.e. no matter which format is used, the XDI graph remains the same.
+Given an implementation of the **Graph** interface, the [[xdi2-core]] component provides classes to (de-)serialize that graph, i.e. to read/write it from/to a string, file, stream, etc. This is done using one of the supported serialization formats, such as **XDI/JSON** or **XDI DISPLAY**. Note that these serialization formats are loss-less, i.e. no matter which format is used, the XDI graph remains the same.
 
 ### Interfaces and Classes
 
