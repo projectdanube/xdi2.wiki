@@ -37,7 +37,31 @@ Or the **parseGraph()** methods on the **GraphFactory** interface:
 
 	String graphString = ...;
 	GraphFactory graphFactory = MemoryGraphFactory.getInstance();
-	Graph graph = graphFactory.parseGraph(graphString, "XDI/JSON", null);	// opens a graph and fills it with serialized data from a string
+	Graph graph = graphFactory.parseGraph(graphString, "XDI/JSON", null);	// opens and parses a serialized graph
+
+### Parameters
+
+Both **XDIReader** and **XDIWriter** implementations may take parameters to control their functionality. For example, this includes whether implied context statements are serialized or not, or whether pretty-printing should be enabled.
+
+The following parameters are available for **XDIReader** implementations:
+
+ * (currently none)
+
+The following parameters are available for **XDIWriter** implementations (not all implementations support all parameters):
+
+ * **"contexts"**: Set to 1 to enable serialization of implied context statements
+ * **"ordered"**: Set to 1 to enable ordering of statements
+ * **"pretty"**: Set to 1 to enable pretty-printing (i.e. additional whitespace)
+ * **"html"**: Set to 1 to enable HTML markup
+
+For example, to serialize a graph with implied context statements and pretty-printing turned on:
+
+	Graph graph = ...;
+	Properties parameters = new Properties();
+	parameters.setProperty(XDIWriterRegistry.PARAMETER_CONTEXTS, "1");
+	parameters.setProperty(XDIWriterRegistry.PARAMETER_PRETTY, "1");
+	XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON", parameters);
+	writer.write(graph, System.out);
 
 ### See also
 
