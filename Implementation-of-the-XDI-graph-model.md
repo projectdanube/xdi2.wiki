@@ -3,7 +3,7 @@ In XDI2, the XDI graph model is implemented by a small set of Java interfaces, w
 To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
 
 	MemoryGraphFactory graphFactory = new MemoryGraphFactory();
-        Graph graph = graphFactory.openGraph();
+	Graph graph = graphFactory.openGraph();
 
 Some implementations of **GraphFactory** support parameters, e.g. the **BDBGraphFactory** supports specifying the path to a BDB database that should be used for storage. Example:
 
