@@ -1,4 +1,4 @@
-Messaging target factories are an important concept of the [[xdi2-server]] component. They make it possible to dynamically create [[messaging targets]] to process incoming XDI messages.
+Messaging target factories are an important concept of the [[xdi2-server]] component. They make it possible to dynamically create [[messaging targets]] at runtime.
 
 A messaging target factory can be mounted by the [[endpoint registry]] of the [[xdi2-server]] component.
 
@@ -6,4 +6,4 @@ The by far most important messaging target is the [[RegistryGraphMessagingTarget
 
 ### Interfaces and Classes
 
-* **[xdi2.server.factory.MessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/MessagingTargetFactory.html)**: A MessagingTargetFactory can dynamically create MessagingTargets to process incoming XDI messages.
+* **[xdi2.server.factory.MessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/MessagingTargetFactory.html)**: A MessagingTargetFactory can dynamically create MessagingTargets at runtime.
