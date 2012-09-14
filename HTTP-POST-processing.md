@@ -1,6 +1,6 @@
 This diagram shows how the [[xdi2-server]] processes an incoming HTTP POST request.
 
-This involves finding the [[messaging target|messaging targets]] to which the request applies, parsing the request, executing it against the messaging target, and sending the result.
+This involves finding the [[messaging target|messaging targets]] and [messaging target factory](messaging target factories) to which the request applies, parsing the request, executing it against the messaging target, and sending the result.
 
 ![XDI2-HTTP-POST.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-HTTP-POST.png)
 
