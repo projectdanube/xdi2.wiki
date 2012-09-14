@@ -29,6 +29,7 @@ Implementation of the XDI graph model and basic features [.jar]
 	import xdi2.core.Relation;
 	import xdi2.core.impl.memory.MemoryGraphFactory;
 	import xdi2.core.io.XDIWriterRegistry;
+	import xdi2.core.util.StatementUtil;
 	import xdi2.core.xri3.impl.XRI3Segment;
 	import xdi2.core.xri3.impl.XRI3SubSegment;
 	
@@ -36,7 +37,7 @@ Implementation of the XDI graph model and basic features [.jar]
 	
 		public static void main(String[] args) throws Exception {
 	
-			// create a simple graph
+			// create a simple graph with context nodes, a relation, and a literal
 	
 			Graph graph = MemoryGraphFactory.getInstance().openGraph();
 	
@@ -47,7 +48,17 @@ Implementation of the XDI graph model and basic features [.jar]
 			Relation relation = markus.createRelation(new XRI3Segment("+friend"), animesh);
 			Literal literal = name.createLiteral("Markus Sabadello");
 	
-			// write it in different serialization formats
+			// write some statements from our graph
+	
+			System.out.println("Statement associated with a context node: " + markus.getStatement());
+			System.out.println("Statement associated with a relation: " + relation.getStatement());
+			System.out.println("Statement associated with a literal: " + literal.getStatement());
+	
+			// we can also add a whole new statement to the graph
+	
+			graph.addStatement(StatementUtil.fromString("=alice/+friend/=bob"));
+	
+			// write the whole graph in different serialization formats
 	
 			System.out.println("Serialization in XDI/JSON: \n");
 			XDIWriterRegistry.forFormat("XDI/JSON", null).write(graph, System.out);
@@ -55,12 +66,6 @@ Implementation of the XDI graph model and basic features [.jar]
 	
 			System.out.println("Serialization in XDI statements:\n");
 			XDIWriterRegistry.forFormat("XDI DISPLAY", null).write(graph, System.out);
-	
-			// write the statement associated with a context node
-	
-			System.out.println("Statement associated with a context node: " + markus.getStatement());
-			System.out.println("Statement associated with a relation: " + relation.getStatement());
-			System.out.println("Statement associated with a literal: " + literal.getStatement());
 	
 			// close the graph
 	
