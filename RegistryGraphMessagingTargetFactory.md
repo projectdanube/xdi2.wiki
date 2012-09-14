@@ -2,7 +2,7 @@ This is a useful [messaging target factory](messaging target factories) that use
 
 ### Interfaces and Classes
 
-* **[xdi2.server.factory.impl.RegistryGraphMessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/impl/graph/RegistryGraphMessagingTargetFactory.html)**
+* **[xdi2.server.factory.impl.RegistryGraphMessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/impl/RegistryGraphMessagingTargetFactory.html)**
 
 ### Properties
 
