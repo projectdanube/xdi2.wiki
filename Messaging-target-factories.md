@@ -2,7 +2,7 @@ Messaging target factories are an important concept of the [[xdi2-server]] compo
 
 A messaging target factory can be mounted by the [[endpoint registry]] of the [[xdi2-server]] component.
 
-The by far most important messaging target is the [[RegistryGraphMessagingTargetFactory]], which can dynamically create messaging targets based on the contents of a "registry graph".
+The by far most important messaging target factory is the [[RegistryGraphMessagingTargetFactory]], which can dynamically create messaging targets based on the contents of a "registry graph". Another messaging target factory is the [[AnyGraphMessagingTargetFactory]].
 
 ### Interfaces and Classes
 
