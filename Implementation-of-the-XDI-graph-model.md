@@ -20,7 +20,7 @@ Once a **Graph** has been opened, the API provides a wide range of methods to wo
 	Literal literal = name.createLiteral("Markus Sabadello");
 	Relation relation = markus.createRelation(new XRI3Segment("+friend"), animesh);
 
-An XDI graph can also be thought of consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
+An XDI graph can also be thought of as consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
 
 	System.out.println("Statement associated with a context node: " + markus.getStatement());
 	System.out.println("Statement associated with a relation: " + relation.getStatement());
