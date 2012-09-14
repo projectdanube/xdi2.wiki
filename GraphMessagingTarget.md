@@ -8,7 +8,9 @@ This [messaging target](messaging targets) can expose a native XDI graph from th
 
 * **graph**: The XDI graph to expose.
 
-### Example Spring Bean
+### Example Configuration
+
+The following configuration sets up the GraphMessagingTargetat the relative path **/mem-graph/**:
 
 	<bean id="graphfactory1" class="xdi2.core.impl.memory.MemoryGraphFactory" />
 
