@@ -12,6 +12,10 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 * [[Configuring XDI messaging target factories]]
 * [[Endpoint servlet]]
 * [[Endpoint registry]]
+* [[Interceptors]]
+  * [[DebugEndpointServletInterceptor]]
+  * [[RedirectEndpointServletInterceptor]]
+  * [[XriResolutionEndpointServletInterceptor]]
 * [[HTTP POST processing]]
 
 ### Quickstart
