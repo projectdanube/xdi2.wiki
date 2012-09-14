@@ -1,5 +1,16 @@
 In XDI2, the XDI graph is modeled by a small set of Java interfaces in the [[xdi2-core]] component, which are implemented by a number of different [backend storage mechanisms](Available-backend-storage-for-XDI-graphs).
 
+### Interfaces and Classes
+
+* **[xdi2.core.GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFactory.html)**: XDI graph factory
+* **[xdi2.core.Graph](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Graph.html)**: XDI graph interface
+* **[xdi2.core.ContextNode](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/ContextNode.html)**: XDI context node interface
+* **[xdi2.core.Relation](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Relation.html)**: XDI relation interface
+* **[xdi2.core.Literal](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Literal.html)**: XDI literal interface
+* **[xdi2.core.Statement](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Statement.html)**: XDI statement interface
+
+### Example
+
 To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
 
 	MemoryGraphFactory graphFactory = new MemoryGraphFactory();
@@ -31,15 +42,6 @@ An XDI graph can also be thought of as consisting of a set of statements, which 
 At the end, a **Graph** should be closed. Example:
 
 	graph.close();
-
-### Interfaces and Classes
-
-* **[xdi2.core.GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFactory.html)**: XDI graph factory
-* **[xdi2.core.Graph](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Graph.html)**: XDI graph interface
-* **[xdi2.core.ContextNode](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/ContextNode.html)**: XDI context node interface
-* **[xdi2.core.Relation](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Relation.html)**: XDI relation interface
-* **[xdi2.core.Literal](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Literal.html)**: XDI literal interface
-* **[xdi2.core.Statement](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Statement.html)**: XDI statement interface
 
 ### See also
 
