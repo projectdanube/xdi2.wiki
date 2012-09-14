@@ -6,4 +6,4 @@ The by far most important messaging target is the [[RegistryGraphMessagingTarget
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.MessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/MessagingTargetFactory.html)**: A MessagingTargetFactory can dynamically create MessagingTargets to process incoming XDI messages.
+* **[xdi2.server.factory.MessagingTargetFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/factory/MessagingTargetFactory.html)**: A MessagingTargetFactory can dynamically create MessagingTargets to process incoming XDI messages.
