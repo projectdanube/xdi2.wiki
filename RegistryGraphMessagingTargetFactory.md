@@ -1,5 +1,7 @@
 This is a useful [messaging target factory](messaging target factories) that uses an XDI graph as a basis to decide what [messaging targets](messaging targets) to create. Basically, every remote root node in that "registry graph" becomes a messaging target. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a messaging target.
 
+### Example Configuration
+
 The following configuration sets up the RegistryGraphMessagingTargetFactory at the relative path **/users/***:
 
 	<!-- MESSAGING TARGET FACTORY at /users/* -->
