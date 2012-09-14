@@ -40,3 +40,7 @@ At the end, a **Graph** should be closed. Example:
 * **[xdi2.core.Relation](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Relation.html)**: XDI relation interface
 * **[xdi2.core.Literal](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Literal.html)**: XDI literal interface
 * **[xdi2.core.Statement](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Statement.html)**: XDI statement interface
+
+### See also
+
+* [XdiGraphModel](https://wiki.oasis-open.org/xdi/XdiGraphModel) on the OASIS XDI TC wiki
