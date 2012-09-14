@@ -1,3 +1,37 @@
+In XDI2, the XDI graph model is implemented by a small set of Java interfaces, which are implemented by a number of different [backend storage mechanisms](Available-backend-storage-for-XDI-graphs).
+
+To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
+
+	MemoryGraphFactory graphFactory = new MemoryGraphFactory();
+        Graph graph = graphFactory.openGraph();
+
+Some implementations of **GraphFactory** support parameters, e.g. the **BDBGraphFactory** supports specifying the path to a BDB database that should be used for storage. Example:
+
+	BDBGraphFactory graphFactory = new BDBGraphFactory();
+	graphFactory.setDatabasePath("/path/to/my/database/");
+	Graph graph = graphFactory.openGraph();
+
+Once a **Graph** has been opened, the API provides a wide range of methods to work on the **ContextNode**, **Relation**, and **Literal** interfaces. Example:
+
+        ContextNode root = graph.getRootContextNode();
+        ContextNode markus = root.createContextNode(new XRI3SubSegment("=markus"));
+        ContextNode animesh = root.createContextNode(new XRI3SubSegment("=animesh"));
+        ContextNode name = markus.createContextNode(new XRI3SubSegment("+name"));
+        Literal literal = name.createLiteral("Markus Sabadello");
+	Relation relation = markus.createRelation(new XRI3Segment("+friend"), animesh);
+
+An XDI graph can also be thought of consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
+
+	System.out.println("Statement associated with a context node: " + markus.getStatement());
+	System.out.println("Statement associated with a relation: " + relation.getStatement());
+	System.out.println("Statement associated with a literal: " + literal.getStatement());
+
+	graph.addStatement(StatementUtil.fromString("=alice/+friend/=bob"));
+
+At the end, a **Graph** should be closed. Example:
+
+	graph.close();
+
 ### Interfaces and Classes
 
 * **[xdi2.core.GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFactory.html)**: XDI graph factory
@@ -5,3 +39,4 @@
 * **[xdi2.core.ContextNode](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/ContextNode.html)**: XDI context node interface
 * **[xdi2.core.Relation](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Relation.html)**: XDI relation interface
 * **[xdi2.core.Literal](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Literal.html)**: XDI literal interface
+* **[xdi2.core.Statement](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Statement.html)**: XDI statement interface
