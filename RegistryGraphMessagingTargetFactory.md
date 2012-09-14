@@ -71,6 +71,6 @@ An XDI client can also send an XDI message to remove a remote root from the regi
 	@!9999$($msg)$(!1)$($secret)$!($token)/!/(data:,s3cret)
 	@!9999$($msg)$(!1)$do/$del/(=!3333)
 	@!9999$($msg)$(!1)$do/$del/(=newuser)
-	@!9999$($msg)$(!1)$do/$del/=!3333$secret$!($token)
+	@!9999$($msg)$(!1)$do/$del/=!3333$($secret)$!($token)
 
 After this, the messaging target at the relative path **/users/=!3333** no longer exists, and the server would return an HTTP 404 error.
