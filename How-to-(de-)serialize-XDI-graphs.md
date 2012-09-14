@@ -13,7 +13,7 @@ To de-serialize a graph (i.e. read a graph from a string, file, stream, etc.), a
 
 	Graph graph = MemoryGraphFactory.getInstance().openGraph();
 	XDIReader reader = XDIReaderRegistry.forFormat("XDI/JSON", null);
-	reader.read(graph, new FileReader(new File("myxdigraph.json"));
+	reader.read(graph, new FileReader(new File("myxdigraph.json")));
 
 There is also an implementation of **XDIReader** that attempts to detect the serialization format automatically:
 
