@@ -6,8 +6,8 @@ This is a useful [messaging target factory](messaging target factories) that use
 
 ### Properties
 
-* **graphFactory**: The **GraphFactory** to use for creating new instances of the [[GraphMessagingTarget]].
-* **registryGraph** The **Graph** to use to determine what messaging targets to create.
+* **graphFactory**: The graph factory to use for creating new instances of the [[GraphMessagingTarget]].
+* **registryGraph**: The graph to use to determine what messaging targets to create.
 
 ### Example Configuration
 
