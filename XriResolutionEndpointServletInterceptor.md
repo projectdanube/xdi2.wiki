@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] enables the XDI2 server to also act as an XRI Resolution server
+This [[interceptor|interceptors]] uses an XDI graph to enable the XDI2 server to also act as an XRI Resolution 2.0 server. Basically, every remote root node in that "registry graph" becomes a resolvable XRI. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a messaging target.
 
 ### Interfaces and Classes
 
@@ -6,7 +6,7 @@ This [[interceptor|interceptors]] enables the XDI2 server to also act as an XRI 
 
 ### Properties
 
-* **resolvePath**: The relative path at which the XDI2 server will respond to XRI Resolution requests.10
+* **resolvePath**: The relative path at which the XDI2 server will respond to XRI Resolution 2.0 requests.
 * **targetPath**: The relative path of XDI endpoints for the resolvable XRIs.
 * **registryGraph**: The XDI graph to use to determine what XRIs can be resolved.
 
@@ -17,6 +17,28 @@ This [[interceptor|interceptors]] enables the XDI2 server to also act as an XRI 
 		<property name="targetPath" value="/users" />
 		<property name="registryGraph" ref="registrygraph" />
 	</bean>
+
+### Parent Authority Resolution Service Endpoint (SEP)
+
+In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must include an Authority Resolution Service Endpoint that correctly points to the XDI2 server. For example, assuming an I-Name **@org** with I-Number **@!9999**, and assuming an XDI2 server running at **http://myxdi2server.org/xdi/**:
+
+	<XRDS ref="xri://@!9999">
+		<XRD version="2.0">
+			<ProviderID>xri://@</ProviderID>
+			<LocalID>!9999</LocalID>
+			<CanonicalID>@!9999</CanonicalID>
+			<Service priority="10">
+				<ProviderID>xri://@!9999</ProviderID>
+				<Type select="true">xri://$res*auth*($v*2.0)</Type>
+				<MediaType select="true">application/xrds+xml</MediaType>
+				<URI append="qxri" priority="1">http://myxdi2server.org/xdi/resolve/</URI>
+			</Service>
+		</XRD>
+	</XRDS>
+
+Further assuming that the "registry graph" contains the I-Number subsegment **!1234**, the XRI **@!9999!1234** should be resolvable according XRI Resolution 2.0, for example by using the following XRI resolution services:
+* http://xri.net/@!9999!1234?_xrd_r=application/xrds+xml;debug=1;sep=false
+* http://xri2xdi.net/@!9999!1234
 
 ### See also
 
