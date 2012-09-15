@@ -36,7 +36,7 @@ In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must 
 		</XRD>
 	</XRDS>
 
-Further assuming that the "registry graph" contains the I-Number subsegment **!1234**, the XRI **@!9999!1234** should be resolvable according XRI Resolution 2.0, for example by using the following XRI resolution services:
+Further assuming that the "registry graph" contains the remote root node **(!1234)**, the XRI **@!9999!1234** should be resolvable according XRI Resolution 2.0, for example by using the following XRI resolution services:
 * http://xri.net/@!9999!1234?_xrd_r=application/xrds+xml;debug=1;sep=false
 * http://xri2xdi.net/@!9999!1234
 
