@@ -42,10 +42,10 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 		<property name="interceptors">
 			<util:list>
 				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-					<property name="bootstrapOwner" value="@!9999" />
+					<property name="bootstrapOwner" value="=!BDF3.1FB.E70C.3958" />
 					<property name="bootstrapOwnerSynonyms">
 						<util:list>
-							<value>@myorg</value>
+							<value>=danube</value>
 						</util:list>
 					</property>
 					<property name="bootstrapSharedSecret" value="s3cret" />
@@ -64,24 +64,24 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 
 With the above configuration in place, an XDI client could send an XDI message like the following to add a remote root to the registry graph, which effectively instantiates a new messaging target:
 
-	@!9999$($msg)$(!1)/$is()/(@!9999)
-	@!9999$($msg)$(!1)/$do/$do
-	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
-	@!9999$($msg)$(!1)$do/$add/(()/()/(=!3333))
-	@!9999$($msg)$(!1)$do/$add/((=newuser)/$is/(=!3333))
-	@!9999$($msg)$(!1)$do/$add/(=!3333$secret$!($token)/!/(data:,newsecret))
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$is()/(=!BDF3.1FB.E70C.3958)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$do/$do
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(()/()/(=!BDF3.1FB.E70C.3958!3333))
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/((=danube*newuser)/$is/(=!BDF3.1FB.E70C.3958!3333))
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(=!BDF3.1FB.E70C.3958!3333$secret$!($token)/!/(data:,newsecret))
 
-The new messaging target then becomes available at the relative path **/users/=!3333** and is initialized with a [[BootstrapInterceptor]].
+The new messaging target then becomes available at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** and is initialized with a [[BootstrapInterceptor]].
 
 ### Removing a messaging target from the registry
 
 An XDI client can also send an XDI message to remove a remote root from the registry graph, which effectively removes the corresponding messaging target:
 
-	@!9999$($msg)$(!1)/$is()/(@!9999)
-	@!9999$($msg)$(!1)/$do/$do
-	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
-	@!9999$($msg)$(!1)$do/$del/(=!3333)
-	@!9999$($msg)$(!1)$do/$del/(=newuser)
-	@!9999$($msg)$(!1)$do/$del/=!3333
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$is()/(=!BDF3.1FB.E70C.3958)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$do/$do
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/(=!BDF3.1FB.E70C.3958!3333)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/(=danube*newuser)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/=!BDF3.1FB.E70C.3958!3333
 
-After this, the messaging target at the relative path **/users/=!3333** no longer exists, and the server would return an HTTP 404 error.
+After this, the messaging target at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** no longer exists, and the server would return an HTTP 404 error.
