@@ -66,10 +66,10 @@ With the above configuration in place, an XDI client could send an XDI message l
 
 	@!9999$($msg)$(!1)/$is()/(@!9999)
 	@!9999$($msg)$(!1)/$do/$do
-	@!9999$($msg)$(!1)$($secret)$!($token)/!/(data:,s3cret)
+	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
 	@!9999$($msg)$(!1)$do/$add/(()/()/(=!3333))
 	@!9999$($msg)$(!1)$do/$add/((=newuser)/$is/(=!3333))
-	@!9999$($msg)$(!1)$do/$add/(=!3333$($secret)$!($token)/!/(data:,newsecret))
+	@!9999$($msg)$(!1)$do/$add/(=!3333$secret$!($token)/!/(data:,newsecret))
 
 The new messaging target then becomes available at the relative path **/users/=!3333** and is initialized with a [[BootstrapInterceptor]].
 
@@ -79,7 +79,7 @@ An XDI client can also send an XDI message to remove a remote root from the regi
 
 	@!9999$($msg)$(!1)/$is()/(@!9999)
 	@!9999$($msg)$(!1)/$do/$do
-	@!9999$($msg)$(!1)$($secret)$!($token)/!/(data:,s3cret)
+	@!9999$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
 	@!9999$($msg)$(!1)$do/$del/(=!3333)
 	@!9999$($msg)$(!1)$do/$del/(=newuser)
 	@!9999$($msg)$(!1)$do/$del/=!3333
