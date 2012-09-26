@@ -25,10 +25,10 @@ In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must 
 	<XRDS ref="xri://@!9999">
 		<XRD version="2.0">
 			<ProviderID>xri://@</ProviderID>
-			<LocalID>!9999</LocalID>
-			<CanonicalID>@!9999</CanonicalID>
+			<LocalID>!BDF3.1FB.E70C.3958</LocalID>
+			<CanonicalID>=!BDF3.1FB.E70C.3958</CanonicalID>
 			<Service priority="10">
-				<ProviderID>xri://@!9999</ProviderID>
+				<ProviderID>xri://=!BDF3.1FB.E70C.3958</ProviderID>
 				<Type select="true">xri://$res*auth*($v*2.0)</Type>
 				<MediaType select="true">application/xrds+xml</MediaType>
 				<URI append="qxri" priority="1">http://myxdi2server.org/xdi/resolve/</URI>
@@ -36,9 +36,9 @@ In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must 
 		</XRD>
 	</XRDS>
 
-Further assuming that the "registry graph" contains the remote root node **(@!9999!1234)**, the XRI **@!9999!1234** should be resolvable according XRI Resolution 2.0, for example by using the following XRI resolution services:
-* http://xri.net/@!9999!1234?_xrd_r=application/xrds+xml;debug=1;sep=false
-* http://xri2xdi.net/@!9999!1234
+Further assuming that the "registry graph" contains the remote root node **(=!BDF3.1FB.E70C.3958!3333)**, the XRI **@!9999!1234** should be resolvable according XRI Resolution 2.0, for example by using the following XRI resolution services:
+* http://xri.net/=!BDF3.1FB.E70C.3958!3333?_xrd_r=application/xrds+xml;debug=1;sep=false
+* http://xri2xdi.net/=!BDF3.1FB.E70C.3958!3333
 
 ### See also
 
