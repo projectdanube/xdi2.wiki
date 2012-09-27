@@ -68,10 +68,18 @@ With the above configuration in place, an XDI client could send an XDI message l
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$do/$do
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(()/()/(=!BDF3.1FB.E70C.3958!3333))
-	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/((=danube*newuser)/$is/(=!BDF3.1FB.E70C.3958!3333))
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/((=!BDF3.1FB.E70C.3958*newuser)/$is/(=!BDF3.1FB.E70C.3958!3333))
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(=!BDF3.1FB.E70C.3958!3333$secret$!($token)/!/(data:,newsecret))
 
-The new messaging target then becomes available at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** and is initialized with a [[BootstrapInterceptor]].
+### Testing the new messaging target
+
+The new messaging target then becomes available at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** and is initialized with a [[BootstrapInterceptor]]. It could be accessed with a message like the following:
+
+	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)/$is()/(=!BDF3.1FB.E70C.3958!3333)
+	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)/$do/$do
+	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)$secret$!($token)/!/(data:,newsecret)
+	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)$do/$get/()
+
 
 ### Removing a messaging target from the registry
 
@@ -81,7 +89,7 @@ An XDI client can also send an XDI message to remove a remote root from the regi
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$do/$do
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/(=!BDF3.1FB.E70C.3958!3333)
-	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/(=danube*newuser)
+	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/(=!BDF3.1FB.E70C.3958*newuser)
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$del/=!BDF3.1FB.E70C.3958!3333
 
 After this, the messaging target at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** no longer exists, and the server would return an HTTP 404 error.
