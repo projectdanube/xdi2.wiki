@@ -73,7 +73,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 
 ### Testing the new messaging target
 
-The new messaging target then becomes available at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** and is initialized with a [[BootstrapInterceptor]]. It could be accessed with a message like the following:
+The new messaging target then becomes available at the relative path **/users/=!BDF3.1FB.E70C.3958!3333** and is initialized with a [[BootstrapInterceptor]]. It could be tested with a message like the following:
 
 	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)/$is()/(=!BDF3.1FB.E70C.3958!3333)
 	=!BDF3.1FB.E70C.3958!3333$($msg)$(!1)/$do/$do
