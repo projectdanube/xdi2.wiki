@@ -18,7 +18,7 @@ This [[interceptor|interceptors]] uses an XDI graph to enable the XDI2 server to
 		<property name="registryGraph" ref="registrygraph" />
 	</bean>
 
-### Parent Authority Resolution Service Endpoint (SEP)
+### Resolution Service Endpoint (SEP) for the Parent Authority
 
 In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must include an Authority Resolution Service Endpoint that correctly points to the XDI2 server. For example, assuming an I-Name **=danube** with I-Number **=!BDF3.1FB.E70C.3958**, and assuming an XDI2 server running at **http://xdi2.projectdanube.org/xdi/**:
 
