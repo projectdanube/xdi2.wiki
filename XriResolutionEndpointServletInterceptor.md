@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] uses an XDI graph to enable the XDI2 server to also act as an XRI Resolution 2.0 server. Basically, every remote root node in that "registry graph" becomes a resolvable XRI. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a messaging target.
+This [[interceptor|interceptors]] uses an XDI graph to enable the XDI2 server to also act as an XRI Resolution 2.0 server. Basically, every remote root node in that "registry graph" becomes a resolvable XRI. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a [messaging target](messaging targets).
 
 ### Interfaces and Classes
 
