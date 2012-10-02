@@ -75,8 +75,12 @@ This configuration file is used if the server is started as a web application (s
 			<url-pattern>/xdi/*</url-pattern>
 			<url-pattern>/xdi/</url-pattern>
 		</servlet-mapping>
-	
-		<!-- SPRING -->
+
+		<!-- LISTENERS -->
+
+		<listener>
+			<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
+		</listener>
 	
 		<listener>
 			<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
