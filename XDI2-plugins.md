@@ -9,7 +9,7 @@ Plugins can apply to any of the library's components, for example:
 
 A plugin is a single **.jar** file containing within itself any number of **.jar** files, all of which are added to the XDI2 library's classpath when the plugin is loaded.
 
-The typical contents of a plugin .jar file look like this:
+The typical contents of a plugin **.jar** file look like this:
 
 	/
 		xdi2-example-plugin-classes.jar
