@@ -27,7 +27,7 @@ To load plugins, the following call should be made before other XDI2 library cod
 
 	xdi2.core.plugins.PluginsLoader.loadPlugins("<path-to-plugins>");
 
-If null is passed as a parameter, the default path is assumed, which is **./plugins**.
+If **null** is passed as a parameter, the default path is assumed, which is **./plugins**.
 
 When running the [[xdi2-server]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml configuration file to load plugins from the default path:
 
