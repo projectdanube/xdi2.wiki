@@ -34,3 +34,7 @@ When running the [[xdi2-server]] or [[xdi2-webtools]] components, a servlet list
 	<listener>
 		<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
 	</listener>
+
+### Future Work
+
+The current plugin mechanism is very simple and light-weight. In the future, existing plugin frameworks such as [JPF](http://jpf.sourceforge.net/), [JSPF](http://code.google.com/p/jspf/), [ServiceLoader](http://docs.oracle.com/javase/6/docs/api/java/util/ServiceLoader.html) or [OSGi](http://www.osgi.org/Technology/HomePage) could be used.
