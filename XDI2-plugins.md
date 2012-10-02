@@ -29,7 +29,7 @@ To load plugins, the following call should be made before other XDI2 library cod
 
 If **null** is passed as a parameter, the default path is assumed, which is **./plugins**.
 
-When running the [[xdi2-server]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml configuration file to load plugins from the default path:
+When running the [[xdi2-server]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml [configuration file](Configuration files) to load plugins from the default path:
 
 	<listener>
 		<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
