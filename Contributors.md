@@ -1,4 +1,4 @@
-Contributors are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are used as an extensibility mechanism to provide additional data on top of a [[messaging target|messaging targets]]. For example, this can be used to fetch certain data from an external data source rather than from a local store.
+Contributors are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are used as an extensibility mechanism to provide additional data on top of a [[messaging target|messaging targets]]. Unlike [[interceptors]], they typically cover only a part of the addressing space of an XDI endpoint. For example, this can be used to fetch certain data from an external data source rather than from a local store.
 
 ### Implementation and Use of Contributors
 
