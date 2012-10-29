@@ -20,6 +20,7 @@ The [[xdi2-client]] component contains a resolver class which facilitates talkin
 	$xdi/()/$*($v)
 	$xdi$*($v)/()/$!1
 	(=!91F2.8153.F600.AE24)/()/$!($uri)
+	()/$is$is/(())
 	(())/$is/()
 	(=!91F2.8153.F600.AE24)$!($uri)/$is+/$xdi$*($v)$!1
 	=markus/$is/=!91F2.8153.F600.AE24
