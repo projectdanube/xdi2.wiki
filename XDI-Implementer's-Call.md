@@ -7,6 +7,6 @@
 ## Call Information
 
 This call is open for your comments and questions.
-It is held weekly on Tuesdays at 2pm US Eastern Time, and it is hosted by Neustar.
+It is held weekly on **Tuesdays at 2pm US Eastern Time**, and it is hosted by Neustar.
 
 Call details are announced on the [XDI2 Google Group](http://groups.google.com/group/xdi2), please join.
