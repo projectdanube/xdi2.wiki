@@ -1,3 +1,4 @@
+<img src="http://peacekeeper.github.com/xdi2/images/add-bubble.png" align="right">
 * Are you working on your own XDI implementation and want to share your experiences with others?
 * Do you want to use one of the existing XDI codebases and have questions on how to use it?
 * Are you planning to write a plugin or connector for an XDI server?
