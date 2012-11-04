@@ -4,7 +4,7 @@
 * Do you have an idea for something that could be done with XDI?
 * Do you have your own project and want to discuss possible synergies with XDI?
 
-# XDI Implementer's Call
+## Call Information
 
 This call is open for your comments and questions.
 It is held weekly on Tuesdays at 2pm US Eastern Time, and it is hosted by Neustar.
