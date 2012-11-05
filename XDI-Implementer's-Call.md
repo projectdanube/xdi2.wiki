@@ -10,4 +10,24 @@
 This call is open for your comments and questions.
 It is held weekly on **Tuesdays at 2pm US Eastern Time**, and it is hosted by Neustar.
 
-Call details are announced on the [XDI2 Google Group](http://groups.google.com/group/xdi2), please join.
+Neustar Webex: https://neustar.webex.com/neustar/j.php?J=653111951&PW=NNWU3MDI4NDIz
+
+	Meeting Number: 653 111 951
+	Meeting Password: 5474
+	 
+	-------------------------------------------------------
+	To join this meeting (Now from mobile devices!)
+	-------------------------------------------------------
+	1. Go to https://neustar.webex.com/neustar/j.php?J=653111951&PW=NNWU3MDI4NDIz
+	2. If requested, enter your name and email address.
+	3. If a password is required, enter the meeting password: 5474
+	4. Click "Join".
+	5. Follow the instructions that appear on your screen.
+	 
+	-------------------------------------------------------
+	Audio conference information
+	-------------------------------------------------------
+	To receive a call back, provide your phone number when you join the meeting, or call the number below and enter the access code.
+	Call-in toll number (US/Canada): 1-650-429-3300
+	 
+	Access code:653 111 951
