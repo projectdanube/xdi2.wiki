@@ -2,7 +2,7 @@ Contributors are an important concept of the [[xdi2-messaging]] and [[xdi2-serve
 
 ### Implementation and Use of Contributors
 
-Unlike [[messaging targets]] and [[interceptors]], whose functionality is typically the same or very similar across an entire local graph, contributors are more specialized and apply only to a certain part of the local graph, e.g. a single entity or attribute, or a context in which a user's data from an external data source is modeled. When implementing a contributor it usually makes sense to also create an XDI [dictionary](How-to-work-with-dictionaries), which may either serve a descriptive purpose, or may be actively used by the contributor for mapping purposes.
+Unlike [[messaging targets]] and [[interceptors]], whose functionality is typically the same or very similar across an entire local graph, contributors are more specialized and apply only to a certain part of the local graph, e.g. a single entity or attribute, or a context in which a user's data from an external data source is modeled. When implementing a contributor it usually makes sense to also create an XDI [dictionary](How-to-work-with-dictionaries), which may either serve a merely descriptive purpose, or may be actively used by the contributor for mapping purposes.
 
 ### Interfaces and Classes
 
