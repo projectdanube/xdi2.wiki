@@ -40,9 +40,9 @@ In order for XRI Resolution 2.0 to work with the XDI2 server, a parent XRI must 
 		</Service>
 	</XRD>
 
-Further assuming that the "registry graph" contains the remote root node **(=!BDF3.1FB.E70C.3958!3333)**, the XRI **=!BDF3.1FB.E70C.3958!3333** should be resolvable according to XRI Resolution 2.0, for example by using the following XRI resolution services:
+Further assuming that the "registry graph" contains the remote root node **(=!BDF3.1FB.E70C.3958!3333)**, the XRI **=!BDF3.1FB.E70C.3958!3333** should be resolvable according to XRI Resolution 2.0, for example by using the following services:
 * http://xri.net/=!BDF3.1FB.E70C.3958!3333?_xrd_r=application/xrds+xml;debug=1;sep=false
-* http://xri2xdi.net/=!BDF3.1FB.E70C.3958!3333
+* http://beta.xri.net/xdi2-xrinet/=!BDF3.1FB.E70C.3958!3333
 
 ### See also
 
