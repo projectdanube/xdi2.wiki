@@ -67,7 +67,6 @@ With the above configuration in place, an XDI client could send an XDI message l
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$is()/(=!BDF3.1FB.E70C.3958)
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)/$do/$do
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$secret$!($token)/!/(data:,s3cret)
-	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(()/()/(=!BDF3.1FB.E70C.3958!3333))
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/((=danube*newuser)/$is/(=!BDF3.1FB.E70C.3958!3333))
 	=!BDF3.1FB.E70C.3958$($msg)$(!1)$do/$add/(=!BDF3.1FB.E70C.3958!3333$secret$!($token)/!/(data:,newsecret))
 
