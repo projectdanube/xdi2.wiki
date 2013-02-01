@@ -8,7 +8,11 @@ A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFacto
 * **[xdi2.core.impl.keyvalue.map.MapGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapGraphFactory.html)**: Store based on Java's Map and Set interfaces
 * **[xdi2.core.impl.keyvalue.properties.PropertiesGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesGraphFactory.html)**: Store based on .properties files
 * **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based key/value store
-* **[xdi2.core.impl.file.FileGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/file/FileGraphFactory.html)**: Store based on text files containing serialized XDI data
+* **[xdi2.core.impl.wrapped.file.FileGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileGraphFactory.html)**: XDI graph stored in a text file
+* **[xdi2.core.impl.wrapped.url.URLGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLGraphFactory.html)**: XDI graph stored at a URL
+* **[xdi2.core.impl.wrapped.classpath.ClasspathGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathGraphFactory.html)**: XDI graph stored at a Java classpath
+
+Also see the [xdi2-cloudfabric](http://github.com/peacekeeper/xdi2-cloudfabric/) project.
 
 ### Ideas for future backend storage mechanisms
 
