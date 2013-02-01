@@ -12,7 +12,9 @@ A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFacto
 * **[xdi2.core.impl.wrapped.url.URLGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLGraphFactory.html)**: XDI graph stored at a URL
 * **[xdi2.core.impl.wrapped.classpath.ClasspathGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathGraphFactory.html)**: XDI graph stored at a Java classpath
 
-Also see the [xdi2-cloudfabric](http://github.com/peacekeeper/xdi2-cloudfabric/) project.
+### CloudFabric
+
+Also see the [xdi2-cloudfabric](http://github.com/peacekeeper/xdi2-cloudfabric/) project to use the CloudFabric Data API as backend storage for XDI2.
 
 ### Ideas for future backend storage mechanisms
 
