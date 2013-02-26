@@ -13,7 +13,7 @@ XDI2 can be programmatically configured to use a certain parser:
 
 	XDI3ParserRegistry.getInstance().setParser(new XDI3ParserManual());
 
-This can also be accomplished in the **applicationContext.xml** configuration file of the [[xdi2-server]] component. (See [[Configuration files]] for a description of this and other files)
+This can also be accomplished in the **applicationContext.xml** configuration file of the [[xdi2-server]] component. (See [[Configuration files]] for a description of this and other files):
 
 	<bean class="xdi2.core.xri3.parser.XDI3ParserRegistry" factory-method="getInstance">
 		<property name="parser">
