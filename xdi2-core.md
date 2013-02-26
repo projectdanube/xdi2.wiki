@@ -1,4 +1,4 @@
-Implementation of the XDI graph model and basic features [.jar]
+Implementation of the XDI graph model and several higher-level features [.jar]
 
 ### Topics
 
