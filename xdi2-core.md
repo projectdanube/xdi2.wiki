@@ -10,6 +10,7 @@ Implementation of the XDI graph model and basic features [.jar]
 * [[How to work with literal data types]]
 * [[How to work with link contracts and policies]]
 * [[XDI2 plugins]]
+* [[XRI parsers]]
 
 ### Maven Dependency
 
