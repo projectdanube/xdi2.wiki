@@ -7,7 +7,7 @@ Most of the functionality of the [[xdi2-core]] component requires an XRI parser 
 * **[xdi2.core.xri3.parser.aparse.XDI3ParserAParse](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/xri3/parser/aparse/XDI3ParserAParse.html)**: An XRI parser based on the aParse parser generator.
 * **[xdi2.core.xri3.parser.manual.XDI3ParserManual](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/xri3/parser/manual/XDI3ParserManual.html)**: An XRI parser implemented manually in pure Java.
 
-### Setting a parser (in code)
+### Specifying a parser
 
 XDI2 can be programmatically configured to use a certain parser:
 
