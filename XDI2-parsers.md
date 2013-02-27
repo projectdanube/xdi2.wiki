@@ -17,7 +17,7 @@ This can also be accomplished in the **applicationContext.xml** configuration fi
 
 	<bean class="xdi2.core.xri3.parser.XDI3ParserRegistry" factory-method="getInstance">
 		<property name="parser">
-			<bean class="xdi2.core.xri3.parser.apg.XDI3ParserAPG" />
+			<bean class="xdi2.core.xri3.parser.apg.XDI3ParserManual" />
 		</property>
 	</bean>
 
