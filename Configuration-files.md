@@ -11,12 +11,6 @@ Its basic structure is as follows:
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
 	
-		<!-- XDI FILTER -->
-	
-		<bean id="EndpointFilter" class="xdi2.server.EndpointFilter">
-			<property name="endpointServlet" ref="EndpointServlet" />
-		</bean>
-	
 		<!-- XDI SERVLET -->
 	
 		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy">
@@ -46,22 +40,6 @@ This configuration file is used if the server is started as a web application (s
 		id="WebApp_ID" version="2.5">
 	
 		<display-name>xdi2-server</display-name>
-	
-		<!-- XDI FILTER -->
-	
-		<filter>
-			<filter-name>EndpointFilter</filter-name>
-			<filter-class>org.springframework.web.filter.DelegatingFilterProxy</filter-class>
-			<init-param>
-				<param-name>targetFilterLifecycle</param-name>
-				<param-value>true</param-value>
-			</init-param>
-		</filter>
-	
-		<filter-mapping>
-			<filter-name>EndpointFilter</filter-name>
-			<servlet-name>EndpointServlet</servlet-name>
-		</filter-mapping>
 	
 		<!-- XDI SERVLET -->
 	
