@@ -43,45 +43,70 @@ The XDI2 server can be launched in embedded mode from within your own Java appli
 
 	<dependency>
 		<groupId>xdi2</groupId>
-		<artifactId>xdi2-server</artifactId>
+		<artifactId>xdi2-server-embedded</artifactId>
 		<version>0.1-SNAPSHOT</version>
 		<scope>compile</scope>
 	</dependency>
 
 You can then start and configure the XDI2 server as follows:
-
+	
 	public class BasicEndpointServerSample {
-
+	
 		public static void main(String[] args) throws Throwable {
-
+	
 			// create the XDI2 server
-			EndpointServer endpointServer = EndpointServer.newServer();
-
-			// create a messaging target
-			MessagingTarget messagingTarget = ...;
-
-			// configure the XDI2 server, e.g. mount a messaging target, add interceptors, etc.
-			endpointServer.getEndpointServlet().getEndpointRegistry().mountMessagingTarget("/", messagingTarget);
-
+	
+			EndpointServerEmbedded endpointServer = EndpointServerEmbedded.newServer();
+	
+			// set up graph messaging target
+	
+			Graph graph = MemoryGraphFactory.getInstance().openGraph();
+			GraphMessagingTarget messagingTarget = new GraphMessagingTarget();
+			messagingTarget.setGraph(graph);
+	
+			// add interceptor
+	
+			BootstrapInterceptor bi = new BootstrapInterceptor();
+			bi.setBootstrapOwner(XDI3Segment.create("=!1111"));
+			bi.setBootstrapSharedSecret("s3cr3t");
+			bi.setBootstrapLinkContract(true);
+	
+			messagingTarget.getInterceptors().add(bi);
+	
+			// mount messaging target
+	
+			endpointServer.getEndpointServlet().getHttpEndpointRegistry().mountMessagingTarget("/", messagingTarget);
+	
 			// start the server
+	
 			endpointServer.start();
 		}
 	}
 
 Instead of configuring the embedded XDI2 server programmatically, you can also use the same 2 configuration files that are used in the command line mode: The main XDI2 **applicationContext.xml** configuration file, and a **jetty-applicationContext.xml** configuration file for the embedded Jetty server.
 
+	package xdi2.samples.server;
+	
+	import org.springframework.core.io.Resource;
+	import org.springframework.core.io.UrlResource;
+	
+	import xdi2.server.EndpointServerEmbedded;
+	
 	public class ConfiguredEndpointServerSample {
-
+	
 		public static void main(String[] args) throws Throwable {
-
+	
 			// read configuration files
+	
 			Resource applicationContextResource = new UrlResource(ConfiguredEndpointServerSample.class.getResource("applicationContext.xml"));
 			Resource jettyApplicationContextResource = new UrlResource(ConfiguredEndpointServerSample.class.getResource("jetty-applicationContext.xml"));
-
+	
 			// create the XDI2 server
-			EndpointServer endpointServer = EndpointServer.newServer(applicationContextResource, jettyApplicationContextResource);
-
+	
+			EndpointServerEmbedded endpointServer = EndpointServerEmbedded.newServer(applicationContextResource, jettyApplicationContextResource);
+	
 			// start the server
+	
 			endpointServer.start();
 		}
 	}
