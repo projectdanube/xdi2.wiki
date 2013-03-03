@@ -80,7 +80,7 @@ Other than that, no change to this file should be necessary under normal circums
 
 ## jetty-applicationContext.xml
 
-This configuration file is used if the server is started from the command line or in embedded mode (see [[Startup and shutdown]]). It should look as follows:
+This configuration file is used if the server is started in standalone or embedded mode (see [[Startup and shutdown]]). It should look as follows:
 
 	<?xml version="1.0" encoding="UTF-8" ?>
 	<beans xmlns="http://www.springframework.org/schema/beans"
