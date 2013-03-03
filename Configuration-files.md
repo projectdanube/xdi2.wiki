@@ -53,7 +53,7 @@ This configuration file is used if the server is started as a web application (s
 	
 		<servlet>
 			<servlet-name>EndpointServlet</servlet-name>
-			<servlet-class>org.springframework.web.context.support.HttpRequestHandlerServlet</servlet-class>
+			<servlet-class>xdi2.server.servlet.EndpointServlet</servlet-class>
 		</servlet>
 	
 		<servlet-mapping>
@@ -61,11 +61,11 @@ This configuration file is used if the server is started as a web application (s
 			<url-pattern>/xdi/*</url-pattern>
 			<url-pattern>/xdi/</url-pattern>
 		</servlet-mapping>
-
+	
 		<!-- LISTENERS -->
-
+	
 		<listener>
-			<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
+			<listener-class>xdi2.server.spring.PluginsLoaderListener</listener-class>
 		</listener>
 	
 		<listener>
