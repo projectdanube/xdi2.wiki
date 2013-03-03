@@ -85,13 +85,6 @@ You can then start and configure the XDI2 server as follows:
 
 Instead of configuring the embedded XDI2 server programmatically, you can also use the same 2 configuration files that are used in the command line mode: The main XDI2 **applicationContext.xml** configuration file, and a **jetty-applicationContext.xml** configuration file for the embedded Jetty server.
 
-	package xdi2.samples.server;
-	
-	import org.springframework.core.io.Resource;
-	import org.springframework.core.io.UrlResource;
-	
-	import xdi2.server.EndpointServerEmbedded;
-	
 	public class ConfiguredEndpointServerSample {
 	
 		public static void main(String[] args) throws Throwable {
