@@ -87,11 +87,11 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 
 With the above configuration in place, an XDI client could send an XDI message like the following to add a remote root to the registry graph, which effectively instantiates a new messaging target:
 
-	[=]!BDF3.1FB.E70C.3958$[$msg]!1/$is()/([=]!BDF3.1FB.E70C.3958)
-	[=]!BDF3.1FB.E70C.3958$[$msg]!1/$do/$do
-	[=]!BDF3.1FB.E70C.3958$[$msg]!1$secret<$token>&/&/"s3cret"
-	[=]!BDF3.1FB.E70C.3958$[$msg]!1$do/$add/((=danube=newuser)/$is/([=]!BDF3.1FB.E70C.3958!3333))
-	[=]!BDF3.1FB.E70C.3958$[$msg]!1$do/$add/([=]!BDF3.1FB.E70C.3958!3333$secret<$token>&/&/"newsecret")
+	[=]!BDF3.1FB.E70C.3958[$msg]!1/$is()/([=]!BDF3.1FB.E70C.3958)
+	[=]!BDF3.1FB.E70C.3958[$msg]!1/$do/$do
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cret"
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/((=danube=newuser)/$is/([=]!BDF3.1FB.E70C.3958!3333))
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/([=]!BDF3.1FB.E70C.3958!3333$secret<$token>&/&/"newsecret")
 
 ### Testing the new messaging target
 
