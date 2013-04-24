@@ -27,7 +27,7 @@ The following configuration sets up the RegistryGraphMessagingTargetFactory at t
 		<property name="registryGraph" ref="registrygraph" />
 	</bean>
 
-It uses a "prototype graph" which is used as a template for instantiating new graphs:
+It uses a "prototype messaging target" which is used as a template for instantiating new messaging targets:
 
 	<!-- MESSAGING TARGET TO BE USED AS A PROTOTYPE FOR MESSAGING TARGET FACTORIES -->
 
