@@ -15,34 +15,55 @@ The following configuration sets up the RegistryGraphMessagingTargetFactory at t
 
 	<!-- MESSAGING TARGET FACTORY at /users/* -->
 
-	<bean id="registrygraphfactory" class="xdi2.core.impl.file.FileGraphFactory">
+	<bean id="registrygraphfactory" class="xdi2.core.impl.wrapped.file.FileGraphFactory">
 		<property name="path" value="registry.xdi" />
-		<property name="mimeType" value="text/xdi;contexts=0;ordered=1" />
+		<property name="mimeType" value="text/xdi;ordered=1" />
 	</bean>
 
 	<bean id="registrygraph" factory-bean="registrygraphfactory" factory-method="openGraph" />
 
 	<bean name="/users/*" class="xdi2.server.factory.impl.RegistryGraphMessagingTargetFactory">
-		<property name="graphFactory">
-			<bean class="xdi2.core.impl.memory.MemoryGraphFactory" />
-		</property>
+		<property name="prototypeMessagingTarget" ref="prototypeMessagingTarget" />
 		<property name="registryGraph" ref="registrygraph" />
+	</bean>
+
+It uses a "prototype graph" which is used as a template for instantiating new graphs:
+
+	<!-- MESSAGING TARGET TO BE USED AS A PROTOTYPE FOR MESSAGING TARGET FACTORIES -->
+
+	<bean id="prototypeGraphFactory" class="xdi2.core.impl.memory.MemoryGraphFactory">
+	</bean>
+
+	<bean id="prototypeGraph" factory-bean="prototypeGraphFactory" factory-method="openGraph" />
+
+	<bean id="prototypeMessagingTarget" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
+		<property name="graph" ref="prototypeGraph" />
+		<property name="interceptors">
+			<util:list>
+				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
+					<property name="bootstrapLinkContract" value="true" />
+					<property name="bootstrapPublicLinkContract" value="true" />
+				</bean>
+				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractInterceptor" />
+			</util:list>
+		</property>
 	</bean>
 
 Note that since this messaging target factory uses a special "registry graph", that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging.
 
 The following configuration sets up an XDI endpoint for the registry graph at the relative path **/registry**:
 
-	<!-- MESSAGING TARGET at /registry -->
-	<!-- MessagingTarget: GraphMessagingTarget backed by a FileGraph -->
-	<!-- Interceptors: (none) -->
+	<!-- REGISTRY MESSAGING TARGET -->
 
 	<bean name="/registry" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
 		<property name="graph" ref="registrygraph" />
 		<property name="interceptors">
 			<util:list>
 				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-					<property name="bootstrapOwner" value="=!BDF3.1FB.E70C.3958" />
+					<property name="bootstrapOwner" value="[=]!BDF3.1FB.E70C.3958" />
 					<property name="bootstrapOwnerSynonyms">
 						<util:list>
 							<value>=danube</value>
@@ -50,10 +71,12 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 					</property>
 					<property name="bootstrapSharedSecret" value="s3cret" />
 					<property name="bootstrapLinkContract" value="true" />
+					<property name="bootstrapPublicLinkContract" value="true" />
 				</bean>
 				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.CheckOwnerInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
+				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractInterceptor">
 					<property name="linkContractsGraph" ref="registrygraph" />
 				</bean>
 			</util:list>
