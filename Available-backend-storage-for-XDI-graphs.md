@@ -4,17 +4,17 @@ A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFacto
 
 ### Interfaces and Classes
 
-* **[xdi2.core.impl.memory.MemoryGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
-* **[xdi2.core.impl.keyvalue.map.MapGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapGraphFactory.html)**: Store based on Java's Map and Set interfaces
-* **[xdi2.core.impl.keyvalue.properties.PropertiesGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesGraphFactory.html)**: Store based on .properties files
-* **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based key/value store
-* **[xdi2.core.impl.wrapped.file.FileGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileGraphFactory.html)**: XDI graph stored in a text file
-* **[xdi2.core.impl.wrapped.url.URLGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLGraphFactory.html)**: XDI graph stored at a URL
-* **[xdi2.core.impl.wrapped.classpath.ClasspathGraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathGraphFactory.html)**: XDI graph stored at a Java classpath
+* **[xdi2.core.impl.memory.MemoryGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
+* **[xdi2.core.impl.keyvalue.map.MapGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapGraphFactory.html)**: Store based on Java's Map and Set interfaces
+* **[xdi2.core.impl.keyvalue.properties.PropertiesGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesGraphFactory.html)**: Store based on .properties files
+* **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based key/value store
+* **[xdi2.core.impl.wrapped.file.FileGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileGraphFactory.html)**: XDI graph stored in a text file
+* **[xdi2.core.impl.wrapped.url.URLGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLGraphFactory.html)**: XDI graph stored at a URL
+* **[xdi2.core.impl.wrapped.classpath.ClasspathGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathGraphFactory.html)**: XDI graph stored at a Java classpath
 
-### CloudFabric
+### Zephyr CloudStore
 
-Also see the [xdi2-cloudfabric](http://github.com/peacekeeper/xdi2-cloudfabric/) project to use the CloudFabric Data API as backend storage for XDI2.
+Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project to use the Zephyr CloudStore API as backend storage for XDI2.
 
 ### Ideas for future backend storage mechanisms
 
