@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] uses an XDI graph to enable the XDI2 server to
 
 ### Interfaces and Classes
 
-* **[xdi2.server.interceptor.impl.XriResolutionEndpointServletInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/server/interceptor/impl/XriResolutionEndpointServletInterceptor.html)**
+* **[xdi2.server.interceptor.impl.XriResolutionHttpTransportInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/server/interceptor/impl/XriResolutionHttpTransportInterceptor.html)**
 
 ### Properties
 
