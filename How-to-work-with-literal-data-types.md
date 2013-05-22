@@ -2,7 +2,7 @@ On the level of the XDI graph model, all literals are of type string, and XDI at
 
 ### Interfaces and Classes
 
-* **[xdi2.core.features.datatypes.DataTypes](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/features/datatypes/DataTypes.html)**: A helper class to work with data types, i.e. get or set them.
+* **[xdi2.core.features.datatypes.DataTypes](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/features/datatypes/DataTypes.html)**: A helper class to work with data types, i.e. get or set them.
 
 ### Example
 
