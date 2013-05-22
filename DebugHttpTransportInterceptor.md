@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] can display a status page of the XDI2 server. 
 
 ### Interfaces and Classes
 
-* **[xdi2.server.interceptor.impl.DebugEndpointServletInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/server/interceptor/impl/DebugEndpointServletInterceptor.html)**
+* **[xdi2.server.interceptor.impl.DebugHttpTransportInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/server/interceptor/impl/DebugHttpTransportInterceptor.html)**
 
 ### Properties
 
