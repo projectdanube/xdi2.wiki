@@ -15,7 +15,7 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 * [[Interceptors]]
   * [[DebugHttpTransportInterceptor]]
   * [[RedirectHttpTransportInterceptor]]
-  * [[XriResolutionEndpointServletInterceptor]]
+  * [[XriResolutionHttpTransportInterceptor]]
 * [[HTTP POST processing]]
 
 ### Quickstart
