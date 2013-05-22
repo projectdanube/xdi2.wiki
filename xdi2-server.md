@@ -13,8 +13,8 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 * [[Endpoint servlet]]
 * [[Endpoint registry]]
 * [[Interceptors]]
-  * [[DebugEndpointServletInterceptor]]
-  * [[RedirectEndpointServletInterceptor]]
+  * [[DebugHttpTransportInterceptor]]
+  * [[RedirectHttpTransportInterceptor]]
   * [[XriResolutionEndpointServletInterceptor]]
 * [[HTTP POST processing]]
 
