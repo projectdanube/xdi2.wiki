@@ -2,10 +2,10 @@ Given an implementation of the **Graph** interface, the [[xdi2-core]] component 
 
 ### Interfaces and Classes
 
-* **[xdi2.core.io.XDIReader](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/io/XDIReader.html)**: XDI reader interface for de-serializing a graph
-* **[xdi2.core.io.XDIWriter](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/io/XDIWriter.html)**: XDI writer interface for serializing a graph
-* **[xdi2.core.io.XDIReaderRegistry](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/io/XDIReaderRegistry.html)**: XDI reader registry for getting a suitable XDIReader
-* **[xdi2.core.io.XDIWriterRegistry](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/io/XDIWriterRegistry.html)**: XDI writer registry for getting a suitable XDIWriter
+* **[xdi2.core.io.XDIReader](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/io/XDIReader.html)**: XDI reader interface for de-serializing a graph
+* **[xdi2.core.io.XDIWriter](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/io/XDIWriter.html)**: XDI writer interface for serializing a graph
+* **[xdi2.core.io.XDIReaderRegistry](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/io/XDIReaderRegistry.html)**: XDI reader registry for getting a suitable XDIReader
+* **[xdi2.core.io.XDIWriterRegistry](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/io/XDIWriterRegistry.html)**: XDI writer registry for getting a suitable XDIWriter
 
 ### Example
 
