@@ -13,17 +13,17 @@ This [[interceptor|interceptors]] looks for a secret token on an incoming XDI me
 
 ### StaticSecretTokenAuthenticator
 
-This SecretTokenAuthenticator can authenticate an XDI message using a statically configured list of sender addresses and secret tokens.
+This SecretTokenAuthenticator can authenticate an XDI message using a statically configured list of sender addresses and hashed secret tokens.
 
 #### Example Spring Bean
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
 		<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
-			<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
+			<property name="globalSalt" value="da51af8e-bb8f-4cea-9db5-19e98e13a195" />
 			<property name="localSaltAndDigestSecretTokens">
 			<util:map>
-				<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:8ae57d7c635e3f14b072850ac9cc88cdf8873661548a0c943eb4840a6fe426766fd4a087019f24467ba96990e5ff55e63111f1eb416981b4cf897cb2f45f57ac" />
+				<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:f6277390-27b2-41af-a49d-8e326e0e4b8e:0196674229e41c2d2406f7abb37009ce218f2cfe1027b573fb799ffc15c0173194e2d352b43e24b58d491a9aeee88acd9483d1865340c8ab7fb7315d5508e0e2" />
 			</util:map>
 			</property>
 		</bean>
@@ -39,7 +39,7 @@ This SecretTokenAuthenticator can authenticate an XDI message using a "secret to
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
 		<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
-			<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
+			<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
 			<property name="secretTokenGraph" ref="registryGraph" />
 		</bean>
 		</property>
