@@ -15,16 +15,16 @@ The following configuration sets up the ***RegistryGraphMessagingTargetFactory**
 
 	<!-- MESSAGING TARGET FACTORY at /users/* -->
 
-	<bean id="registrygraphfactory" class="xdi2.core.impl.wrapped.file.FileGraphFactory">
+	<bean id="registryGraphFactory" class="xdi2.core.impl.wrapped.file.FileGraphFactory">
 		<property name="path" value="registry.xdi" />
 		<property name="mimeType" value="text/xdi;ordered=1" />
 	</bean>
 
-	<bean id="registrygraph" factory-bean="registrygraphfactory" factory-method="openGraph" />
+	<bean id="registryGraph" factory-bean="registryGraphFactory" factory-method="openGraph" />
 
 	<bean name="/users/*" class="xdi2.server.factory.impl.RegistryGraphMessagingTargetFactory">
 		<property name="prototypeMessagingTarget" ref="prototypeMessagingTarget" />
-		<property name="registryGraph" ref="registrygraph" />
+		<property name="registryGraph" ref="registryGraph" />
 	</bean>
 
 It references a "prototype messaging target" which is used as a template for instantiating new messaging targets:
@@ -47,12 +47,20 @@ It references a "prototype messaging target" which is used as a template for ins
 				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
+					<property name="secretTokenAuthenticator">
+						<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
+							<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
+							<property name="secretTokenGraph" ref="registryGraph" />
+						</bean>
+					</property>
+				</bean>
 				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractInterceptor" />
 			</util:list>
 		</property>
 	</bean>
 
-Note that since this messaging target factory uses a special "registry graph", that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging.
+Note that since this messaging target factory uses a special "registry graph", that graph can of course also be exposed as a messaging target and therefore modified through XDI messaging. Also not that, for the purpose of authentication, the "registry graph" also serves as the "secret token graph" of the [[AuthenticationSecretTokenInterceptor]].
 
 The following configuration sets up an XDI endpoint for the registry graph at the relative path **/registry**:
 
