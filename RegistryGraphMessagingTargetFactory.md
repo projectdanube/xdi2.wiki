@@ -89,7 +89,7 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 							<property name="globalSalt" value="da51af8e-bb8f-4cea-9db5-19e98e13a195" />
 							<property name="localSaltAndDigestSecretTokens">
 								<util:map>
-									<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:f6277390-27b2-41af-a49d-8e326e0e4b8e:0196674229e41c2d2406f7abb37009ce218f2cfe1027b573fb799ffc15c0173194e2d352b43e24b58d491a9aeee88acd9483d1865340c8ab7fb7315d5508e0e2" />
+									<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:a7292f2347aef29a9e4c05d35764019106143a339b6e9bb39faee53103e1d6f55e49213d77d16a326a91bab0fc6885779d04e2e4470125720860cf54f872b3bb" />
 								</util:map>
 							</property>
 						</bean>
@@ -108,7 +108,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 	[=]!BDF3.1FB.E70C.3958[$msg]!1/$do/$do
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cr3t"
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/((=danube=newuser)/$is/([=]!BDF3.1FB.E70C.3958!3333))
-	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/([=]!BDF3.1FB.E70C.3958!3333$digest$secret<$token>&/&/"xdi2-digest:00000000-0000-0000-0000-000000000000:3d22b09d6f2311e2fe56286362b2d380084cb31a9930a400a8190a73399a0c60ff34229f5c5597823e44a7f22eb718e78165dcec1e0fdec8eef3f512e6b3cefe")
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/([=]!BDF3.1FB.E70C.3958!3333$digest$secret<$token>&/&/"xdi2-digest:00000000-0000-0000-0000-000000000000:84c4be8d00f0bfc6bfd9f4e8e323338ec59f694ff5c8ef60096fe0b4c16b74d29b4965b7fba9a86d99d3afef73416fb19a7952869a6a3ae3c3d3b4070b6195eb")
 
 ### Testing the new messaging target
 
