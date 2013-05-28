@@ -50,7 +50,7 @@ It references a "prototype messaging target" which is used as a template for ins
 				<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 					<property name="secretTokenAuthenticator">
 						<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
-							<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
+							<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 							<property name="secretTokenGraph" ref="registryGraph" />
 						</bean>
 					</property>
