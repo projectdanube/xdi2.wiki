@@ -38,10 +38,10 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
-		<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
-			<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
-			<property name="secretTokenGraph" ref="registryGraph" />
-		</bean>
+			<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
+				<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
+				<property name="secretTokenGraph" ref="registryGraph" />
+			</bean>
 		</property>
 	</bean>
 
