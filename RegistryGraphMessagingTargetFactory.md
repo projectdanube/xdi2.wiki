@@ -1,4 +1,4 @@
-This is a useful [messaging target factory](messaging target factories) that uses an XDI graph from the [[xdi2-core]] component as a basis to decide what [messaging targets](messaging targets) to create. Every peer root node in that "registry graph" becomes a messaging target. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a messaging target, which effectively makes it possible to provision and remove messaging targets at runtime.
+This is a useful [messaging target factory](messaging target factories) that uses an XDI graph from the [[xdi2-core]] component as a basis to decide what [messaging targets](messaging targets) to create. Every peer root node in this "registry graph" becomes a messaging target. Like any other graph, the "registry graph" can be stored in any of the [supported backend stores](Available backend storage for XDI graphs), and it can itself be mounted as a messaging target, which effectively makes it possible to provision and remove messaging targets at runtime.
 
 ### Interfaces and Classes
 
