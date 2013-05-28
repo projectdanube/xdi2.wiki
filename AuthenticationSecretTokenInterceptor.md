@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] looks for a secret token on an incoming XDI message, and invokes an instance of SecretTokenAuthenticator to authenticate the message.
+This [[interceptor|interceptors]] looks for a secret token on an incoming XDI message, and invokes an instance of ***SecretTokenAuthenticator*** to authenticate the message.
 
 ### Interfaces and Classes
 
@@ -9,11 +9,11 @@ This [[interceptor|interceptors]] looks for a secret token on an incoming XDI me
 
 ### Properties
 
-* **secretTokenAuthenticator**: An instance of SecretTokenAuthenticator that can authenticate an XDI message based on the secret token it contains.
+* **secretTokenAuthenticator**: An instance of ***SecretTokenAuthenticator*** that can authenticate an XDI message based on the secret token it contains.
 
 ### StaticSecretTokenAuthenticator
 
-This SecretTokenAuthenticator can authenticate an XDI message using a statically configured list of sender addresses and hashed secret tokens.
+This ***SecretTokenAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and hashed secret tokens.
 
 #### Example Spring Bean
 
@@ -32,7 +32,7 @@ This SecretTokenAuthenticator can authenticate an XDI message using a statically
 
 ### GraphSecretTokenAuthenticator
 
-This SecretTokenAuthenticator can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens.
+This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens.
 
 #### Example Spring Bean
 
@@ -47,6 +47,6 @@ This SecretTokenAuthenticator can authenticate an XDI message using a "secret to
 
 ### Security Considerations
 
-Both the StaticSecretTokenAuthenticator and the GraphSecretTokenAuthenticator store secret tokens in a digest form, and the use a "global salt" as well as individual "local salts" in the digest algorithm. The "global salt" is part of the SecretTokenAuthenticator class' configuration, and the "local salts" are stored alongside the digests. All salts are UUIDs. The digest algorithm is as follows:
+Both the ***StaticSecretTokenAuthenticator*** and the ***GraphSecretTokenAuthenticator*** store secret tokens in a digest form, and the use a "global salt" as well as individual "local salts" in the digest algorithm. The "global salt" is part of the ***SecretTokenAuthenticator*** configuration, and the "local salts" are stored alongside the digests. All salts are UUIDs. The digest algorithm is as follows:
 
 	digest_secret_token = SHA-512 ( global_salt + ":" + local_salt + SHA-512 ( global_salt + ":" + base64 ( secret_token ) ) )
