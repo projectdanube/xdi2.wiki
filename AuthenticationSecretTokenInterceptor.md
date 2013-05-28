@@ -23,7 +23,7 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 				<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 				<property name="localSaltAndDigestSecretTokens">
 					<util:map>
-						<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:8ae57d7c635e3f14b072850ac9cc88cdf8873661548a0c943eb4840a6fe426766fd4a087019f24467ba96990e5ff55e63111f1eb416981b4cf897cb2f45f57ac" />
+						<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:a7292f2347aef29a9e4c05d35764019106143a339b6e9bb39faee53103e1d6f55e49213d77d16a326a91bab0fc6885779d04e2e4470125720860cf54f872b3bb" />
 					</util:map>
 				</property>
 			</bean>
@@ -54,6 +54,6 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 
 Both the ***StaticSecretTokenAuthenticator*** and the ***GraphSecretTokenAuthenticator*** store secret tokens in a digest form, and the use a "global salt" as well as individual "local salts" in the digest algorithm. The "global salt" is part of the ***SecretTokenAuthenticator*** configuration, and the "local salts" are stored alongside the digests. All salts are UUIDs. The digest algorithm is as follows:
 
-	digest_secret_token = SHA-512 ( global_salt + ":" + local_salt + SHA-512 ( global_salt + ":" + base64 ( secret_token ) ) )
+	digest_secret_token = SHA-512 ( global_salt + ":" + local_salt + ":" + SHA-512 ( global_salt + ":" + base64 ( secret_token ) ) )
 
-The StaticSecretTokenAuthenticator is primarily meant for simple 
+The StaticSecretTokenAuthenticator is primarily meant for simple use cases. The GraphSecretTokenAuthenticator is more secure, since it stores the "global salt" 
