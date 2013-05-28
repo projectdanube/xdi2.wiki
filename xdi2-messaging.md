@@ -12,7 +12,7 @@ Implementation of XDI messaging functionality [.jar]
   * [[LinkContractInterceptor]]
   * [[ReadOnlyInterceptor]]
   * [[VariablesInterceptor]]
-  * [[ExpandDollarIsInterceptor]]
+  * [[RefInterceptor]]
 * [[Error handling]]
 
 ### Maven Dependency
