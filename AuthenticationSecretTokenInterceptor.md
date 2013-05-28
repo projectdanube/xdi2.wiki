@@ -20,10 +20,10 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
 			<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
-				<property name="globalSalt" value="da51af8e-bb8f-4cea-9db5-19e98e13a195" />
+				<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 				<property name="localSaltAndDigestSecretTokens">
 					<util:map>
-						<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:f6277390-27b2-41af-a49d-8e326e0e4b8e:0196674229e41c2d2406f7abb37009ce218f2cfe1027b573fb799ffc15c0173194e2d352b43e24b58d491a9aeee88acd9483d1865340c8ab7fb7315d5508e0e2" />
+						<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:8ae57d7c635e3f14b072850ac9cc88cdf8873661548a0c943eb4840a6fe426766fd4a087019f24467ba96990e5ff55e63111f1eb416981b4cf897cb2f45f57ac" />
 					</util:map>
 				</property>
 			</bean>
@@ -39,7 +39,7 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
 			<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator">
-				<property name="globalSalt" value="dad4ffda-6e9d-4ecb-b6ca-581f4605e51a" />
+				<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 				<property name="secretTokenGraph" ref="registryGraph" />
 			</bean>
 		</property>
@@ -47,11 +47,13 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 
 #### Example Secret Token Graph
 
-(=markus)/$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-
+	([=]!BDF3.1FB.E70C.3958!1111)$digest$secret<$token>&/&/"xdi2-digest:00000000-0000-0000-0000-000000000000:5d5f2cb0e49676fffc02c74e0006eee9f0f2cdecf328456dcaa8e4e3fb5de54fd825bab811dc53c69a2e5bffac0fae0837eb5bd3ac4f165b534a26630fa1cb5f"
+	([=]!BDF3.1FB.E70C.3958!2222)$digest$secret<$token>&/&/"xdi2-digest:00000000-0000-0000-0000-000000000000:08bde25cc3e4e77baa80ef4c2e16db1be63005f468baadeb4524ebef5c106d557f2f9c1cb978ff6b4395e7aa3d8faed88ca22881b283256aca3666d9886892c8"
 
 ### Security Considerations
 
 Both the ***StaticSecretTokenAuthenticator*** and the ***GraphSecretTokenAuthenticator*** store secret tokens in a digest form, and the use a "global salt" as well as individual "local salts" in the digest algorithm. The "global salt" is part of the ***SecretTokenAuthenticator*** configuration, and the "local salts" are stored alongside the digests. All salts are UUIDs. The digest algorithm is as follows:
 
 	digest_secret_token = SHA-512 ( global_salt + ":" + local_salt + SHA-512 ( global_salt + ":" + base64 ( secret_token ) ) )
+
+The StaticSecretTokenAuthenticator is primarily meant for simple 
