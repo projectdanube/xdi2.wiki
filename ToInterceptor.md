@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] checks if the recipient address of a message matches the owner of the [messaging target](messaging targets).
+This [[interceptor|interceptors]] checks if the target peer root address of a message matches the owner of the [messaging target](messaging targets).
 
 ### Interfaces and Classes
 
