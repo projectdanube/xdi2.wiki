@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] enforces link contracts while a message is exe
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.interceptor.impl.LinkContractInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/linkcontract/LinkContractInterceptor.html)**
+* **[xdi2.messaging.target.interceptor.impl.LinkContractInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/linkcontract/LinkContractInterceptor.html)**
 
 ### Properties
 
