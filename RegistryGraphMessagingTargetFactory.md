@@ -89,7 +89,7 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 							<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 							<property name="localSaltAndDigestSecretTokens">
 								<util:map>
-									<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:8ae57d7c635e3f14b072850ac9cc88cdf8873661548a0c943eb4840a6fe426766fd4a087019f24467ba96990e5ff55e63111f1eb416981b4cf897cb2f45f57ac" />
+									<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:00000000-0000-0000-0000-000000000000:a7292f2347aef29a9e4c05d35764019106143a339b6e9bb39faee53103e1d6f55e49213d77d16a326a91bab0fc6885779d04e2e4470125720860cf54f872b3bb" />
 								</util:map>
 							</property>
 						</bean>
@@ -125,7 +125,7 @@ An XDI client can also send an XDI message to remove a remote root from the regi
 
 	[=]!BDF3.1FB.E70C.3958[$msg]!1/$is()/([=]!BDF3.1FB.E70C.3958)
 	[=]!BDF3.1FB.E70C.3958[$msg]!1/$do/$do
-	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cret"
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cr3t"
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/([=]!BDF3.1FB.E70C.3958!3333)
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/(=danube=newuser)
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/[=]!BDF3.1FB.E70C.3958!3333
