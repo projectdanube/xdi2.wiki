@@ -45,6 +45,11 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 		</property>
 	</bean>
 
+#### Example Secret Token Graph
+
+(=markus)/$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+
+
 ### Security Considerations
 
 Both the ***StaticSecretTokenAuthenticator*** and the ***GraphSecretTokenAuthenticator*** store secret tokens in a digest form, and the use a "global salt" as well as individual "local salts" in the digest algorithm. The "global salt" is part of the ***SecretTokenAuthenticator*** configuration, and the "local salts" are stored alongside the digests. All salts are UUIDs. The digest algorithm is as follows:
