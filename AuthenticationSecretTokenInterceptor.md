@@ -13,7 +13,7 @@ This [[interceptor|interceptors]] looks for a secret token on an incoming XDI me
 
 ### StaticSecretTokenAuthenticator
 
-This ***SecretTokenAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and hashed secret tokens.
+This ***SecretTokenAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and secret tokens in digest form.
 
 #### Example Spring Bean
 
@@ -32,7 +32,7 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 
 ### GraphSecretTokenAuthenticator
 
-This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens. This "secret token graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
+This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens in digest form. This "secret token graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
 
 #### Example Spring Bean
 
