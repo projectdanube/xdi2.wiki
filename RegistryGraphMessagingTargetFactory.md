@@ -128,6 +128,5 @@ An XDI client can also send an XDI message to remove a remote root from the regi
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cr3t"
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/([=]!BDF3.1FB.E70C.3958!3333)
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/(=danube=newuser)
-	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$del/[=]!BDF3.1FB.E70C.3958!3333
 
 After this, the messaging target at the relative path **/users/[=]!BDF3.1FB.E70C.3958!3333** no longer exists, and the server would return an HTTP 404 error.
