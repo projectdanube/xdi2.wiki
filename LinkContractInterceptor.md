@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] enforces link contracts while a message is exe
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/LinkContractsInterceptor.html)**
+* **[xdi2.messaging.target.interceptor.impl.LinkContractInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/linkcontract/LinkContractInterceptor.html)**
 
 ### Properties
 
@@ -10,6 +10,6 @@ This [[interceptor|interceptors]] enforces link contracts while a message is exe
 
 ### Example Spring Bean
 
-	<bean class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
+	<bean class="xdi2.messaging.target.interceptor.impl.linkcontract.LinkContractInterceptor">
 		<property name="linkContractsGraph" ref="graph1" />
 	</bean>
