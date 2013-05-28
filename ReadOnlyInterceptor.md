@@ -1,8 +1,8 @@
-This [[interceptor|interceptors]] throws an exception when $add, $mod or $del operations are attempted on certain XDI addresses.
+This [[interceptor|interceptors]] throws an exception when $add, $mod or $del operations are attempted on given contexts of the target graph.
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.interceptor.impl.ReadOnlyInterceptor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/ReadOnlyInterceptor.html)**
+* **[xdi2.messaging.target.interceptor.impl.ReadOnlyInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/ReadOnlyInterceptor.html)**
 
 ### Properties
 
