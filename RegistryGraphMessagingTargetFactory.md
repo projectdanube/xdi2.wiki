@@ -55,7 +55,7 @@ It references a "prototype messaging target" which is used as a template for ins
 						</bean>
 					</property>
 				</bean>
-				<bean class="xdi2.messaging.target.interceptor.impl.LinkContractInterceptor" />
+				<bean class="xdi2.messaging.target.interceptor.impl.linkcontract.LinkContractInterceptor" />
 			</util:list>
 		</property>
 	</bean>
