@@ -32,7 +32,7 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 
 ### GraphSecretTokenAuthenticator
 
-This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens.
+This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens. This "secret token graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
 
 #### Example Spring Bean
 
