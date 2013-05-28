@@ -19,14 +19,14 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 		<property name="secretTokenAuthenticator">
-		<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
-			<property name="globalSalt" value="da51af8e-bb8f-4cea-9db5-19e98e13a195" />
-			<property name="localSaltAndDigestSecretTokens">
-			<util:map>
-				<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:f6277390-27b2-41af-a49d-8e326e0e4b8e:0196674229e41c2d2406f7abb37009ce218f2cfe1027b573fb799ffc15c0173194e2d352b43e24b58d491a9aeee88acd9483d1865340c8ab7fb7315d5508e0e2" />
-			</util:map>
-			</property>
-		</bean>
+			<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
+				<property name="globalSalt" value="da51af8e-bb8f-4cea-9db5-19e98e13a195" />
+				<property name="localSaltAndDigestSecretTokens">
+					<util:map>
+						<entry key="[=]!BDF3.1FB.E70C.3958" value="xdi2-digest:f6277390-27b2-41af-a49d-8e326e0e4b8e:0196674229e41c2d2406f7abb37009ce218f2cfe1027b573fb799ffc15c0173194e2d352b43e24b58d491a9aeee88acd9483d1865340c8ab7fb7315d5508e0e2" />
+					</util:map>
+				</property>
+			</bean>
 		</property>
 	</bean>
 
