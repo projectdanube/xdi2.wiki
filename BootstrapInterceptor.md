@@ -8,8 +8,8 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 
 * **bootstrapOwner**: The owner XRI of the graph (typically an I-Number).
 * **bootstrapOwnerSynonyms**: A list of synonyms of the owner XRI (typically one or more I-Names).
-* **bootstrapSharedSecret**: A shared secret to store in the graph.
 * **bootstrapLinkContract**: Whether to store a "root" link contract in the graph that gives full access to the owner XRI.
+* **bootstrapPublicLinkContract**: Whether to store a "public" link contract in the graph that gives public $get access to a public context in the graph.
 
 ### Example Spring Bean
 
@@ -20,8 +20,8 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 				<value>=markus</value>
 			</util:list>
 		</property>
-		<property name="bootstrapSharedSecret" value="s3cret" />
 		<property name="bootstrapLinkContract" value="true" />
+		<property name="bootstrapPublicLinkContract" value="true" />
 	</bean>
 
 ### Example Bootstrapping Data
