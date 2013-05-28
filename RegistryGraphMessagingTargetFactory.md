@@ -106,7 +106,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 
 	[=]!BDF3.1FB.E70C.3958[$msg]!1/$is()/([=]!BDF3.1FB.E70C.3958)
 	[=]!BDF3.1FB.E70C.3958[$msg]!1/$do/$do
-	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cret"
+	[=]!BDF3.1FB.E70C.3958[$msg]!1$secret<$token>&/&/"s3cr3t"
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/((=danube=newuser)/$is/([=]!BDF3.1FB.E70C.3958!3333))
 	[=]!BDF3.1FB.E70C.3958[$msg]!1$do/$add/([=]!BDF3.1FB.E70C.3958!3333$digest$secret<$token>&/&/"xdi2-digest:00000000-0000-0000-0000-000000000000:3d22b09d6f2311e2fe56286362b2d380084cb31a9930a400a8190a73399a0c60ff34229f5c5597823e44a7f22eb718e78165dcec1e0fdec8eef3f512e6b3cefe")
 
