@@ -1,6 +1,6 @@
 An XDI graph can be stored in various ways. The XDI graph model is due to its nature especially well suited for key/value based stores, such as the Berkeley DB.
 
-A [GraphFactory](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/GraphFactory.html) is used to instantiate a [Graph](http://peacekeeper.github.com/xdi2/apidocs/xdi2/core/Graph.html) object.
+A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFactory.html) is used to instantiate a [Graph](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/Graph.html) object.
 
 ### Interfaces and Classes
 
