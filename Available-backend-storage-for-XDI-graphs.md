@@ -22,3 +22,5 @@ Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project
 * [Cassandra](http://cassandra.apache.org/) - Scalable, distributed key/value store
 * [Voldemort](http://www.project-voldemort.com/) - A distributed key/value storage system
 * [PostgreSQL](http://www.postgresql.org/) - Well-established relational database server
+* [Riak](http://docs.basho.com/) - Distributed database designed for maximum availability
+
