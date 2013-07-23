@@ -6,4 +6,4 @@ Unlike [[messaging targets]] and [[interceptors]], whose functionality is typica
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.contributor.Contributor](http://peacekeeper.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/Contributor.html)**: Contributor interface.
+* **[xdi2.messaging.target.contributor.Contributor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/Contributor.html)**: Contributor interface.
