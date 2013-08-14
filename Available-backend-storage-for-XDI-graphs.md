@@ -14,7 +14,7 @@ A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFac
 
 ### Zephyr CloudStore
 
-Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project to use the Zephyr CloudStore API as backend storage for XDI2.
+Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project to use the [Zephyr](http://github.com/airships/zephyr) CloudStore API as backend storage for XDI2.
 
 ### Redis
 
