@@ -16,11 +16,13 @@ A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFac
 
 Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project to use the Zephyr CloudStore API as backend storage for XDI2.
 
+### Redis
+
+Also see the [xdi2-redis](http://github.com/projectdanube/xdi2-redis/) project to use the [Redis](http://redis.io/) in-memory key/value store as backend storage for XDI2.
+
 ### Ideas for future backend storage mechanisms
 
-* [Redis](http://redis.io/) - In-memory key/value store
 * [Cassandra](http://cassandra.apache.org/) - Scalable, distributed key/value store
 * [Voldemort](http://www.project-voldemort.com/) - A distributed key/value storage system
 * [PostgreSQL](http://www.postgresql.org/) - Well-established relational database server
 * [Riak](http://docs.basho.com/) - Distributed database designed for maximum availability
-
