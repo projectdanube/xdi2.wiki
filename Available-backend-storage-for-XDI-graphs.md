@@ -26,3 +26,4 @@ Also see the [xdi2-redis](http://github.com/projectdanube/xdi2-redis/) project t
 * [Voldemort](http://www.project-voldemort.com/) - A distributed key/value storage system
 * [PostgreSQL](http://www.postgresql.org/) - Well-established relational database server
 * [Riak](http://docs.basho.com/) - Distributed database designed for maximum availability
+* [Firebase](https://www.firebase.com/) - Scalable real-time backend
