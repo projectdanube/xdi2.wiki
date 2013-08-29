@@ -5,14 +5,14 @@ A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFac
 ### Interfaces and Classes
 
 * **[xdi2.core.impl.memory.MemoryGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
-* **[xdi2.core.impl.keyvalue.map.MapGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapGraphFactory.html)**: Store based on Java's Map and Set interfaces
-* **[xdi2.core.impl.keyvalue.properties.PropertiesGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesGraphFactory.html)**: Store based on .properties files
-* **[xdi2.core.impl.keyvalue.bdb.BDBGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBGraphFactory.html)**: Berkeley DB based key/value store
+* **[xdi2.core.impl.keyvalue.map.MapKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapKeyValueGraphFactory.html)**: Store based on Java's Map and Set interfaces
+* **[xdi2.core.impl.keyvalue.properties.PropertiesKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesKeyValueGraphFactory.html)**: Store based on .properties files
+* **[xdi2.core.impl.keyvalue.bdb.BDBKeyValyeGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBKeyValueGraphFactory.html)**: Berkeley DB based key/value store
 * **[xdi2.core.impl.json.memory.MemoryJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/memory/MemoryJSONGraphFactory.html)**: In-memory JSON storage
 * **[xdi2.core.impl.json.file.FileJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/file/FileJSONGraphFactory.html)**: File-based JSON storage
-* **[xdi2.core.impl.wrapped.file.FileGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileGraphFactory.html)**: XDI graph stored in a text file
-* **[xdi2.core.impl.wrapped.url.URLGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLGraphFactory.html)**: XDI graph stored at a URL
-* **[xdi2.core.impl.wrapped.classpath.ClasspathGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathGraphFactory.html)**: XDI graph stored at a Java classpath
+* **[xdi2.core.impl.wrapped.file.FileWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileWrapperGraphFactory.html)**: XDI graph stored in a text file
+* **[xdi2.core.impl.wrapped.url.URLWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLWrapperGraphFactory.html)**: XDI graph stored at a URL
+* **[xdi2.core.impl.wrapped.classpath.ClasspathWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathWrapperGraphFactory.html)**: XDI graph stored at a Java classpath
 
 ### Zephyr CloudStore
 
@@ -21,6 +21,10 @@ Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project
 ### Redis
 
 Also see the [xdi2-redis](http://github.com/projectdanube/xdi2-redis/) project to use the [Redis](http://redis.io/) in-memory key/value store as backend storage for XDI2.
+
+### MongoDB
+
+Also see the [xdi2-mongodb](http://github.com/projectdanube/xdi2-mongodb/) project to use the [MongoDB](http://mongodb.org/) document database as backend storage for XDI2.
 
 ### Ideas for future backend storage mechanisms
 
