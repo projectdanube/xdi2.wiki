@@ -23,7 +23,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 
 ### Quick Example
 
-	package xdi2.samples.core;
+	package xdi2.example.core;
 	
 	import xdi2.core.ContextNode;
 	import xdi2.core.Graph;
@@ -31,9 +31,9 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 	import xdi2.core.Relation;
 	import xdi2.core.impl.memory.MemoryGraphFactory;
 	import xdi2.core.io.XDIWriterRegistry;
-	import xdi2.core.xri3.impl.XDI3Segment;
-	import xdi2.core.xri3.impl.XDI3Statement;
-	import xdi2.core.xri3.impl.XDI3SubSegment;
+	import xdi2.core.xri3.XDI3Segment;
+	import xdi2.core.xri3.XDI3Statement;
+	import xdi2.core.xri3.XDI3SubSegment;
 	
 	public class SimpleCoreSample {
 	
@@ -44,11 +44,12 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 			Graph graph = MemoryGraphFactory.getInstance().openGraph();
 	
 			ContextNode root = graph.getRootContextNode();
-			ContextNode markus = root.createContextNode(new XDI3SubSegment("=markus"));
-			ContextNode animesh = root.createContextNode(new XDI3SubSegment("=animesh"));
-			ContextNode name = markus.createContextNode(new XDI3SubSegment("+name"));
-			Relation relation = markus.createRelation(new XDI3Segment("+friend"), animesh);
-			Literal literal = name.createLiteral("Markus Sabadello");
+			ContextNode markus = root.setContextNode(XDI3SubSegment.create("=markus"));
+			ContextNode animesh = root.setContextNode(XDI3SubSegment.create("=animesh"));
+			ContextNode name = markus.setContextNode(XDI3SubSegment.create("<+name>"));
+			ContextNode value = name.setContextNode(XDI3SubSegment.create("&"));
+			Relation relation = markus.setRelation(XDI3Segment.create("+friend"), animesh);
+			Literal literal = value.setLiteral("Markus Sabadello");
 	
 			// write some statements from our graph
 	
@@ -58,7 +59,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 	
 			// we can also add a whole new statement to the graph
 	
-			graph.createStatement(new XDI3Statement("=alice/+friend/=bob"));
+			graph.setStatement(XDI3Statement.create("=alice/+friend/=bob"));
 	
 			// write the whole graph in different serialization formats
 	
