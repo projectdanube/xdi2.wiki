@@ -8,7 +8,7 @@ This [[interceptor|interceptors]] encrypts literals from an incoming XDI message
 
 ### Properties
 
-* **literalCryptoService**: An instance of ***LiteralCryptoService*** that can encrypt literals in an incoming XDI message, and decrypt literals in the XDI message result.
+* **literalCryptoService**: An instance of ***LiteralCryptoService*** that can encrypt literals from an incoming XDI message, and decrypt literals in an XDI message result.
 
 ### StaticLiteralCryptoService
 
