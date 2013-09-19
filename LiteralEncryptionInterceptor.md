@@ -19,7 +19,7 @@ This ***LiteralCryptoService*** can perform encryption and decryption using a st
 	<bean class="xdi2.messaging.target.interceptor.impl.encryption.LiteralEncryptionInterceptor">
 		<property name="literalCryptoService">
 			<bean class="xdi2.messaging.target.interceptor.impl.encryption.StaticLiteralCryptoService">
-				<property name="secretKeyString" value="KddSQREWXVB5oUcmcDPpLg==" />
+				<property name="secretKeyString" value="HLEuoqz6NuGR4Ek8wRytgccRvUO5lbXhH9Ox9UGZ2/U=" />
 			</bean>
 		</property>
 	</bean>
