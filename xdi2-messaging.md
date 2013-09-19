@@ -14,8 +14,10 @@ Implementation of XDI messaging functionality [.jar]
   * [[VariablesInterceptor]]
   * [[RefInterceptor]]
   * [[AuthenticationSecretTokenInterceptor]]
+  * [[AuthenticationSignatureInterceptor]]
   * [[LinkContractInterceptor]]
   * [[MessagePolicyInterceptor]]
+  * [[LiteralEncryptionInterceptor]]
 * [[Error handling]]
 
 ### Maven Dependency
