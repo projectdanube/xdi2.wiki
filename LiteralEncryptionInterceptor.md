@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] encrypts literals in an incoming XDI message, and decrypts literals in the XDI message result. It invokes an instance of ***LiteralCryptoService*** to perform encryption and decryption. 
+This [[interceptor|interceptors]] encrypts literals from an incoming XDI message, and decrypts literals in an XDI message result. It invokes an instance of ***LiteralCryptoService*** to perform encryption and decryption. 
 
 ### Interfaces and Classes
 
