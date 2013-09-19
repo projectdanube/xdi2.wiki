@@ -26,4 +26,6 @@ This ***LiteralCryptoService*** can perform encryption and decryption using a st
 
 ### Security Considerations
 
-TODO
+This interceptor can protect from an attacker that has access to the XDI2 server's [[backend storage|Available backend storage for XDI graphs]] only, but not from an attacker that has full access to the XDI2 server itself.
+
+Furthermore, this interceptor can only encrypt literals, but not the structure of an XDI graph.
