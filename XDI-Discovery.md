@@ -4,26 +4,36 @@ The [[xdi2-client]] component contains a resolver class which facilitates talkin
 
 ### Interfaces and Classes
 
-* **xdi2.resolution.XDIResolver**: XDI resolver that can talk to an XDI discovery proxy service.
+* **[xdi2.discovery.XDIDiscoveryClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryClient.html)**
+* **[xdi2.discovery.XDIDiscoveryResult](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryResult.html)**
 
 ### Example Use
 
-	package xdi2.samples;
+	package xdi2.example.client;
 	
 	import xdi2.client.http.XDIHttpClient;
-	import xdi2.resolution.XDIResolutionResult;
-	import xdi2.resolution.XDIResolver;
+	import xdi2.core.xri3.XDI3Segment;
+	import xdi2.discovery.XDIDiscoveryClient;
+	import xdi2.discovery.XDIDiscoveryResult;
 	
-	public class XDIResolverSample {
+	public class XDIDiscoverySample {
 	
 		public static void main(String[] args) throws Exception {
 	
-			XDIResolver resolver = new XDIResolver();
-			resolver.setXdiClient(new XDIHttpClient("http://xri2xdi.net/"));    // this is the default
+			XDIDiscoveryClient discovery = new XDIDiscoveryClient();
+			discovery.setRegistryXdiClient(new XDIHttpClient("http://mycloud.neustar.biz:12220/"));
 	
-			XDIResolutionResult result = resolver.resolve("=markus");
+			XDIDiscoveryResult resultFromRegistry = discovery.discoverFromRegistry(XDI3Segment.create("=markus"));
 	
-			System.out.println("I-Number: " + result.getInumber());    // =!91F2.8153.F600.AE24
-			System.out.println("URI: " + result.getUri());             // https://xdi.fullxri.com/=!91F2.8153.F600.AE24/
+			System.out.println("Cloud Number: " + resultFromRegistry.getCloudNumber());
+			System.out.println("URI: " + resultFromRegistry.getXdiEndpointUri());
+	
+			if (resultFromRegistry.getXdiEndpointUri() != null && resultFromRegistry.getCloudNumber() != null) {
+	
+				XDIDiscoveryResult resultFromAuthority = discovery.discoverFromAuthority(resultFromRegistry.getXdiEndpointUri(), resultFromRegistry.getCloudNumber());
+	
+				System.out.println("Cloud Number: " + resultFromAuthority.getCloudNumber());
+				System.out.println("URI: " + resultFromAuthority.getXdiEndpointUri());
+			}
 		}
 	}
