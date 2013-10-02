@@ -18,18 +18,8 @@ This is useful in conjunction with the [[AuthenticationSignatureInterceptor]].
 
 	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$aes$256<$key>&/&/"8ex0XLiN99vfDKAK3xgr9OFI30zo7LuVLXXOc6yJ1Js="
 
-### Supported Key Algorithms and Key Lengths
-
-Key Algorithms:
+### Supported Key Algorithms
 
 * RSA
 * DSA
 * AES
-
-Key Lengths:
-
-* 256 bit
-* 512 bit
-* 1024 bit
-* 2048 bit
-* 4096 bit
