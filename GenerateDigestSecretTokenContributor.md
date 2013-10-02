@@ -2,13 +2,11 @@ This [[contributor|Contributors]] can generate secret tokens in digest form in a
 
 This is useful in conjunction with the [[AuthenticationSecretTokenInterceptor]].
 
+* **globalSalt**: The global salt to use for the digest algorithm.
+
 ### Interfaces and Classes
 
 * **[xdi2.messaging.target.contributor.impl.digest.GenerateDigestSecretTokenContributor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/impl/digest/GenerateDigestSecretTokenContributor.html)**
-
-### Properties
-
-* **globalSalt**: The global salt to use for the digest algorithm.
 
 ### Example Spring Bean
 
