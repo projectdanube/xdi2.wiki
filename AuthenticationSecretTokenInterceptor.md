@@ -15,6 +15,11 @@ This [[interceptor|interceptors]] looks for a secret token on an incoming XDI me
 
 This ***SecretTokenAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and secret tokens in digest form.
 
+#### Properties
+
+* **globalSalt**: The global salt to use for the digest algorithm.
+* **localSaltAndDigestSecretTokens**: The statically configured list of sender addresses and secret tokens in digest form.
+
 #### Example Spring Bean
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
@@ -33,6 +38,11 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 ### GraphSecretTokenAuthenticator
 
 This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens in digest form. This "secret token graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
+
+#### Properties
+
+* **globalSalt**: The global salt to use for the digest algorithm.
+* **secretTokenGraph**: The secret token graph.
 
 #### Example Spring Bean
 
