@@ -17,7 +17,7 @@ An XDI client that can send messages to an XDI endpoint [.jar]
 
 ### Quick Example
 
-This assumes that an XDI server is running at localhost:8080
+This assumes that an XDI server is running at **http://localhost:8080/**
 
 	package xdi2.example.client;
 	
