@@ -11,7 +11,7 @@ The second (optional) step is to send an XDI discovery request to the XDI author
 
 ### Related Components
 
-The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for XDI discovery.
+The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for the XDI discovery client.
 
 The [xdi2-xrinet](https://github.com/projectdanube/xdi2-xrinet) project implements a registry service backed by the XRI Global Registry Service (GRS) and the XRI Resolution 2.0 protocol.
 
