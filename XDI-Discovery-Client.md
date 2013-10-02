@@ -1,13 +1,19 @@
-The [[xdi2-client]] component contains client functionality for XDI discovery. 
+The [[xdi2-client]] component contains client functionality for XDI discovery. Given an identifier such as a Cloud Name, or discovery key, useful information such a Cloud Number, a public key, or additional services, can be discovered.
 
-The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for XDI discovery.
+The first (required) step is send an XDI discovery request to a registry service.
 
-The [xdi2-xrinet](https://github.com/projectdanube/xdi2-xrinet) project implements a registry service backed by the XRI Global Registry Service (GRS) and the XRI Resolution 2.0 protocol.
+The second (optional) step is to send an XDI discovery request to the XDI authority associated with the identifier.
 
 ### Interfaces and Classes
 
 * **[xdi2.discovery.XDIDiscoveryClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryClient.html)**
 * **[xdi2.discovery.XDIDiscoveryResult](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryResult.html)**
+
+### Related Components
+
+The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for XDI discovery.
+
+The [xdi2-xrinet](https://github.com/projectdanube/xdi2-xrinet) project implements a registry service backed by the XRI Global Registry Service (GRS) and the XRI Resolution 2.0 protocol.
 
 ### Caching
 
