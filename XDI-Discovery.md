@@ -1,11 +1,17 @@
-The [xdi2-xrinet](https://github.com/peacekeeper/xdi2-xrinet) project offers a combined XRI/XDI discovery proxy service, which can resolve XRIs to their XDI endpoint URLs, based on the data in the XRI Global Registry Service (GRS).
+The [[xdi2-client]] component contains client functionality for XDI discovery. 
 
-The [[xdi2-client]] component contains a resolver class which facilitates talking to this service.
+The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for XDI discovery.
+
+The [xdi2-xrinet](https://github.com/projectdanube/xdi2-xrinet) project implements a registry service backed by the XRI Global Registry Service (GRS) and the XRI Resolution 2.0 protocol.
 
 ### Interfaces and Classes
 
 * **[xdi2.discovery.XDIDiscoveryClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryClient.html)**
 * **[xdi2.discovery.XDIDiscoveryResult](http://projectdanube.github.com/xdi2/apidocs/xdi2/discovery/XDIDiscoveryResult.html)**
+
+### Caching
+
+Currently, no caching is implemented.
 
 ### Example Use
 
