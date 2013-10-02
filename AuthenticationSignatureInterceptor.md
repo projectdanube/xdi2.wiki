@@ -51,4 +51,4 @@ This ***SignatureAuthenticator*** can authenticate an XDI message using a "publi
 
 ### Security Considerations
 
-The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthenticator*** are primarily meant for simple use cases. The ***DiscoverySignatureAuthenticator*** utilizes a distributes PKI system based on registries, discovery, and individual XDI authorities.
+The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthenticator*** are primarily meant for simple use cases. The ***DiscoverySignatureAuthenticator*** utilizes a distributed PKI system based on registries, discovery, and individual XDI authorities.
