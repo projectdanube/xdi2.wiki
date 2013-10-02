@@ -19,7 +19,7 @@ An XDI client that can send messages to an XDI endpoint [.jar]
 
 This assumes that an XDI server is running at localhost:8080
 
-	package xdi2.samples;
+	package xdi2.example.client;
 	
 	import org.apache.log4j.Level;
 	import org.apache.log4j.LogManager;
@@ -28,7 +28,8 @@ This assumes that an XDI server is running at localhost:8080
 	import xdi2.client.http.XDIHttpClient;
 	import xdi2.core.io.XDIWriter;
 	import xdi2.core.io.XDIWriterRegistry;
-	import xdi2.core.xri3.impl.XRI3Segment;
+	import xdi2.core.xri3.XDI3Segment;
+	import xdi2.core.xri3.XDI3Statement;
 	import xdi2.messaging.Message;
 	import xdi2.messaging.MessageEnvelope;
 	import xdi2.messaging.MessageResult;
@@ -39,11 +40,11 @@ This assumes that an XDI server is running at localhost:8080
 	
 	    static XDIClient client = new XDIHttpClient("http://localhost:8080/xdi/mem-graph");
 	
-	    static void doAdd() throws Exception {
+	    static void doSet() throws Exception {
 	
 	        MessageEnvelope messageEnvelope = new MessageEnvelope();
-	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-	        message.createAddOperation(new XRI3Segment("(=markus+name/!/(data:,Markus))"));
+	        Message message = messageEnvelope.getMessage(XDI3Segment.create("=sender"), true);
+	        message.createSetOperation(XDI3Statement.create("=markus<+name>&/&/\"Markus\""));
 	
 	        client.send(messageEnvelope, null);
 	    }
@@ -51,8 +52,8 @@ This assumes that an XDI server is running at localhost:8080
 	    static void doGet() throws Exception {
 	
 	        MessageEnvelope messageEnvelope = new MessageEnvelope();
-	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-	        message.createGetOperation(new XRI3Segment("()"));
+	        Message message = messageEnvelope.getMessage(XDI3Segment.create("=sender"), true);
+	        message.createGetOperation(XDI3Segment.create("()"));
 	
 	        MessageResult messageResult = new MessageResult();
 	        client.send(messageEnvelope, messageResult);
@@ -62,8 +63,8 @@ This assumes that an XDI server is running at localhost:8080
 	    static void doDel() throws Exception {
 	
 	        MessageEnvelope messageEnvelope = new MessageEnvelope();
-	        Message message = messageEnvelope.getMessage(new XRI3Segment("=sender"), true);
-	        message.createDelOperation(new XRI3Segment("()"));
+	        Message message = messageEnvelope.getMessage(XDI3Segment.create("=sender"), true);
+	        message.createDelOperation(XDI3Segment.create("()"));
 	
 	        client.send(messageEnvelope, null);
 	    }
@@ -72,24 +73,28 @@ This assumes that an XDI server is running at localhost:8080
 	
 	        LogManager.getLogger("xdi2").setLevel(Level.OFF);
 	
-	        // run a $add message
+	        // run a $set message
 	
-	        System.out.println("Running $add");
-	        doAdd();
+	        System.out.println("Running $set");
+	        doSet();
+	        System.out.println();
 	
 	        // run a $get message
 	
 	        System.out.println("Running $get");
 	        doGet();
+	        System.out.println();
 	
 	        // run a $del message
 	
 	        System.out.println("Running $del");
 	        doDel();
+	        System.out.println();
 	
 	        // run a $get message
 	
 	        System.out.println("Running $get");
 	        doGet();
-	    }
+	        System.out.println();
+	   }
 	}
