@@ -1,5 +1,7 @@
 This [[interceptor|interceptors]] looks for a secret token on an incoming XDI message, and invokes an instance of ***SecretTokenAuthenticator*** to authenticate the message.
 
+* **secretTokenAuthenticator**: An instance of ***SecretTokenAuthenticator*** that can authenticate an XDI message based on the secret token it contains.
+
 ### Interfaces and Classes
 
 * **[xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/secrettoken/AuthenticationSecretTokenInterceptor.html)**
@@ -7,15 +9,9 @@ This [[interceptor|interceptors]] looks for a secret token on an incoming XDI me
 * **[xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/secrettoken/StaticSecretTokenAuthenticator.html)**
 * **[xdi2.messaging.target.interceptor.impl.authentication.secrettoken.GraphSecretTokenAuthenticator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/secrettoken/GraphSecretTokenAuthenticator.html)**
 
-### Properties
-
-* **secretTokenAuthenticator**: An instance of ***SecretTokenAuthenticator*** that can authenticate an XDI message based on the secret token it contains.
-
 ### StaticSecretTokenAuthenticator
 
 This ***SecretTokenAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and secret tokens in digest form.
-
-#### Properties
 
 * **globalSalt**: The global salt to use for the digest algorithm.
 * **localSaltAndDigestSecretTokens**: The statically configured list of sender addresses and secret tokens in digest form.
@@ -38,8 +34,6 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a stat
 ### GraphSecretTokenAuthenticator
 
 This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "secret token graph", which contains sender addresses and secret tokens in digest form. This "secret token graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
-
-#### Properties
 
 * **globalSalt**: The global salt to use for the digest algorithm.
 * **secretTokenGraph**: The secret token graph.
