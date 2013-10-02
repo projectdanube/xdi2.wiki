@@ -1,4 +1,4 @@
-An XDI client that can send messages to an XDI endpoint [.jar] 
+An XDI client that can send messages to an XDI endpoint, including discovery [.jar] 
 
 ### Topics
 
