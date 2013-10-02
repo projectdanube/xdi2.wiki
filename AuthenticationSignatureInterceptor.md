@@ -16,6 +16,10 @@ This [[interceptor|interceptors]] looks for a signature on an incoming XDI messa
 
 This ***StaticSignatureAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and public keys.
 
+#### Properties
+
+* **localSaltAndDigestSecretTokens**: The statically configured list of sender addresses and public keys.
+
 #### Example Spring Bean
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.signature.AuthenticationSignatureInterceptor">
@@ -34,6 +38,10 @@ This ***StaticSignatureAuthenticator*** can authenticate an XDI message using a 
 
 This ***SignatureAuthenticator*** can authenticate an XDI message using a "public key graph", which contains sender addresses and public keys. This "public key graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
 
+#### Properties
+
+* **publicKeyGraph**: The public key graph.
+
 #### Example Spring Bean
 
 	<bean class="xdi2.messaging.target.interceptor.impl.authentication.signature.AuthenticationSignatureInterceptor">
@@ -51,7 +59,11 @@ This ***SignatureAuthenticator*** can authenticate an XDI message using a "publi
 
 ### DiscoverySignatureAuthenticator
 
-This ***SignatureAuthenticator*** can authenticate an XDI message by using the [[XDI Discovery Client]] to obtain a public key for the sender of the XDI message.
+This ***SignatureAuthenticator*** can authenticate an XDI message by using the [[XDI discovery client]] to obtain a public key for the sender of the XDI message.
+
+#### Properties
+
+* **xdiDiscoveryClient**: The XDI discovery client.
 
 #### Example Spring Bean
 
