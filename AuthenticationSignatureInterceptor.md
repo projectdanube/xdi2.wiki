@@ -18,7 +18,7 @@ This ***StaticSignatureAuthenticator*** can authenticate an XDI message using a 
 
 #### Properties
 
-* **localSaltAndDigestSecretTokens**: The statically configured list of sender addresses and public keys.
+* **publicKeys**: The statically configured list of sender addresses and public keys.
 
 #### Example Spring Bean
 
