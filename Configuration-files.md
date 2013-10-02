@@ -9,7 +9,9 @@ Its purpose is to "mount" [[messaging targets]] and [[messaging target factories
 Its basic structure is as follows:
 
 	<?xml version="1.0" encoding="UTF-8" ?>
-	<beans xmlns="http://www.springframework.org/schema/beans" xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
+	<beans xmlns="http://www.springframework.org/schema/beans"
+		xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+		xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
 	
 		<!-- XDI ENDPOINT REGISTRY AND TRANSPORT -->
 	
@@ -20,17 +22,22 @@ Its basic structure is as follows:
 			<property name="interceptors">
 				<util:list>
 					<bean class="xdi2.server.interceptor.impl.DebugHttpTransportInterceptor" />
-					<bean class="xdi2.server.interceptor.impl.XriResolutionHttpTransportInterceptor">
-						<property name="resolvePath" value="/resolve" />
-						<property name="targetPath" value="/users" />
-						<property name="registryGraph" ref="registrygraph" />
-					</bean>
 				</util:list>
+			</property>
+		</bean>
+	
+		<!-- SPRING -->
+	
+		<bean id="conversionService" class="org.springframework.context.support.ConversionServiceFactoryBean">
+			<property name="converters">
+				<list>
+					<bean class="xdi2.server.spring.XDI2SpringConverter" />
+				</list>
 			</property>
 		</bean>
 
 		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
-
+	
 	</beans>
 
 For more information, see:
@@ -48,7 +55,7 @@ This configuration file is used if the server is started as a web application (s
 		id="WebApp_ID" version="2.5">
 	
 		<display-name>xdi2-server</display-name>
-	
+		
 		<!-- XDI SERVLET -->
 	
 		<servlet>
@@ -65,7 +72,7 @@ This configuration file is used if the server is started as a web application (s
 		<!-- LISTENERS -->
 	
 		<listener>
-			<listener-class>xdi2.server.spring.PluginsLoaderListener</listener-class>
+			<listener-class>xdi2.server.servlet.PluginsLoaderListener</listener-class>
 		</listener>
 	
 		<listener>
