@@ -1,4 +1,4 @@
-This [[contributor|Contributors]] can generate keys and key pairs in a target graph.
+This [[contributor|Contributors]] can generate key pairs and symmetric keys in a target graph.
 
 This is useful in conjunction with the [[AuthenticationSignatureInterceptor]].
 
