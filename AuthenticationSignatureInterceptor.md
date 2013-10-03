@@ -1,5 +1,7 @@
 This [[interceptor|interceptors]] looks for a signature on an incoming XDI message, and invokes an instance of ***SignatureAuthenticator*** to authenticate the message.
 
+* **signatureAuthenticator**: An instance of ***SignatureAuthenticator*** that can authenticate an XDI message based on the signature it contains.
+
 ### Interfaces and Classes
 
 * **[xdi2.messaging.target.interceptor.impl.authentication.signature.AuthenticationSignatureInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/signature/AuthenticationSignatureInterceptor.html)**
@@ -8,15 +10,9 @@ This [[interceptor|interceptors]] looks for a signature on an incoming XDI messa
 * **[xdi2.messaging.target.interceptor.impl.authentication.signature.GraphSignatureAuthenticator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/signature/GraphSignatureAuthenticator.html)**
 * **[xdi2.messaging.target.interceptor.impl.authentication.signature.DiscoverySignatureAuthenticator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/interceptor/impl/authentication/signature/DiscoverySignatureAuthenticator.html)**
 
-### Properties
-
-* **signatureAuthenticator**: An instance of ***SignatureAuthenticator*** that can authenticate an XDI message based on the signature it contains.
-
 ### StaticSignatureAuthenticator
 
 This ***StaticSignatureAuthenticator*** can authenticate an XDI message using a statically configured list of sender addresses and public keys.
-
-#### Properties
 
 * **publicKeys**: The statically configured list of sender addresses and public keys.
 
@@ -38,8 +34,6 @@ This ***StaticSignatureAuthenticator*** can authenticate an XDI message using a 
 
 This ***SignatureAuthenticator*** can authenticate an XDI message using a "public key graph", which contains sender addresses and public keys. This "public key graph" may be the same as the "registry graph" of the [[RegistryGraphMessagingTargetFactory]].
 
-#### Properties
-
 * **publicKeyGraph**: The public key graph.
 
 #### Example Spring Bean
@@ -60,8 +54,6 @@ This ***SignatureAuthenticator*** can authenticate an XDI message using a "publi
 ### DiscoverySignatureAuthenticator
 
 This ***SignatureAuthenticator*** can authenticate an XDI message by using the [[XDI discovery client]] to obtain a public key for the sender of the XDI message.
-
-#### Properties
 
 * **xdiDiscoveryClient**: The XDI discovery client.
 
