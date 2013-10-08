@@ -16,7 +16,13 @@ This is useful in conjunction with the [[AuthenticationSecretTokenInterceptor]].
 
 ### Example XDI operation
 
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!1$do/$do$digest$secret<$token>/(([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$digest$secret<$token>&/&/"s3cr3t")
+		{
+	  "[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!1$do/$do$digest$secret<$token>": [
+	    {
+	      "([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$digest$secret<$token>&/&": "s3cr3t"
+	    }
+	  ]
+	}
 
 ### Example XDI graph after operation
 
