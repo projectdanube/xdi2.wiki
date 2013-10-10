@@ -69,6 +69,10 @@ This ***SignatureAuthenticator*** can authenticate an XDI message by using the [
 		</property>
 	</bean>
 
+### Example Link Contract Policy
+
+	$do$if/$true/({$msg}<$sig><$valid>&/&/true)
+
 ### Security Considerations
 
 The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthenticator*** are primarily meant for simple use cases. The ***DiscoverySignatureAuthenticator*** utilizes a distributed PKI system based on registries, discovery, and individual XDI authorities.
