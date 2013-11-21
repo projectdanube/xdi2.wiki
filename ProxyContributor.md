@@ -1,4 +1,4 @@
-This [[contributor|Contributors]] can satisfy an XDI request by forwarding (and potentially manipulation) it to another XDI endpoint.
+This [[contributor|Contributors]] can satisfy an XDI request by forwarding (and potentially manipulating) it to another XDI endpoint.
 
 This can be used for a variety of purposes:
  * Logical separation of XDI2 servers without persistence layer ("business servers") from XDI2 servers with persistence layer ("graph servers")
