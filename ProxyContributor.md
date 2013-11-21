@@ -1,4 +1,6 @@
-This [[contributor|Contributors]] can satisfy an XDI request by forwarding (and potentially manipulating) it to another XDI endpoint.
+Also known as "XDI-to-XDI connector".
+
+This [[contributor|Contributors]] can satisfy an XDI request by forwarding it to another XDI endpoint. The XDI request as well as its response may be manipulated in this process, depending on the configuration of the contributor.
 
 This can be used for a variety of purposes:
  * Logical separation of XDI2 servers without persistence layer ("business servers") from XDI2 servers with persistence layer ("graph servers")
