@@ -11,6 +11,8 @@ This can be used for a variety of purposes:
 ### Interfaces and Classes
 
 * **[xdi2.messaging.target.contributor.impl.proxy.ProxyContributor](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/impl/proxy/ProxyContributor.html)**
+* **[xdi2.messaging.target.contributor.impl.proxy.MessageEnvelopeManipulator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/impl/proxy/MessageEnvelopeManipulator.html)**
+* **[xdi2.messaging.target.contributor.impl.proxy.MessageResultManipulator](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/contributor/impl/proxy/MessageResultManipulator.html)**
 
 ### Example Spring Bean
 
