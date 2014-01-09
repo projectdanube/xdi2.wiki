@@ -24,17 +24,44 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 		</property>
 		<property name="bootstrapRootLinkContract" value="true" />
 		<property name="bootstrapPublicLinkContract" value="true" />
+		<property name="bootstrapGraph">
+			<value>
+				{$self}$to$anon$from$public$do/$get/{$self}$msg$encrypt$keypair&lt;$public&gt;&lt;$key&gt;
+				{$self}$to$anon$from$public$do/$get/({$self}$msg$encrypt$keypair/$is+/{})
+				{$self}$to$anon$from$public$do/$get/{$self}$msg$sig$keypair&lt;$public&gt;&lt;$key&gt;
+				{$self}$to$anon$from$public$do/$get/({$self}$msg$sig$keypair/$is+/{})
+			</value>
+		</property>
+		<property name="bootstrapMessageEnvelope">
+			<value>
+				$anon[$msg]!1$do/$do$keypair/({$self}$msg$encrypt$keypair/$is+/$rsa$2048)
+				$anon[$msg]!1$do/$do$keypair/({$self}$msg$sig$keypair/$is+/$rsa$2048)
+			</value>
+		</property>
 	</bean>
 
 ### Example Bootstrapping Data
 
 With the above information, the new graph will be initialized as follows:
 
-	()/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	$do/$all/()
-	$public$do/$get/$public
-	$do$if$and/$true/({$from}/$is/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	(=markus)/$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)/$ref/()
-	=markus/$ref/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
-	$do$if$and/$true/({$msg}$secret<$token><$valid>&/&/true)
+	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/(/$is$ref/{})
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/$is$ref/{})
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair/$is+/{})
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair/$is+/{})
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and/$true/({$from}/$is/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)/$ref/
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair/$is+/$rsa$2048
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair/$is+/$rsa$2048
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$public><$key>
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$public><$key>
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$public
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24<$https><$connect><$xdi><$uri>
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do/$all/
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and$or/$true/({$msg}<$secret><$token><$valid>&/&/true)
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and$or/$true/({$msg}<$sig><$valid>&/&/true)
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$private><$key>&/&/"MIIEvAIB..."
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$public><$key>&/&/"MIIBIjAN..."
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$private><$key>&/&/"MIIEvQIB..."
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$public><$key>&/&/"MIIB..."
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24<$https><$connect><$xdi><$uri>&/&/"http://mycloud-ote.neustar.biz:8085/personalclouds/%5B%3D%5D%21%3Auuid%3A06d1ef2b-5499-401a-ac88-89f637f83803/connect/request"
