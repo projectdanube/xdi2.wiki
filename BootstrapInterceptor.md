@@ -45,6 +45,7 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 With the above information, the new graph will be initialized as follows:
 
 	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
+	=markus/$ref/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
 	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)/$ref/
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and/$true/({$from}/$is/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do/$all/
