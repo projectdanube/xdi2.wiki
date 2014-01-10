@@ -52,6 +52,7 @@ With the above information, the new graph will be initialized as follows:
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and$or/$true/({$msg}<$sig><$valid>&/&/true)
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/(/$is$ref/{})
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/$is$ref/{})
+	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/(=markus/$ref/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$public
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$public><$key>
 	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair/$is+/{})
