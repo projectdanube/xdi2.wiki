@@ -1,1 +1,1 @@
-A transport can receive XDI message and process them.
+A transport (server) can receive XDI message and process them.
