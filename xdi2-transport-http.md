@@ -1,4 +1,4 @@
-An XDI server exposing XDI endpoints that can receive and process incoming XDI messages.
+An HTTP transport (server) that exposes XDI endpoints at URIs
 
 ### Topics
 
@@ -10,7 +10,6 @@ An XDI server exposing XDI endpoints that can receive and process incoming XDI m
 * [[Configuration files]]
 * [[Configuring XDI messaging targets]]
 * [[Configuring XDI messaging target factories]]
-* [[HTTP transport]]
 * [[Messaging target registry]]
 * [[Interceptors]]
   * [[DebugHttpTransportInterceptor]]
@@ -33,7 +32,7 @@ Then (with default configuration) XDI endpoints are available at:
 
 	<dependency>
 		<groupId>xdi2</groupId>
-		<artifactId>xdi2-server-logic</artifactId>
+		<artifactId>xdi2-transport-http</artifactId>
 		<version>0.1-SNAPSHOT</version>
 		<scope>compile</scope>
 	</dependency>
