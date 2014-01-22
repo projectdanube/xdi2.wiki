@@ -1,0 +1,1 @@
+A transport can receive XDI message and process them.
