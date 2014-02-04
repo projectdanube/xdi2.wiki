@@ -6,7 +6,8 @@ This [[interceptor|interceptors]] simply returns a plain HTTP status and empty b
 
 ### Properties
 
-* (none)
+* **path**: The relative path at which the HTTP status will be returned (default: /status).
+* **status**: The HTTP status to return (default: 200).
 
 ### Example Spring Bean
 
