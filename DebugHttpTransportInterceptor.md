@@ -10,4 +10,4 @@ This [[interceptor|interceptors]] can display a status page of the XDI2 server. 
 
 ### Example Spring Bean
 
-	<bean class="xdi2.transport.impl.http.interceptor.impl.DebugEndpointServletInterceptor" />
+	<bean class="xdi2.transport.impl.http.interceptor.impl.DebugHttpTransportInterceptor" />
