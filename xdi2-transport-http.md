@@ -1,4 +1,4 @@
-An HTTP transport (server) that exposes XDI endpoints at URIs
+An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
 ### Topics
 
