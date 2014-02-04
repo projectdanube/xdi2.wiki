@@ -2,7 +2,7 @@ Interceptors are an important concept of the [[xdi2-messaging]], [[xdi2-transpor
 
 ### Implementation and Use of Interceptors
 
-The interceptors of the [[xdi2-messaging]] component can augment the functionality of [[messaging targets]]. The interceptors of the [[xdi2-transport]] and [[xdi2-transport-http]] components can augment the functionality of the [[HTTP transport]].
+The interceptors of the [[xdi2-messaging]] component can augment the functionality of [[messaging targets]]. The interceptors of the [[xdi2-transport]] and [[xdi2-transport-http]] components can augment functionality related to the request and response of a transport.
 
 A single class can implement multiple interceptor interfaces. For example, an interceptor might need to be called before each message is executed, and when an operation is executed on an XDI statement or an XDI address. Therefore, this interceptor would implement the MessageInterceptor and the TargetInterceptor interfaces.
 
