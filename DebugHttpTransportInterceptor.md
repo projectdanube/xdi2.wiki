@@ -2,7 +2,7 @@ This [[interceptor|interceptors]] can display a status page of the XDI2 server. 
 
 ### Interfaces and Classes
 
-* **[xdi2.server.interceptor.impl.DebugHttpTransportInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/server/interceptor/impl/DebugHttpTransportInterceptor.html)**
+* **[xdi2.transport.impl.http.interceptor.impl.DebugHttpTransportInterceptor](http://projectdanube.github.com/xdi2/apidocs/xdi2/transport/impl/http/interceptor/impl/DebugHttpTransportInterceptor.html)**
 
 ### Properties
 
@@ -10,4 +10,4 @@ This [[interceptor|interceptors]] can display a status page of the XDI2 server. 
 
 ### Example Spring Bean
 
-	<bean class="xdi2.server.interceptor.impl.DebugEndpointServletInterceptor" />
+	<bean class="xdi2.transport.impl.http.interceptor.impl.DebugEndpointServletInterceptor" />
