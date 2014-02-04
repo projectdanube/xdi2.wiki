@@ -13,6 +13,7 @@ An HTTP transport (server) that exposes XDI endpoints at URIs
 * [[Messaging target registry]]
 * [[Interceptors]]
   * [[DebugHttpTransportInterceptor]]
+  * [[StatusHttpTransportInterceptor]]
   * [[RedirectHttpTransportInterceptor]]
   * [[XriResolutionHttpTransportInterceptor]]
 * [[HTTP POST processing]]
