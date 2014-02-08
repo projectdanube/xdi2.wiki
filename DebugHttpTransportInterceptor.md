@@ -6,7 +6,7 @@ This [[interceptor|interceptors]] can display a status page of the XDI2 server. 
 
 ### Properties
 
-* (none)
+* **path**: The relative path at which the status page will be displayed (default: /).
 
 ### Example Spring Bean
 
