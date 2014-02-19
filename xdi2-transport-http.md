@@ -34,6 +34,12 @@ Then (with default configuration) XDI endpoints are available at:
 	<dependency>
 		<groupId>xdi2</groupId>
 		<artifactId>xdi2-transport-http</artifactId>
-		<version>0.1-SNAPSHOT</version>
+		<version>0.2-SNAPSHOT</version>
 		<scope>compile</scope>
 	</dependency>
+
+### Examples
+
+For examples, see the following Github repository:
+
+* [[https://github.com/projectdanube/xdi2-example-server]]
