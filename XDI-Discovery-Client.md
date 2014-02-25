@@ -15,7 +15,7 @@ The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/p
 
 ### Caching
 
-[Ehcache](http://ehcache.org) is used to cache discovery results. A custom cache can be set using properties on the **XDIDiscoveryClient**.
+[Ehcache](http://ehcache.org) is used to cache discovery results. A custom cache can be set using properties on the ***XDIDiscoveryClient*** instance.
 
 ### Example
 
