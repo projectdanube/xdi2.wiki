@@ -21,4 +21,4 @@ The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/p
 
 For an example, see:
 
-* [[https://github.com/projectdanube/xdi2-example-client]]
+* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/XDIDiscoverySample.java]]
