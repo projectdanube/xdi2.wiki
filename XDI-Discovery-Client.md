@@ -13,39 +13,12 @@ The second (optional) step is to send an XDI discovery request to the XDI author
 
 The [[xdi2-webtools]] component as well as the [xdi2-tools](https://github.com/projectdanube/xdi2-tools) project contain human-friendly frontends for the XDI discovery client.
 
-The [xdi2-xrinet](https://github.com/projectdanube/xdi2-xrinet) project implements a registry service backed by the XRI Global Registry Service (GRS) and the XRI Resolution 2.0 protocol.
-
 ### Caching
 
-Currently, no caching is implemented.
+[Ehcache](http://ehcache.org) is used to cache discovery results. A custom cache can be set using properties on the **XDIDiscoveryClient**.
 
-### Example Use
+### Example
 
-	package xdi2.example.client;
-	
-	import xdi2.client.http.XDIHttpClient;
-	import xdi2.core.xri3.XDI3Segment;
-	import xdi2.discovery.XDIDiscoveryClient;
-	import xdi2.discovery.XDIDiscoveryResult;
-	
-	public class XDIDiscoverySample {
-	
-		public static void main(String[] args) throws Exception {
-	
-			XDIDiscoveryClient discovery = new XDIDiscoveryClient();
-			discovery.setRegistryXdiClient(new XDIHttpClient("http://mycloud.neustar.biz:12220/"));
-	
-			XDIDiscoveryResult resultFromRegistry = discovery.discoverFromRegistry(XDI3Segment.create("=markus"));
-	
-			System.out.println("Cloud Number: " + resultFromRegistry.getCloudNumber());
-			System.out.println("URI: " + resultFromRegistry.getXdiEndpointUri());
-	
-			if (resultFromRegistry.getXdiEndpointUri() != null && resultFromRegistry.getCloudNumber() != null) {
-	
-				XDIDiscoveryResult resultFromAuthority = discovery.discoverFromAuthority(resultFromRegistry.getXdiEndpointUri(), resultFromRegistry.getCloudNumber());
-	
-				System.out.println("Cloud Number: " + resultFromAuthority.getCloudNumber());
-				System.out.println("URI: " + resultFromAuthority.getXdiEndpointUri());
-			}
-		}
-	}
+For an example, see:
+
+* [[https://github.com/projectdanube/xdi2-example-client]]
