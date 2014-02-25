@@ -9,3 +9,7 @@ The [[xdi2-client]] component contains client functionality for retrieving one's
 For an example, see:
 
 * [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/XDIUtilSample.java]]
+
+### Security Considerations
+
+The ability to download a private key from one's XDI endpoint bears major security risks. The typical use case is for an XDI client to be able to sign or decrypt XDI messages or other data. An alternative is to perform cryptographic operations on an XDI server, using the [[SigningContributor]] or [[DecryptingContributor]].
