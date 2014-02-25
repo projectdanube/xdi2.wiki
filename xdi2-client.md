@@ -5,6 +5,8 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 * [[Applying XDI messages to a local XDI graph]]
 * [[Sending XDI messages to an XDI endpoint]]
 * [[XDI Discovery Client]]
+* [[Authenticating to one's own XDI endpoint]]
+* [[Retrieving a private key from one's own XDI endpoint]]
 
 ### Maven Dependency
 
