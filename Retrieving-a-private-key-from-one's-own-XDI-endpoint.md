@@ -1,4 +1,4 @@
-The [[xdi2-client]] component contains client functionality for retrieving one's private key, given a Cloud Number, XDI endpoint, and a secret token.
+The [[xdi2-client]] component contains client functionality for retrieving one's private keys, given a Cloud Number, XDI endpoint, and a secret token.
 
 ### Interfaces and Classes
 
