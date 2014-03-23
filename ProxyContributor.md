@@ -5,7 +5,7 @@ This [[contributor|Contributors]] can process an XDI request by forwarding it to
 This can be used for a variety of purposes:
  * Logical separation of XDI2 servers without persistence layer ("business servers") from XDI2 servers with persistence layer ("graph servers")
  * Various gatekeeping/firewalling/proxying/auditing scenarios, in which an intermediate XDI2 server pre-processes an XDI request before passing it on the actual intended target XDI2 server.
- * Load balancing, by forwarding XDI requests for different parts of a graph to different XDI2 servers
+ * Load balancing and sharding, by forwarding XDI requests to different XDI2 servers, e.g. based on the type of operation, or based on the (part of a) graph that the operation applies to.
  * Configuration of highly specialized XDI2 servers, e.g. for caching or signing purposes.
 
 ### Interfaces and Classes
