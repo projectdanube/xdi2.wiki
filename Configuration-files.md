@@ -36,6 +36,7 @@ Its basic structure is as follows:
 				</list>
 			</property>
 		</bean>
+
 		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
 	
 	</beans>
