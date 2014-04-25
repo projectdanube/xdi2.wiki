@@ -15,13 +15,14 @@ Its basic structure is as follows:
 	
 		<!-- XDI ENDPOINT REGISTRY AND TRANSPORT -->
 	
-		<bean id="HttpMessagingTargetRegistry" class="xdi2.server.registry.HttpMessagingTargetRegistry" init-method="init" destroy-method="shutdown" />
+		<bean id="HttpMessagingTargetRegistry" class="xdi2.transport.impl.http.registry.HttpMessagingTargetRegistry" init-method="init" destroy-method="shutdown" />
 	
-		<bean id="HttpTransport" class="xdi2.server.transport.HttpTransport" init-method="init" destroy-method="shutdown">
+		<bean id="HttpTransport" class="xdi2.transport.impl.http.HttpTransport" init-method="init" destroy-method="shutdown">
 			<property name="httpMessagingTargetRegistry" ref="HttpMessagingTargetRegistry" />
 			<property name="interceptors">
 				<util:list>
-					<bean class="xdi2.server.interceptor.impl.DebugHttpTransportInterceptor" />
+					<bean class="xdi2.transport.impl.http.interceptor.impl.DebugHttpTransportInterceptor" />
+					<bean class="xdi2.transport.impl.http.interceptor.impl.StatusHttpTransportInterceptor" />
 				</util:list>
 			</property>
 		</bean>
@@ -31,11 +32,10 @@ Its basic structure is as follows:
 		<bean id="conversionService" class="org.springframework.context.support.ConversionServiceFactoryBean">
 			<property name="converters">
 				<list>
-					<bean class="xdi2.server.spring.XDI2SpringConverter" />
+					<bean class="xdi2.transport.spring.XDI2SpringConverter" />
 				</list>
 			</property>
 		</bean>
-
 		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
 	
 	</beans>
@@ -54,13 +54,13 @@ This configuration file is used if the server is started as a web application (s
 		xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd"
 		id="WebApp_ID" version="2.5">
 	
-		<display-name>xdi2-server</display-name>
+		<display-name>xdi2-transport-http</display-name>
 		
 		<!-- XDI SERVLET -->
 	
 		<servlet>
 			<servlet-name>EndpointServlet</servlet-name>
-			<servlet-class>xdi2.server.servlet.EndpointServlet</servlet-class>
+			<servlet-class>xdi2.transport.impl.http.impl.servlet.EndpointServlet</servlet-class>
 		</servlet>
 	
 		<servlet-mapping>
@@ -72,7 +72,7 @@ This configuration file is used if the server is started as a web application (s
 		<!-- LISTENERS -->
 	
 		<listener>
-			<listener-class>xdi2.server.servlet.PluginsLoaderListener</listener-class>
+			<listener-class>xdi2.transport.impl.http.impl.servlet.PluginsLoaderListener</listener-class>
 		</listener>
 	
 		<listener>
