@@ -1,4 +1,4 @@
-The [[xdi2-server]] uses the following configuration files:
+The XDI2 server uses the following configuration files:
 
 ## applicationContext.xml
 
