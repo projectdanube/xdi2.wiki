@@ -32,7 +32,7 @@ If **null** is passed as a parameter, the default path is assumed, which is **./
 When running the [[xdi2-transport-http-war]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml [configuration file](Configuration files) to load plugins from the default path:
 
 	<listener>
-		<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
+		<listener-class>xdi2.transport.impl.http.impl.servlet.PluginsLoaderListener</listener-class>
 	</listener>
 
 ### Future Work
