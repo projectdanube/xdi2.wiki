@@ -3,7 +3,7 @@ The XDI2 library supports a plugin mechanism, which makes it possible to extend 
 Plugins can apply to any of the library's components, for example:
 * A plugin for the [[xdi2-core]] component could provide a new [backend storage mechanism](Available backend storage for XDI graphs) or a new serialization format.
 * A plugin for the [[xdi2-client]] component could provide a new way of sending XDI messages, e.g. via SMTP.
-* A plugin for the [[xdi2-server]] component could provide new [[messaging targets]], [[interceptors]] and [[contributors]].
+* A plugin for the [[xdi2-transport]] component could provide new [[messaging targets]], [[interceptors]] and [[contributors]].
 
 ### Plugins
 
@@ -29,7 +29,7 @@ To load plugins, the following call should be made before other XDI2 library cod
 
 If **null** is passed as a parameter, the default path is assumed, which is **./plugins**.
 
-When running the [[xdi2-server]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml [configuration file](Configuration files) to load plugins from the default path:
+When running the [[xdi2-transport-http-war]] or [[xdi2-webtools]] components, a servlet listener can be used in one's web.xml [configuration file](Configuration files) to load plugins from the default path:
 
 	<listener>
 		<listener-class>xdi2.server.plugins.PluginsLoaderListener</listener-class>
