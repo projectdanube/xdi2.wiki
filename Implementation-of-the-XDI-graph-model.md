@@ -13,23 +13,23 @@ In XDI2, the XDI graph is modeled by a small set of Java interfaces in the [[xdi
 
 To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
 
-	MemoryGraphFactory graphFactory = new MemoryGraphFactory();
+	MemoryGraphFactory graphFactory = MemoryGraphFactory.getInstance();
 	Graph graph = graphFactory.openGraph();
 
-Some implementations of **GraphFactory** support parameters, e.g. the **BDBGraphFactory** supports specifying the path to a BDB database that should be used for storage. Example:
+Some implementations of **GraphFactory** support parameters, e.g. the **BDBKeyValueGraphFactory** supports specifying the path to a BDB database that should be used for storage. Example:
 
-	BDBGraphFactory graphFactory = new BDBGraphFactory();
+	BDBKeyValueGraphFactory graphFactory = new BDBKeyValueGraphFactory();
 	graphFactory.setDatabasePath("/path/to/my/database/");
 	Graph graph = graphFactory.openGraph();
 
 Once a **Graph** has been opened, the API provides a wide range of methods to work on the **ContextNode**, **Relation**, and **Literal** interfaces. Example:
 
 	ContextNode root = graph.getRootContextNode();
-	ContextNode markus = root.createContextNode(XDI3SubSegment.create("=markus"));
-	ContextNode animesh = root.createContextNode(XDI3SubSegment.create("=animesh"));
-	ContextNode name = markus.createContextNode(XDI3SubSegment.create("+name"));
-	Relation relation = markus.createRelation(XDI3Segment.create("+friend"), animesh);
-	Literal literal = name.createLiteral("Markus Sabadello");
+	ContextNode markus = root.setContextNode(XDI3SubSegment.create("=markus"));
+	ContextNode animesh = root.setContextNode(XDI3SubSegment.create("=animesh"));
+	ContextNode name = markus.setContextNode(XDI3SubSegment.create("+name"));
+	Relation relation = markus.setRelation(XDI3Segment.create("+friend"), animesh);
+	Literal literal = name.setLiteral("Markus Sabadello");
 
 An XDI graph can also be thought of as consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
 
