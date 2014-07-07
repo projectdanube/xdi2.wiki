@@ -10,6 +10,7 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 * **bootstrapOwnerSynonyms**: A list of synonyms of the graph owner's XDI authority.
 * **bootstrapRootLinkContract**: Whether to create a "root" link contract in the graph that gives full access to the owner XDI authority.
 * **bootstrapPublicLinkContract**: Whether to create a "public" link contract in the graph that gives public $get access to a public context in the graph.
+* **bootstrapTimestamp**: Whether to store a timestamp when the graph is created.
 * **bootstrapGraph**: Additional initial graph contents, i.e. all XDI statements from this property will be added to new graph.
 * **bootstrapMessageEnvelope**: An initial message envelope that will be executed against the new graph.
 
