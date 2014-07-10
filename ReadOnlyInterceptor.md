@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] throws an exception when $add, $mod or $del operations are attempted on given contexts of the target graph.
+This [[interceptor|interceptors]] throws an exception when $set or $del operations are attempted on given contexts of the target graph.
 
 ### Interfaces and Classes
 
@@ -13,8 +13,8 @@ This [[interceptor|interceptors]] throws an exception when $add, $mod or $del op
 	<bean class="xdi2.messaging.target.interceptor.impl.ReadOnlyInterceptor">
 		<property name="readOnlyAddresses">
 			<util:list>
-				<value>=!1111+email</value>
-				<value>=!1111+name</value>
+				<value>[=]:uuid:!1111&lt;#email&gt;</value>
+				<value>[=]:uuid:!1111&lt;#name&gt;</value>
 			</util:list>
 		</property>
 	</bean>
