@@ -17,26 +17,27 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 ### Example Spring Bean
 
 	<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-		<property name="bootstrapOwner" value="[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24" />
+		<property name="bootstrapOwner" value="[=]!:uuid:1111" />
 		<property name="bootstrapOwnerSynonyms">
 			<util:list>
-				<value>=markus</value>
+				<value>=alice</value>
 			</util:list>
 		</property>
 		<property name="bootstrapRootLinkContract" value="true" />
 		<property name="bootstrapPublicLinkContract" value="true" />
+		<property name="bootstrapTimestamp" value="true" />
 		<property name="bootstrapGraph">
 			<value>
-				{$self}$to$anon$from$public$do/$get/{$self}$msg$encrypt$keypair&lt;$public&gt;&lt;$key&gt;
-				{$self}$to$anon$from$public$do/$get/({$self}$msg$encrypt$keypair/$is+/{})
-				{$self}$to$anon$from$public$do/$get/{$self}$msg$sig$keypair&lt;$public&gt;&lt;$key&gt;
-				{$self}$to$anon$from$public$do/$get/({$self}$msg$sig$keypair/$is+/{})
+				({$self}/$public)$do/$get/{$self}$msg$encrypt$keypair&lt;$public&gt;&lt;$key&gt;
+				({$self}/$public)($do/$get){$self}$msg$encrypt$keypair/$is#/{}
+				({$self}/$public)$do/$get/{$self}$msg$sig$keypair&lt;$public&gt;&lt;$key&gt;
+				({$self}/$public)($do/$get){$self}$msg$sig$keypair/$is#/{}
 			</value>
 		</property>
 		<property name="bootstrapMessageEnvelope">
 			<value>
-				$anon[$msg]!1$do/$do$keypair/({$self}$msg$encrypt$keypair/$is+/$rsa$2048)
-				$anon[$msg]!1$do/$do$keypair/({$self}$msg$sig$keypair/$is+/$rsa$2048)
+				($anon[$msg]!1$do/$do$keypair){$self}$msg$encrypt$keypair/$is#/$rsa$2048
+				($anon[$msg]!1$do/$do$keypair){$self}$msg$sig$keypair/$is#/$rsa$2048
 			</value>
 		</property>
 	</bean>
@@ -45,26 +46,27 @@ This [[interceptor|interceptors]] can initialize an empty XDI graph with basic b
 
 With the above configuration, the new graph will be initialized as follows:
 
-	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)/$ref/
-	(=markus)/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	=markus/$ref/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/$is$ref/=markus
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and/$true/({$from}/$is/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do/$all/
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and$or/$true/({$msg}<$secret><$token><$valid>&/&/true)
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$from$do$if$and$or/$true/({$msg}<$sig><$valid>&/&/true)
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/(/$is$ref/{})
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/$is$ref/{})
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/(=markus/$ref/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$public
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$public><$key>
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair/$is+/{})
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$public><$key>
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$to$anon$from$public$do/$get/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair/$is+/{})
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$private><$key>&/&/"MIIEvAIB..."
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair<$public><$key>&/&/"MIIBIjAN..."
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$encrypt$keypair/$is+/$rsa$2048
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$private><$key>&/&/"MIIEvQIB..."
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair<$public><$key>&/&/"MIIB..."
-	[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24$msg$sig$keypair/$is+/$rsa$2048
+	/$is$ref/([=]!:uuid:1111)
+	(=alice)/$ref/([=]!:uuid:1111)
+	([=]!:uuid:1111)/$ref/
+	([=]!:uuid:1111/$public)$do/$get/[=]!:uuid:1111$msg$encrypt$keypair<$public><$key>
+	([=]!:uuid:1111/$public)$do/$get/[=]!:uuid:1111$msg$sig$keypair<$public><$key>
+	([=]!:uuid:1111/$public)$do/$get/[=]!:uuid:1111$public
+	([=]!:uuid:1111/$public)($do/$get)/$is$ref/{}
+	([=]!:uuid:1111/$public)($do/$get)=alice/$ref/[=]!:uuid:1111
+	([=]!:uuid:1111/$public)($do/$get)[=]!:uuid:1111/$is$ref/{}
+	([=]!:uuid:1111/$public)($do/$get)[=]!:uuid:1111$msg$encrypt$keypair/$is#/{}
+	([=]!:uuid:1111/$public)($do/$get)[=]!:uuid:1111$msg$sig$keypair/$is#/{}
+	([=]!:uuid:1111/[=]!:uuid:1111)$do/$all/
+	([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and/$true){$from}/$is/[=]!:uuid:1111
+	=alice/$ref/[=]!:uuid:1111
+	[=]!:uuid:1111/$is$ref/=alice
+	[=]!:uuid:1111$msg$encrypt$keypair/$is#/$rsa$2048
+	[=]!:uuid:1111$msg$sig$keypair/$is#/$rsa$2048
+	([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$secret><$token><$valid>&/&/true
+	([=]!:uuid:1111/[=]!:uuid:1111)($do$if$and$or/$true){$msg}<$sig><$valid>&/&/true
+	<#created><$t>&/&/"2014-07-10T01:04:51Z"
+	[=]!:uuid:1111$msg$encrypt$keypair<$private><$key>&/&/"MIIEv....."
+	[=]!:uuid:1111$msg$encrypt$keypair<$public><$key>&/&/"MIIBI..."
+	[=]!:uuid:1111$msg$sig$keypair<$private><$key>&/&/"MIIEv....."
+	[=]!:uuid:1111$msg$sig$keypair<$public><$key>&/&/"MIIBI....."
