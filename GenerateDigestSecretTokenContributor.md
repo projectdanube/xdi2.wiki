@@ -17,9 +17,9 @@ This is useful in conjunction with the [[AuthenticationSecretTokenInterceptor]].
 ### Example XDI operation
 
 	{
-	  "[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!1$do/$do$digest$secret<$token>": [
+	  "[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24[$msg]!1$do/$do<$digest><$secret><$token>": [
 	    {
-	      "([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$digest$secret<$token>&/&": "s3cr3t"
+	      "[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24<$digest><$secret><$token>&/&": "s3cr3t"
 	    }
 	  ]
 	}
@@ -27,5 +27,5 @@ This is useful in conjunction with the [[AuthenticationSecretTokenInterceptor]].
 ### Example XDI graph after operation
 
 	{
-	  "([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)$digest$secret<$token>&/&": "xdi2-digest:3f82590d-db7e-435d-ab34-d80bdff2898f:5ce5283a2d3daa84469e95d74378f6989f46c4f2a1665f067121730a1fbff2b0593356aa802448b8a5229148fee0ebf1ae2783701443ec307abd62ef3d1bd400"
+	  "[=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24<$digest><$secret><$token>&/&": "xdi2-digest:3f82590d-db7e-435d-ab34-d80bdff2898f:5ce5283a2d3daa84469e95d74378f6989f46c4f2a1665f067121730a1fbff2b0593356aa802448b8a5229148fee0ebf1ae2783701443ec307abd62ef3d1bd400"
 	}
