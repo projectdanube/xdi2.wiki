@@ -43,6 +43,12 @@ At the end, a **Graph** should be closed. Example:
 
 	graph.close();
 
+### Class diagram
+
+![XDI2-CLASSES.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.png)
+
+Source: [XDI2-CLASSES.odg](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.odg)
+
 ### See also
 
 * [XdiGraphModel](https://wiki.oasis-open.org/xdi/XdiGraphModel) on the OASIS XDI TC wiki
