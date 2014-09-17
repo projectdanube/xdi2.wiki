@@ -9,6 +9,12 @@ In XDI2, the XDI graph is modeled by a small set of Java interfaces in the [[xdi
 * **[xdi2.core.Literal](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/Literal.html)**: XDI literal interface
 * **[xdi2.core.Statement](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/Statement.html)**: XDI statement interface
 
+### Class diagram
+
+![XDI2-CLASSES.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.png)
+
+Source: [XDI2-CLASSES.odg](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.odg)
+
 ### Example
 
 To create a **Graph**, an instance of the **GraphFactory** interface is needed. The simplest **GraphFactory** is the **MemoryGraphFactory**, which provides in-memory storage. Example:
@@ -42,12 +48,6 @@ An XDI graph can also be thought of as consisting of a set of statements, which 
 At the end, a **Graph** should be closed. Example:
 
 	graph.close();
-
-### Class diagram
-
-![XDI2-CLASSES.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.png)
-
-Source: [XDI2-CLASSES.odg](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.odg)
 
 ### See also
 
