@@ -25,10 +25,10 @@ Some implementations of **GraphFactory** support parameters, e.g. the **BDBKeyVa
 Once a **Graph** has been opened, the API provides a wide range of methods to work on the **ContextNode**, **Relation**, and **Literal** interfaces. Example:
 
 	ContextNode root = graph.getRootContextNode();
-	ContextNode markus = root.setContextNode(XDI3SubSegment.create("=markus"));
-	ContextNode animesh = root.setContextNode(XDI3SubSegment.create("=animesh"));
-	ContextNode name = markus.setContextNode(XDI3SubSegment.create("+name"));
-	Relation relation = markus.setRelation(XDI3Segment.create("+friend"), animesh);
+	ContextNode markus = root.setContextNode(XDIArc.create("=markus"));
+	ContextNode animesh = root.setContextNode(XDIArc.create("=animesh"));
+	ContextNode name = markus.setContextNode(XDIArc.create("+name"));
+	Relation relation = markus.setRelation(XDIAddress.create("+friend"), animesh);
 	Literal literal = name.setLiteral("Markus Sabadello");
 
 An XDI graph can also be thought of as consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
@@ -37,7 +37,7 @@ An XDI graph can also be thought of as consisting of a set of statements, which 
 	System.out.println("Statement associated with a relation: " + relation.getStatement());
 	System.out.println("Statement associated with a literal: " + literal.getStatement());
 
-	graph.createStatement(XDI3Statement.create("=alice/+friend/=bob"));
+	graph.createStatement(XDIStatement.create("=alice/+friend/=bob"));
 
 At the end, a **Graph** should be closed. Example:
 
