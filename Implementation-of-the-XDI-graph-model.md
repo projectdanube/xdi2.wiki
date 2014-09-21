@@ -33,9 +33,10 @@ Once a **Graph** has been opened, the API provides a wide range of methods to wo
 	ContextNode root = graph.getRootContextNode();
 	ContextNode markus = root.setContextNode(XDIArc.create("=markus"));
 	ContextNode animesh = root.setContextNode(XDIArc.create("=animesh"));
-	ContextNode name = markus.setContextNode(XDIArc.create("#name"));
-	Relation relation = markus.setRelation(XDIAddress.create("<#friend>"), animesh);
-	Literal literal = name.setLiteral("Markus Sabadello");
+	ContextNode name = markus.setContextNode(XDIArc.create("<#name>"));
+	ContextNode value = name.setContextNode(XDIArc.create("&"));
+	Relation relation = markus.setRelation(XDIAddress.create("#friend"), animesh);
+	Literal literal = value.setLiteral("Markus Sabadello");
 
 An XDI graph can also be thought of as consisting of a set of statements, which can be accessed using the **Statement** interface. Example:
 
