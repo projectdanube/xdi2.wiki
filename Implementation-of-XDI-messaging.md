@@ -11,7 +11,7 @@
 
 ### Diagram
 
-This diagram shows how the [[xdi2-server]] executes an XDI message envelope against a [[messaging target|messaging targets]] to produce an XDI message result.
+This diagram shows how the [[xdi2-transport-http]] component executes an XDI message envelope against a [[messaging target|messaging targets]] to produce an XDI message result.
 
 Several hook methods such as **before()** and **after()** are provided that can be overridden by subclasses.
 
