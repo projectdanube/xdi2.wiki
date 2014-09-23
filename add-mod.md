@@ -1,6 +1,6 @@
 # Introduction
 
-This branch re-introduces support for the $add and $mod operations.
+This branch re-introduces support for the **$add** and **$mod** operations.
 
 # Code Migration
 
