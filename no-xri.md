@@ -10,8 +10,8 @@ The following is a list of code migration steps:
 
 * Renamed classes:
 
-    XDI3Segment -> XDIAddress
-    XDI3SubSegment -> XDIArc
+`XDI3Segment -> XDIAddress`
+`XDI3SubSegment -> XDIArc`
     XDI3Statement -> XDIStatement
     .. others ..
 
