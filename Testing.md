@@ -1,4 +1,4 @@
-XDI² contains tests for basic testing of low-level functionality.
+XDI2 contains tests for basic testing of low-level functionality.
 
 ***
 
@@ -15,7 +15,7 @@ For [[xdi2-messaging]] (see [[here|https://github.com/peacekeeper/xdi2/tree/mast
 Testing of XDI messaging is done in a cycle consisting of 4 steps:
 
 1. An XDI base graph is loaded from a file. This base graph may be empty or already contain some XDI data.
-1. An arbitrary number of XDI **$add**, **$mod** and **$del** messages are applied to the base graph.
+1. An arbitrary number of XDI **$set** and **$del** messages are applied to the base graph.
 1. An arbitrary number of XDI **$get** messages are applied to the base graph. Each one of the message is expected to return at least 1 result statement.
 1. An arbitrary number of XDI **$get** messages are applied to the base graph. Each one of the message is expected to return an empty graph.
 
@@ -30,10 +30,10 @@ For [[xdi2-client]]:
 
 ***
 
-For [[xdi2-server]]:
+For [[xdi2-transport-http]]:
 
 * Testing mechanism is TBD
 
 ***
 
-Besides the programmatic tests, XDI² also contains the [[xdi2-webtools]] component, which sets up XDI endpoints as well as several web-based tools that can be used to test XDI manually.
+Besides the programmatic tests, XDI2 also contains the [[xdi2-webtools]] component, which sets up XDI endpoints as well as several web-based tools that can be used to test XDI manually.
