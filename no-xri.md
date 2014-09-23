@@ -4,7 +4,7 @@ This branch renames several classes, methods, and constants to remove legacy "XR
 
 ## Code Migration
 
-In typical code based on XDI2, significant renaming operations are likely required, but there should not be any real functional change.
+In typical XDI2-based code, significant renaming operations are likely required, but there should not be any real functional change.
 
 The following is a list of code migration steps:
 
