@@ -8,7 +8,7 @@ In typical code based on XDI2, significant renaming operations are likely requir
 
 The following is a list of code migration steps:
 
-* Renamed classes:
+Renamed classes:
 
 `
 XDI3Segment -> XDIAddress
@@ -17,16 +17,16 @@ XDI3SubSegment -> XDIArc
     XDI3Statement -> XDIStatement
     .. others ..
 
-* Renamed methods:
+Renamed methods:
 
 	Message.setLinkContractXri() -> Message.setLinkContractXDIAddress() 
 	.. others ..
 
-* Renamed constants:
+Renamed constants:
 
-	XRI_S_* -> XDI_ADD_*
-	XRI_SS_* -> XDI_ARC_*
-	.. others ..
+    XRI_S_* -> XDI_ADD_*
+    XRI_SS_* -> XDI_ARC_*
+    .. others ..
 
 * Renamed annotations:
 
