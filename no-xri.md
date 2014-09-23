@@ -26,7 +26,7 @@ Renamed constants:
 	XRI_SS_* -> XDI_ARC_*
 	.. others ..
 
-* Renamed annotations:
+Renamed annotations:
 
 	contributorXris -> contributorAddresses
 
