@@ -75,4 +75,4 @@ This ***SignatureAuthenticator*** can authenticate an XDI message by using the [
 
 ### Security Considerations
 
-The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthenticator*** are primarily meant for simple use cases. The ***DiscoverySignatureAuthenticator*** utilizes a distributed PKI system based on registries, discovery, and individual XDI authorities.
+The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthenticator*** are primarily meant for simple use cases. The ***DiscoverySignatureAuthenticator*** utilizes a distributed PKI system based on registries, discovery, and individual XDI authorities. There is currently no mechanism for key revocation. When using the ***DiscoverySignatureAuthenticator***, the discovered public keys may be cached by the [[XDI discovery client]].
