@@ -1,4 +1,4 @@
-# Introduction
+## Introduction
 
 This branch re-introduces support for the **$add** and **$mod** operations.
 
@@ -8,10 +8,10 @@ Active.
 
 Sample Deployment: http://xdi2.projectdanube.org/add-mod
 
-# Code Migration
+## Code Migration
 
 TBD
 
-# Graph Migration
+## Graph Migration
 
 No graph migration is required.
