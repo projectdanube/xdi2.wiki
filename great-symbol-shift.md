@@ -6,6 +6,12 @@ The **"Great Symbol Shift"** refers to a change to the XDI graph model in which 
 * **+ -> #**
 * **# -> @**
 
+## Status
+
+Merged per [946b5c8](https://github.com/projectdanube/xdi2/commit/946b5c8f8d5e2eb94bfd701ce73a4969012cfa9d) on 4th Apr 2014 after [snapshot-0.2-pre-symbol.shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.2-pre-symbol-shift).
+
+Deployment before merge: http://xdi2.projectdanube.org/pre-symbol-shift
+
 ## Code Migration
 
 The [xdi2.core.constants](http://projectdanube.github.io/xdi2/apidocs/xdi2/core/constants/package-summary.html) package encapsulates most of the functionality affected by the **Great Symbol Shift**.
