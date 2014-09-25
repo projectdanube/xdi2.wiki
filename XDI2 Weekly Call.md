@@ -13,7 +13,7 @@ The call is held weekly on **Thursdays at 2pm US Eastern Time**.
 
 Thanks to Neustar for providing the call infrastructure.
 
-Neustar Webex: https://neustar.webex.com/neustar/j.php?J=653111951&PW=NNWU3MDI4NDIz
+Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&PW=NZjkwZTg0ZGUx&RT=MiMxMQ%3D%3D
 
 	-------------------------------------------------------
 	Meeting information
