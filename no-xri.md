@@ -2,6 +2,10 @@
 
 This branch renames several classes, methods, and constants to remove legacy "XRI" and "XDI3" terminology from the code.
 
+## Status
+
+Merged per [7a1194b](https://github.com/projectdanube/xdi2/commit/7a1194b2ec748d446dc6d5ca02455c02eb461223) on 24th Aug 2014 after [snapshot-0.7-pre-no-xri](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-xri).
+
 ## Code Migration
 
 In typical XDI2-based code, significant renaming operations are likely required, but there should not be any real functional change.
