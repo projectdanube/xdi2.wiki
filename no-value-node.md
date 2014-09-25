@@ -1,11 +1,17 @@
-# Introduction
+## Introduction
 
 This branch abolishes **value context nodes**. This affects the core graph model, storage, and serialization formats.
 
-# Code Migration
+## Status
+
+Active.
+
+Sample Deployment: None
+
+## Code Migration
 
 TBD
 
-# Graph Migration
+## Graph Migration
 
 TBD
