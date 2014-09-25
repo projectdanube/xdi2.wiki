@@ -11,7 +11,7 @@ The **"Notation Shift"** refers to a change to the XDI graph model in which the 
 
 Merged per [2224dd1](https://github.com/projectdanube/xdi2/commit/2224dd1c6b5cbfdbd0058928053ffca937fa17f9) on 5th Jul 2014 after [snapshot-0.5-pre-notation-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.5-pre-notation-shift).
 
-Deployment before merge: http://xdi2.projectdanube.org/pre-notation-shift
+Sample deployment: http://xdi2.projectdanube.org/pre-notation-shift
 
 ## Code Migration
 
