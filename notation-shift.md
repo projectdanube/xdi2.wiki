@@ -7,6 +7,10 @@ The **"Notation Shift"** refers to a change to the XDI graph model in which the 
 * The XDI/JSON "normal notation" is abolished.
 * The "inner" serialization parameter is abolished.
 
+## Code Migration
+
+The [XdiInnerRoot](http://projectdanube.github.io/xdi2/apidocs/xdi2/core/features/nodetypes/XdiInnerRoot.html) class encapsulates most of the functionality affected by the **Notation Shift**.
+
 ## Graph Migration
 
 Graphs can be migrated using the [xdi2-tools](https://github.com/projectdanube/xdi2-tools).
