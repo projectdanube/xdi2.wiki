@@ -1,4 +1,4 @@
-The [[xdi2-server]] component uses its [[configuration files]] to configure XDI [[messaging target factories]], which can be used to dynamically create [[messaging targets]] at runtime.
+The [[xdi2-transport]] component uses its [[configuration files]] to configure XDI [[messaging target factories]], which can be used to dynamically create [[messaging targets]] at runtime.
 
 ### Spring Beans
 
