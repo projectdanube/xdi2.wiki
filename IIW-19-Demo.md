@@ -1,5 +1,7 @@
 ## Demo Resources
 
+These are resources to be used during demos at the Internet Identity Workshop #19
+
 **Create OTE XDI clouds for developers:**
 
 * https://ote.danubeclouds.com/DevAccount.html
