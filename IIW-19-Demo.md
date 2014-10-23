@@ -1,6 +1,6 @@
 ## Demo Resources
 
-**Create OTE XDI clouds:**
+**Create OTE XDI clouds for developers:**
 
 * https://ote.danubeclouds.com/DevAccount.html
 
