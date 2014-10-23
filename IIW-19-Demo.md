@@ -6,7 +6,7 @@ These are resources to be used during demos at the Internet Identity Workshop #1
 
 * https://ote.danubeclouds.com/DevAccount.html
 
-**Example business clouds with XDI Connection Requests:**
+**Example business clouds with XDI Connection Request:**
 
 * http://acmenews.respectnetwork.net/
 * http://acmepizza.respectnetwork.net/
