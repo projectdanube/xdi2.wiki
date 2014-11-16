@@ -107,7 +107,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 	[+]!:uuid:9999[$msg]!:uuid:1234&lt;$secret&gt;&lt;$token&gt;&amp;/&amp;/"cspsecret"
 	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)(=alice)/$ref/([=]!:uuid:1111)
 	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)([=]!:uuid:1111)/$is$ref/(=alice)
-	([+]!:uuid:9999[$msg]!:uuid:1234$do/$do&lt;$digest&gt;&lt;$secret&gt;&lt;$token&gt;)([=]!:uuid:1111)&lt;$digest&gt;&lt;$secret&gt;&lt;$token&gt;&amp;/&amp;/"alicesecret"
+	([+]!:uuid:9999[$msg]!:uuid:1234$do/$do&<$digest><$secret><$token>)([=]!:uuid:1111)<$digest><$secret><$token>&/&/"alicesecret"
 
 ### Testing the new messaging target
 
