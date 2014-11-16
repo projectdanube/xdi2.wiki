@@ -1,6 +1,6 @@
-The [[xdi2-client]] component contains client functionality for XDI discovery. Given an identifier such as a Cloud Name, or discovery key, useful information such a Cloud Number, a public key, or additional services, can be discovered.
+The [[xdi2-client]] component contains client functionality for XDI discovery. Given an identifier such as a cloud name, or discovery key, useful information such a cloud number, a public key, or additional services, can be discovered.
 
-The first (required) step is to send an XDI discovery request to a registry service.
+The first (required) step is to send an XDI discovery request to a discovery service.
 
 The second (optional) step is to send an XDI discovery request to the XDI authority associated with the identifier.
 
