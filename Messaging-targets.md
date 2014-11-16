@@ -1,8 +1,8 @@
-Messaging targets are an important concept of the [[xdi2-messaging]] and [[xdi2-server]] components. They are the primary mechanism for providing the data behind an XDI endpoint, and they are responsible for executing messages and producing message results.
+Messaging targets are an important concept of the [[xdi2-messaging]] and [[xdi2-transport]] components. They are the primary mechanism for providing the data behind an XDI endpoint, and they are responsible for executing messages and producing message results.
 
-A messaging target can be mounted by the [[endpoint registry]] of the [[xdi2-server]] component and exposed as an XDI endpoint that can receive and process XDI messages.
+A messaging target can be mounted by the [[endpoint registry]] of the [[xdi2-transport]] component and exposed as an XDI endpoint that can receive and process XDI messages.
 
-Some messaging targets have an owner, which is expressed as an XRI.
+Some messaging targets have an owner, which is expressed as a cloud number such as **[=]!:uuid:1111**.
 
 The by far most important messaging target is the [[GraphMessagingTarget]], which can expose a native XDI graph from the [[xdi2-core]] component.
 
