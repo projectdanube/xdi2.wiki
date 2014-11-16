@@ -6,7 +6,7 @@ This is a useful [messaging target factory](messaging target factories) that use
 
 ### Properties
 
-* **prototypeMessagingTarget**: A [[messaging target]] to be used as a prototype for new messaging targets that are created.
+* **prototypeMessagingTarget**: A [messaging target](messaging targets) to be used as a prototype for new messaging targets that are created.
 * **registryGraph**: The XDI graph to use to determine what messaging targets to create.
 
 ### Example Configuration
