@@ -20,14 +20,12 @@ An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
 ### Quickstart
 
-    cd server
+    cd transport-http-war
     mvn jetty:run
 
-Then (with default configuration) XDI endpoints are available at:
+Then go to:
 
-    http://localhost:8080/xdi/mem-graph/
-    http://localhost:8080/xdi/bdb-graph/
-    http://localhost:8080/xdi/file-graph/
+    http://localhost:8080/
 
 ### Maven Dependency
 
