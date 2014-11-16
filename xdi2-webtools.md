@@ -1,10 +1,17 @@
 A collection of web-based XDI tools for testing [.war]
 
-A public deployment of these XDI tools is available at http://xdi2.projectdanube.org/.
+A public deployment of the XDI web tools is available at https://server.xdi2.org/.
 
-### Topics
+### Web tools
 
-* [[The XDI web tools]]
+* XDI Parser: Parses syntax components of XDI addresses and statements.
+* XDI Validator: Validates XDI documents in different serialization formats.
+* XDI Converter: Convert XDI documents between different serialization formats.
+* XDI Messenger: Send XDI messages to XDI endpoints and views results.
+* XDI Local Messenger: Applyies XDI messages to a local XDI graph and view results.
+* XDI Signer: Signs and validates XDI (sub-)graphs.
+* XDI Discoverer: Perform XDI discovery on identifiers such as cloud Names, cloud Numbers, and discovery keys.
+* XDI Operator: Uses a cloud name and secret token to perform various common operations on an XDI endpoint.
 
 ### Quickstart
 
