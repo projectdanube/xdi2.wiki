@@ -28,7 +28,7 @@ Implementation of XDI messaging functionality [.jar]
 	<dependency>
 		<groupId>xdi2</groupId>
 		<artifactId>xdi2-messaging</artifactId>
-		<version>0.2-SNAPSHOT</version>
+		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
 
