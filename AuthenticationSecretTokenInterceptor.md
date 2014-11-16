@@ -56,7 +56,7 @@ This ***SecretTokenAuthenticator*** can authenticate an XDI message using a "sec
 
 ### Example Link Contract Policy
 
-	$do$if/$true/({$msg}$secret<$token><$valid>&/&/true)
+	($do$if/$true){$msg}$secret<$token><$valid>&/&/true
 
 ### Security Considerations
 
