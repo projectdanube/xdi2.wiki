@@ -2,11 +2,11 @@ This is a useful [messaging target factory](messaging target factories) that use
 
 ### Interfaces and Classes
 
-* **[xdi2.messaging.target.factory.impl.RegistryGraphMessagingTargetFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/messaging/target/factory/impl/RegistryGraphMessagingTargetFactory.html)**
+* **[xdi2.transport.impl.http.factory.RegistryGraphMessagingTargetFactory](http://projectdanube.github.io/xdi2/apidocs/xdi2/transport/impl/http/factory/impl/RegistryGraphMessagingTargetFactory.html)**
 
 ### Properties
 
-* **graphFactory**: The XDI graph factory to use for creating new instances of the [[GraphMessagingTarget]].
+* **prototypeMessagingTarget**: A [[messaging target]] to be used as a prototype for new messaging targets that are created.
 * **registryGraph**: The XDI graph to use to determine what messaging targets to create.
 
 ### Example Configuration
@@ -44,7 +44,6 @@ It references a "prototype messaging target" which is used as a template for ins
 					<property name="bootstrapLinkContract" value="true" />
 					<property name="bootstrapPublicLinkContract" value="true" />
 				</bean>
-				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
 				<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
