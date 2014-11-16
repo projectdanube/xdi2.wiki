@@ -5,7 +5,6 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 * [[Implementation of the XDI graph model]]
 * [[Available backend storage for XDI graphs]]
 * [[How to (de-)serialize XDI graphs]]
-* [[How to work with multiplicity]]
 * [[How to work with dictionaries]]
 * [[How to work with literal data types]]
 * [[How to work with link contracts and policies]]
@@ -17,7 +16,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 	<dependency>
 		<groupId>xdi2</groupId>
 		<artifactId>xdi2-core</artifactId>
-		<version>0.2-SNAPSHOT</version>
+		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
 
