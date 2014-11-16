@@ -10,7 +10,7 @@ All of these ways use the main XDI2 **applicationContext.xml** configuration fil
 
 The simplest way to start the XDI2 server for testing purposes is to use the Maven Jetty plugin:
 
-	cd server-war
+	cd transport-http-war
 	mvn jetty:run
 
 The main XDI2 **applicationContext.xml** configuration file is expected to be in the **WEB-INF/** directory of the web application, i.e. at **src/main/webapp/WEB-INF/** in the source tree. The **web.xml** configuration file in that directory is also used.
@@ -19,7 +19,7 @@ The main XDI2 **applicationContext.xml** configuration file is expected to be in
 
 In production mode, the typical way of starting the XDI2 server is to deploy a .war file in a servlet container such as Apache Tomcat or Jetty. The .war file can be built as follows.
 
-	cd server-war
+	cd transport-http-war
 	mvn package
 
 The process of deploying the .war file varies depending on your servlet container.
@@ -30,12 +30,12 @@ The main XDI2 **applicationContext.xml** configuration file is expected to be in
 
 The XDI2 server can be launched from the command line by executing a single .jar file (built with One-JAR). To do so, run the following command:
 
-	cd server-standalone
-	java -jar target/xdi2-server-standalone-XXX.one-jar.jar
+	cd transport-http-standalone
+	java -jar target/xdi2-transport-http-standalone-XXX.one-jar.jar
 
 This requires 2 configuration files: The main XDI2 **applicationContext.xml** configuration file, and a **jetty-applicationContext.xml** configuration file for the embedded Jetty server. Both files are expected to be in the current working directory, but their paths can also be passed on the command line, e.g.
 
-	java -jar target/xdi2-server-standalone-XXX.one-jar.jar <path-to-applicationContext.xml> <path-to-jetty-applicationContext.xml>
+	java -jar target/xdi2-transport-http-standalone-XXX.one-jar.jar <path-to-applicationContext.xml> <path-to-jetty-applicationContext.xml>
 
 ### Embedded mode
 
@@ -43,16 +43,16 @@ The XDI2 server can be launched in embedded mode from within your own Java appli
 
 	<dependency>
 		<groupId>xdi2</groupId>
-		<artifactId>xdi2-server-embedded</artifactId>
-		<version>0.1-SNAPSHOT</version>
+		<artifactId>xdi2-transport-http-embedded</artifactId>
+		<version>XXX</version>
 		<scope>compile</scope>
 	</dependency>
 
 You can then start and configure the XDI2 server as follows:
-	
+
 	public class BasicEndpointServerSample {
 	
-		public static void main(String[] args) throws Throwable {
+		public static void main(String[] args) throws Exception {
 	
 			// create the XDI2 server
 	
@@ -64,18 +64,31 @@ You can then start and configure the XDI2 server as follows:
 			GraphMessagingTarget messagingTarget = new GraphMessagingTarget();
 			messagingTarget.setGraph(graph);
 	
-			// add interceptor
+			// add interceptors
 	
 			BootstrapInterceptor bi = new BootstrapInterceptor();
-			bi.setBootstrapOwner(XDI3Segment.create("=!1111"));
-			bi.setBootstrapSharedSecret("s3cr3t");
-			bi.setBootstrapLinkContract(true);
+			bi.setBootstrapOwner(XDIAddress.create("[=]!:uuid:1111"));
+			bi.setBootstrapRootLinkContract(true);
 	
-			messagingTarget.getInterceptors().add(bi);
+			AuthenticationSecretTokenInterceptor asti = new AuthenticationSecretTokenInterceptor();
+			asti.setSecretTokenAuthenticator(
+					new StaticSecretTokenAuthenticator(
+							"00000000-0000-0000-0000-000000000000", 
+							Collections.singletonMap(
+									XDIAddress.create("[=]!:uuid:1111"), 
+									SecretTokens.localSaltAndDigestSecretToken(
+											"s3cr3t",
+											"00000000-0000-0000-0000-000000000000"))));
+	
+			LinkContractInterceptor li = new LinkContractInterceptor();
+	
+			messagingTarget.getInterceptors().addInterceptor(bi);
+			messagingTarget.getInterceptors().addInterceptor(asti);
+			messagingTarget.getInterceptors().addInterceptor(li);
 	
 			// mount messaging target
 	
-			endpointServer.getEndpointServlet().getHttpEndpointRegistry().mountMessagingTarget("/", messagingTarget);
+			endpointServer.getEndpointServlet().getHttpMessagingTargetRegistry().mountMessagingTarget("/", messagingTarget);
 	
 			// start the server
 	
@@ -106,10 +119,10 @@ Instead of configuring the embedded XDI2 server programmatically, you can also u
 
 ## Startup and shutdown process
 
-This diagram shows the steps when the [[xdi2-server]] is started and shut down.
+This diagram shows the steps when the server is started and shut down.
 
 [[Messaging targets]] and [[messaging target factories]] are initialized and mounted at their configured paths. Certain [[interceptors]] are also called to perform various other initialization work.
 
-![XDI2-STARTUP-SHUTDOWN.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-STARTUP-SHUTDOWN.png)
+![XDI2-STARTUP-SHUTDOWN.png](https://raw.github.com/projectdanube/xdi2/master/resources/XDI2-STARTUP-SHUTDOWN.png)
 
-Source: [XDI2.vsd](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2.vsd)
+Source: [XDI2.vsd](https://raw.github.com/projectdanube/xdi2/master/resources/XDI2.vsd)
