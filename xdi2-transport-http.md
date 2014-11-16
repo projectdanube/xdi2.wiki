@@ -34,7 +34,7 @@ Then (with default configuration) XDI endpoints are available at:
 	<dependency>
 		<groupId>xdi2</groupId>
 		<artifactId>xdi2-transport-http</artifactId>
-		<version>0.2-SNAPSHOT</version>
+		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
 
