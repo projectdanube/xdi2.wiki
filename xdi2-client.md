@@ -13,7 +13,7 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 	<dependency>
 		<groupId>xdi2</groupId>
 		<artifactId>xdi2-client</artifactId>
-		<version>0.2-SNAPSHOT</version>
+		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
 
