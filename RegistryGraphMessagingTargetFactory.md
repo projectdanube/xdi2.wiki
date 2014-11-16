@@ -104,7 +104,7 @@ With the above configuration in place, an XDI client could send an XDI message l
 
 	[+]!:uuid:9999[$msg]!:uuid:1234/$is()/([+]!:uuid:9999)
 	[+]!:uuid:9999[$msg]!:uuid:1234/$do/([+]!:uuid:9999/[+]!:uuid:9999)$do
-	[+]!:uuid:9999[$msg]!:uuid:1234&lt;$secret&gt;&lt;$token&gt;&amp;/&amp;/"cspsecret"
+	[+]!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
 	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)(=alice)/$ref/([=]!:uuid:1111)
 	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)([=]!:uuid:1111)/$is$ref/(=alice)
 	([+]!:uuid:9999[$msg]!:uuid:1234$do/$do&<$digest><$secret><$token>)([=]!:uuid:1111)<$digest><$secret><$token>&/&/"alicesecret"
@@ -120,11 +120,11 @@ The new messaging target then becomes available at the relative path **/users/[=
 
 ### Removing a messaging target from the registry
 
-An XDI client can also send an XDI message to remove a remote root from the registry graph, which effectively removes the corresponding messaging target:
+An XDI client can also send an XDI message to remove a peer root from the registry graph, which effectively removes the corresponding messaging target:
 
 	[+]!:uuid:9999[$msg]!:uuid:1234/$is()/([+]!:uuid:9999)
 	[+]!:uuid:9999[$msg]!:uuid:1234/$do/([+]!:uuid:9999/[+]!:uuid:9999)$do
-	[+]!:uuid:9999[$msg]!:uuid:1234&lt;$secret&gt;&lt;$token&gt;&amp;/&amp;/"cspsecret"
+	[+]!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
 	[+]!:uuid:9999[$msg]!:uuid:1234$do/$del/([=]!:uuid:1111)
 	[+]!:uuid:9999[$msg]!:uuid:1234$do/$del/(=alice)
 
