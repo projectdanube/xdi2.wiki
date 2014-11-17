@@ -11,7 +11,7 @@ Most of the functionality of the [[xdi2-core]] component requires a parser to va
 
 XDI2 can be programmatically configured to use a certain parser:
 
-	XDI3ParserRegistry.getInstance().setParser(new ManualParser());
+	ParserRegistry.getInstance().setParser(new ManualParser());
 
 This can also be accomplished in the **applicationContext.xml** configuration file of the [[xdi2-transport-http]] component. (See [[Configuration files]] for a description of this and other files):
 
