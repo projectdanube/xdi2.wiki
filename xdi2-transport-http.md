@@ -2,7 +2,6 @@ An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
 ### Topics
 
-* [[The XDI server]]
 * [[Messaging target factories]]
   * [[AnyGraphMessagingTargetFactory]]
   * [[RegistryGraphMessagingTargetFactory]]
