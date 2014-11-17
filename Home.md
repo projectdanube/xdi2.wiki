@@ -1,1 +1,1 @@
-Click [here](https://github.com/projectdanube/xdi2) for the XDI2 overview.
+Click [here](https://github.com/projectdanube/xdi2) for the XDI2 documentations.
