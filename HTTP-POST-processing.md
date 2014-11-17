@@ -1,4 +1,4 @@
-This diagram shows how the [[xdi2-server]] processes an incoming HTTP POST request.
+This diagram shows how the [[xdi2-transport-http]] component processes an incoming HTTP POST request.
 
 This involves finding the [[messaging target|messaging targets]] and [messaging target factory](messaging target factories) to which the request applies, parsing the request, executing it against the messaging target, and sending the result.
 
