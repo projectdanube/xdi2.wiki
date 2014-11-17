@@ -2,7 +2,7 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 
 ### Topics
 
-* [[Applying XDI messages to a local XDI graph]]
+* [[Sending XDI messages to a local XDI graph]]
 * [[Sending XDI messages to an XDI endpoint]]
 * [[XDI Discovery Client]]
 * [[Authenticating to an XDI endpoint]]
