@@ -1,4 +1,4 @@
-The [[xdi2-server]] component uses its [[configuration files]] to configure XDI [[messaging targets]].
+The [[xdi2-transport-http]] component uses its [[configuration files]] to configure XDI [[messaging targets]].
 
 ## Spring Beans
 
@@ -60,7 +60,7 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 	
 		<bean id="EndpointServlet" class="xdi2.server.EndpointServlet" init-method="init" destroy-method="destroy" />
 
-		<!-- MESSAGING TARGET at /=markus -->
+		<!-- MESSAGING TARGET at /=alice -->
 	
 		<bean id="graphfactory" class="xdi2.core.impl.memory.MemoryGraphFactory">
 		</bean>
@@ -72,17 +72,17 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 			<property name="interceptors">
 				<util:list>
 					<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-						<property name="bootstrapOwner" value="=!91F2.8153.F600.AE24" />
+						<property name="bootstrapOwner" value="[=]!:uuid:1111" />
 						<property name="bootstrapOwnerSynonyms">
 							<util:list>
-								<value>=markus</value>
+								<value>=alice</value>
 							</util:list>
 						</property>
 						<property name="bootstrapSharedSecret" value="s3cret" />
 						<property name="bootstrapLinkContract" value="true" />
 					</bean>
-					<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
-					<bean class="xdi2.messaging.target.interceptor.impl.CheckOwnerInterceptor" />
+					<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
+					<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
 					<bean class="xdi2.messaging.target.interceptor.impl.LinkContractsInterceptor">
 						<property name="linkContractsGraph" ref="graph" />
 					</bean>
