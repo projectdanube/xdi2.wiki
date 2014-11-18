@@ -1,5 +1,7 @@
 An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
+A public deployment of the XDI web tools is available at https://server.xdi2.org/xdi/.
+
 ### Maven Dependency
 
 	<dependency>
