@@ -1,4 +1,4 @@
-The [[xdi2-client]] component's main purpose is to send XDI messages to XDI endpoints, in order to retrieve or modify data in an XDI graph.
+The [[xdi2-client]] component's main purpose is to send XDI message envelopes to XDI endpoints, in order to retrieve or modify data in an XDI graph.
 
 Multiple **messages** can be sent in a single **message envelope**. Messages contain **operation** such as **$get**, **$set**, or **$del**.
 
