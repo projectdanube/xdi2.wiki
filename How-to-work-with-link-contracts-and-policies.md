@@ -1,3 +1,5 @@
+**Warning: This information is incomplete and/or outdated.**
+
 A link contract is an XDI structure that contains information about authorization, i.e. who can perform what operations on what parts of a graph under what circumstances.
 
 ### Interfaces and Classes
