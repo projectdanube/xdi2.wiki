@@ -1,4 +1,4 @@
-The [[xdi2-client]] component contains client functionality for authenticating to one's own XDI endpoint, given a Cloud Number, XDI endpoint, and a secret token.
+The [[xdi2-client]] component contains client functionality for authenticating to one's own XDI endpoint, given a cloud number, XDI endpoint, and a secret token.
 
 ### Interfaces and Classes
 
@@ -8,4 +8,4 @@ The [[xdi2-client]] component contains client functionality for authenticating t
 
 For an example, see:
 
-* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/XDIUtilSample.java]]
+* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/AuthenticateSecretToken.java]]
