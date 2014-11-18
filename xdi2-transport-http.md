@@ -1,21 +1,13 @@
 An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
-### Topics
+### Maven Dependency
 
-* [[Startup and shutdown]]
-* [[Configuration files]]
-* [[Messaging target registry]]
-* [[Configuring XDI messaging targets]]
-* [[Configuring XDI messaging target factories]]
-* [[Messaging target factories]]
-  * [[AnyGraphMessagingTargetFactory]]
-  * [[RegistryGraphMessagingTargetFactory]]
-* [[Interceptors]]
-  * [[DebugHttpTransportInterceptor]]
-  * [[StatusHttpTransportInterceptor]]
-  * [[RedirectHttpTransportInterceptor]]
-  * [[XriResolutionHttpTransportInterceptor]]
-* [[HTTP POST processing]]
+	<dependency>
+		<groupId>xdi2</groupId>
+		<artifactId>xdi2-transport-http</artifactId>
+		<version>${xdi2-version}</version>
+		<scope>compile</scope>
+	</dependency>
 
 ### Quickstart
 
@@ -26,14 +18,25 @@ Then go to:
 
     http://localhost:8080/
 
-### Maven Dependency
+### Tutorials
 
-	<dependency>
-		<groupId>xdi2</groupId>
-		<artifactId>xdi2-transport-http</artifactId>
-		<version>${xdi2-version}</version>
-		<scope>compile</scope>
-	</dependency>
+* [[Startup and shutdown]]
+* [[Configuration files]]
+* [[Messaging target registry]]
+* [[Configuring XDI messaging targets]]
+* [[Configuring XDI messaging target factories]]
+* [[HTTP POST processing]]
+
+### Components
+
+* [[Messaging target factories]]
+  * [[AnyGraphMessagingTargetFactory]]
+  * [[RegistryGraphMessagingTargetFactory]]
+* [[Interceptors]]
+  * [[DebugHttpTransportInterceptor]]
+  * [[StatusHttpTransportInterceptor]]
+  * [[RedirectHttpTransportInterceptor]]
+  * [[XriResolutionHttpTransportInterceptor]]
 
 ### Examples
 
