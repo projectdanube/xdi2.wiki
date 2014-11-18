@@ -1,13 +1,13 @@
 The [[xdi2-client]] component's main purpose is to send XDI messages to XDI endpoints, in order to retrieve or modify data in an XDI graph.
 
-Multiple **messages** can be sent in a single **message envelope**. Messages contain **operation** such as **get**, **set**, or **del**.
+Multiple **messages** can be sent in a single **message envelope**. Messages contain **operation** such as **$get**, **$set**, or **$del**.
 
 Messages contain references to **link contracts**, which authorize the operations. Messages optionally contain authentication materials, such as a secret token or cryptographic signature.
 
 ### Interfaces and Classes
 
-* **[xdi2.discovery.XDIDiscoveryClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/client/XDIClient.html)**
-* **[xdi2.discovery.XDIDiscoveryResult](http://projectdanube.github.com/xdi2/apidocs/xdi2/client/http/XDIHttpClient.html)**
+* **[xdi2.client.XDIClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/client/XDIClient.html)**
+* **[xdi2.client.http.XDIHttpClient](http://projectdanube.github.com/xdi2/apidocs/xdi2/client/http/XDIHttpClient.html)**
 
 ### Example
 
