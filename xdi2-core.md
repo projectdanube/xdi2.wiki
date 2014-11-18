@@ -1,5 +1,14 @@
 Implementation of the XDI graph model and several higher-level features [.jar]
 
+### Maven Dependency
+
+	<dependency>
+		<groupId>xdi2</groupId>
+		<artifactId>xdi2-core</artifactId>
+		<version>${xdi2-version}</version>
+		<scope>compile</scope>
+	</dependency>
+
 ### Topics
 
 * [[Implementation of the XDI graph model]]
@@ -10,15 +19,6 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 * [[How to work with link contracts and policies]]
 * [[XDI2 plugins]]
 * [[XDI2 parsers]]
-
-### Maven Dependency
-
-	<dependency>
-		<groupId>xdi2</groupId>
-		<artifactId>xdi2-core</artifactId>
-		<version>${xdi2-version}</version>
-		<scope>compile</scope>
-	</dependency>
 
 ### Examples
 
