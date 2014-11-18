@@ -2,7 +2,7 @@ The [[xdi2-client]] component's main purpose is to send XDI message envelopes to
 
 Multiple **messages** can be sent in a single **message envelope**. Messages contain **operation** such as **$get**, **$set**, or **$del**.
 
-Messages contain references to **link contracts**, which authorize the operations. Messages optionally contain authentication materials, such as a secret token or cryptographic signature.
+Messages contain references to **link contracts**, which authorize the operations. Messages optionally contain authentication materials, such as a **secret token** or **cryptographic signature**.
 
 ### Interfaces and Classes
 
