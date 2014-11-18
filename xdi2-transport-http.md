@@ -24,7 +24,6 @@ Then go to:
 
 * [[Startup and shutdown]]
 * [[Configuration files]]
-* [[Messaging target registry]]
 * [[Configuring XDI messaging targets]]
 * [[Configuring XDI messaging target factories]]
 * [[HTTP POST processing]]
