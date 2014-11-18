@@ -9,6 +9,13 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 		<scope>compile</scope>
 	</dependency>
 
+### Quickstart
+
+	Graph graph = MemoryGraphFactory.getInstance().openGraph();
+	graph.setStatement(XDIStatement.create("=markus<#email>&/&/\"markus@projectdanube.org\""));
+	graph.setStatement(XDIStatement.create("=markus/#friend/=animesh"));
+	System.out.println(graph.toString("XDI/JSON", null));
+
 ### Tutorials
 
 * [[Implementation of the XDI graph model]]
