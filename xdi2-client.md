@@ -4,7 +4,7 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 
 * [[Sending XDI messages to a local XDI graph]]
 * [[Sending XDI messages to an XDI endpoint]]
-* [[XDI Discovery Client]]
+* [[Performing XDI discovery]]
 * [[Authenticating to an XDI endpoint]]
 * [[Retrieving a private key from an XDI endpoint]]
 
