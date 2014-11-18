@@ -2,14 +2,14 @@ An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
 
 ### Topics
 
+* [[Startup and shutdown]]
+* [[Configuration files]]
+* [[Messaging target registry]]
+* [[Configuring XDI messaging targets]]
+* [[Configuring XDI messaging target factories]]
 * [[Messaging target factories]]
   * [[AnyGraphMessagingTargetFactory]]
   * [[RegistryGraphMessagingTargetFactory]]
-* [[Startup and shutdown]]
-* [[Configuration files]]
-* [[Configuring XDI messaging targets]]
-* [[Configuring XDI messaging target factories]]
-* [[Messaging target registry]]
 * [[Interceptors]]
   * [[DebugHttpTransportInterceptor]]
   * [[StatusHttpTransportInterceptor]]
