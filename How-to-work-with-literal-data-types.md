@@ -1,4 +1,4 @@
-**Warning: This information is outdated.**
+**Warning: This information is incomplete and/or outdated.**
 
 On the level of the XDI graph model, all literals are of type string, and XDI at this fundamental graph level does not distinguish between data types. It is however possible to associate data types (and other metadata) with literals by adding additional statements to a graph. This concept is closely related to XDI dictionary functionality.
 
