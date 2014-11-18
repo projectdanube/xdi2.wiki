@@ -9,7 +9,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 		<scope>compile</scope>
 	</dependency>
 
-### Topics
+### Tutorials
 
 * [[Implementation of the XDI graph model]]
 * [[Available backend storage for XDI graphs]]
