@@ -17,6 +17,9 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 * [[How to work with dictionaries]]
 * [[How to work with literal data types]]
 * [[How to work with link contracts and policies]]
+
+### Components
+
 * [[XDI2 plugins]]
 * [[XDI2 parsers]]
 
