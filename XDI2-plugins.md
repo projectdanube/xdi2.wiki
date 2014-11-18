@@ -35,6 +35,17 @@ When running the [[xdi2-transport-http-war]] or [[xdi2-webtools]] components, a 
 		<listener-class>xdi2.transport.impl.http.impl.servlet.PluginsLoaderListener</listener-class>
 	</listener>
 
+### List of plugins
+
+| Link | Type | Description |
+| ----------- | ---- | ------ |
+| [xdi2-mongodb](https://github.com/projectdanube/xdi2-mongodb) | Storage | XDI Graph Storage in MongoDB
+| [xdi2-redis](https://github.com/projectdanube/xdi2-redis) | Storage | XDI Graph Storage in Redis
+| [xdi2-connector-facebook](https://github.com/projectdanube/xdi2-connector-facebook) | Connector | Facebook -> XDI Connector
+| [xdi2-connector-personal](https://github.com/projectdanube/xdi2-connector-personal) | Connector | Personal.com -> XDI Connector
+| [xdi2-connector-allfiled](https://github.com/projectdanube/xdi2-connector-allfiled) | Connector | Allfiled -> XDI Connector
+| [xdi2-connector-google-calendar](https://github.com/projectdanube/xdi2-connector-google-calendar) | Connector | Google Calendar -> XDI Connector
+
 ### Future Work
 
 The current plugin mechanism is very simple and light-weight. In the future, existing plugin frameworks such as [JPF](http://jpf.sourceforge.net/), [JSPF](http://code.google.com/p/jspf/), [ServiceLoader](http://docs.oracle.com/javase/6/docs/api/java/util/ServiceLoader.html) or [OSGi](http://www.osgi.org/Technology/HomePage) could be used.
