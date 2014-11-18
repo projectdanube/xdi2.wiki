@@ -9,10 +9,6 @@ Given an implementation of the **Graph** interface, the [[xdi2-core]] component 
 
 ### Example
 
-For an example, see:
-
-* [[https://github.com/projectdanube/xdi2-example-core/blob/master/src/main/java/xdi2/example/core/DeSerialization.java]]
-
 To de-serialize a graph (i.e. read a graph from a string, file, stream, etc.), an instance of the **XDIReader** interface is needed. An **XDIReader** can be obtained in a number of ways using the **XDIReaderRegistry**:
 
 	Graph graph = MemoryGraphFactory.getInstance().openGraph();
