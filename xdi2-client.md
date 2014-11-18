@@ -12,10 +12,10 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 ### Tutorials
 
 * [[Sending XDI messages to an XDI endpoint]]
-* [[Applying XDI messages to a local XDI graph]]
 * [[Performing XDI discovery]]
 * [[Authenticating to an XDI endpoint]]
 * [[Retrieving a private key from an XDI endpoint]]
+* [[Applying XDI messages to a local XDI graph]]
 
 ### Examples
 
