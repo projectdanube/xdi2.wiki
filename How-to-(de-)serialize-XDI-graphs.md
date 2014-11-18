@@ -62,7 +62,7 @@ For example, to serialize a graph with implied context statements and pretty-pri
 
 	Graph graph = ...;
 	Properties parameters = new Properties();
-	parameters.setProperty(XDIWriterRegistry.PARAMETER_CONTEXTS, "1");
+	parameters.setProperty(XDIWriterRegistry.PARAMETER_IMPLIED, "1");
 	parameters.setProperty(XDIWriterRegistry.PARAMETER_PRETTY, "1");
 	XDIWriter writer = XDIWriterRegistry.forFormat("XDI/JSON", parameters);
 	writer.write(graph, System.out);
