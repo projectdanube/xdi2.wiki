@@ -8,7 +8,7 @@ The [[xdi2-client]] component contains client functionality for retrieving one's
 
 For an example, see:
 
-* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/XDIUtilSample.java]]
+* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/RetrievePrivateKey.java]]
 
 ### Security Considerations
 
