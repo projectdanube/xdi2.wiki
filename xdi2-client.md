@@ -1,13 +1,5 @@
 An XDI client that can send messages to an XDI endpoint, including discovery [.jar] 
 
-### Topics
-
-* [[Sending XDI messages to an XDI endpoint]]
-* [[Applying XDI messages to a local XDI graph]]
-* [[Performing XDI discovery]]
-* [[Authenticating to an XDI endpoint]]
-* [[Retrieving a private key from an XDI endpoint]]
-
 ### Maven Dependency
 
 	<dependency>
@@ -16,6 +8,14 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
+
+### Tutorials
+
+* [[Sending XDI messages to an XDI endpoint]]
+* [[Applying XDI messages to a local XDI graph]]
+* [[Performing XDI discovery]]
+* [[Authenticating to an XDI endpoint]]
+* [[Retrieving a private key from an XDI endpoint]]
 
 ### Examples
 
