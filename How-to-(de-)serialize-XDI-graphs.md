@@ -49,7 +49,7 @@ The following parameters are available for **XDIReader** implementations:
 
 The following parameters are available for **XDIWriter** implementations (not all implementations support all parameters):
 
- * **"contexts"**: Set to 1 to enable serialization of implied context statements
+ * **"implied"**: Set to 1 to enable serialization of implied statements
  * **"ordered"**: Set to 1 to enable ordering of statements
  * **"pretty"**: Set to 1 to enable pretty-printing (i.e. additional whitespace)
  * **"html"**: Set to 1 to enable HTML markup
