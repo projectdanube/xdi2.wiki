@@ -9,7 +9,7 @@ A collection of web-based XDI tools for testing [.war]
 * **XDI Discoverer:** Perform XDI discovery on identifiers such as cloud Names, cloud Numbers, and discovery keys.
 * **XDI Operator:** Uses a cloud name and secret token to perform various common operations on an XDI endpoint.
 
-A public deployment of the XDI web tools is available at https://server.xdi2.org/.
+A public deployment of the XDI2 web tools is available at https://server.xdi2.org/.
 
 ### Quickstart
 
