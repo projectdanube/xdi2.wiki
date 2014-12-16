@@ -9,7 +9,7 @@ The **"Link Contract Shift"** refers to a change to the XDI graph model in which
 
 Merged per [1c1ae72](https://github.com/projectdanube/xdi2/commit/1c1ae72b5b1c56bd825f97b7769967208035e99b) on 30th May 2014 after [snapshot-0.4-pre-link-contract-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.4-pre-link-contract-shift).
 
-Sample deployment: http://xdi2.projectdanube.org/pre-link-contract-shift
+Sample deployment: https://server.xdi2.org/pre-link-contract-shift
 
 ## Code Migration
 
