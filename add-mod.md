@@ -6,7 +6,7 @@ This branch re-introduces support for the **$add** and **$mod** operations.
 
 Active.
 
-Sample Deployment: http://xdi2.projectdanube.org/add-mod
+Sample Deployment: https://server.xdi2.org/add-mod
 
 ## Code Migration
 
