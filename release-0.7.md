@@ -1,0 +1,47 @@
+This page provides a high level overview of the work that still has to be done for the upcoming release version **0.7 "Belgrade"**:
+
+See milestone information: https://github.com/projectdanube/xdi2/milestones
+
+See issues list: https://github.com/projectdanube/xdi2/issues
+
+## Missing/incomplete features:
+
+- Complete the [no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) branch: On the XDI TC, there is consensus that dedicated value context nodes are no longer needed.
+- Complete the [add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch: Re-introduce the $add and $mod operations, to be able to append and modify data.
+- Complete the [async-messages](async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
+- Support for data usage policies in link contracts.
+- Support for a basic publish/subscribe mechanism in link contracts.
+
+## XDI Connect:
+
+- Continue work on connection requests/invitations, which are currently at an experimental stage.
+- Support for "deferred" connection requests/invitations. This refers to scenarios when connection requests/invitations cannot be approved automatically and need user interaction (e.g. via cloud manager).
+- Support for unhosted applications to issue connection requests/invitations.
+- Support for mobile applications to issue connection requests/invitations.
+- Improvements to the authorization service, to better display the details of connection requests/invitations.
+- Improvements to the actual link contract instantiation process.
+- Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
+
+## High scalability:
+
+- Discuss and review strategies for efficiently storing and retrieving (sub-)graphs.
+- Possibly choose an alternative backend storage other than MongoDB, Redis.
+- Develop better/universal caching strategies for outgoing requests from an XDI2 server.
+- Evaluate and test options for load balancing.
+- Evaluate options to reduce the risk of denial-of-service attacks.
+
+## Demo and example development:
+
+- Minor updates to the existing Acmenews demo, which shows how an individual can log in to a website. This involves a connection request between a business and an individual.
+- Minor updates to the existing Acmepizza demo, which shows how an individual can allow a website to access their e-mail address. This involves a connection request between a business and an individual.
+- Minor work on the existing Cloud Card demo, which shows access to "public" and "private" parts of an individual's cloud card. This involves a connection invitation between individuals.
+- Minor work on the existing XDI Ninja! browser plugin for "following" people's attributes.
+- Minor work to update Facebook connector.
+- Develop a demo that shows how to send text messages between clouds. This scenario was discussed during a "virtual XDI2 hackathon" in October.
+- Develop a TBD demo that shows how an unhosted browser application can issue a connection request/invitations.
+- Develop a TBD demo that shows how a mobile application can issue a connection request/invitation.
+- For each one of the above demos: Create a screencast, and a technical description of the flow.
+
+## Fix some minor bugs:
+
+- See Github "issues" list
