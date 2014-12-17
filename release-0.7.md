@@ -22,7 +22,7 @@ See issues list: https://github.com/projectdanube/xdi2/issues
 - Improvements to the actual link contract instantiation process.
 - Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
 
-## High scalability:
+## Intermediate scalability:
 
 - Discuss and review strategies for efficiently storing and retrieving (sub-)graphs.
 - Possibly choose an alternative backend storage other than MongoDB, Redis.
