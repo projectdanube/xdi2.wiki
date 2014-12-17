@@ -1,10 +1,8 @@
-This page provides a high level overview of the work that still has to be done for the next **release 0.7 ("Belgrade")**:
+XDI2 version **0.7 ("Belgrade")** is currently under development.
 
-See current changelog: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
+See release notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
-See milestone information: https://github.com/projectdanube/xdi2/milestones
-
-See issues list: https://github.com/projectdanube/xdi2/issues
+See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
 
 ## Missing/incomplete features:
 
