@@ -1,4 +1,4 @@
-XDI2 version **0.7 ("Belgrade")** is currently under development.
+XDI2 version **0.7 ("Belgrade")** is the release currently under development.
 
 See release notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
