@@ -1,4 +1,4 @@
-XDI2 version **0.6** is the current stable release.
+XDI2 **release 0.6** is the current stable release.
 
 Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.6
 
