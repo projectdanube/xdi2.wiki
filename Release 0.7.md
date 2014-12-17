@@ -1,4 +1,6 @@
-This page provides a high level overview of the work that still has to be done for the upcoming **release 0.7 ("Belgrade")**:
+This page provides a high level overview of the work that still has to be done for the next **release 0.7 ("Belgrade")**:
+
+See current changelog: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
 See milestone information: https://github.com/projectdanube/xdi2/milestones
 
