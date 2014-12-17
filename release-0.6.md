@@ -1,0 +1,7 @@
+XDI2 version **0.6** is the current stable release.
+
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.6
+
+## Information
+
+Releases up to 0.6 did not yet have formal release notes or issue tracking. This version should be considered a stable implementation of XDI as it was defined in summer/fall 2014. This is after the [great symbol shift](https://github.com/projectdanube/xdi2-tools/wiki/Great-Symbol-Shift), [link contract shift](https://github.com/projectdanube/xdi2-tools/wiki/Link-Contract-Shift), and [notation shift](https://github.com/projectdanube/xdi2-tools/wiki/Notation-Shift). Release 0.6 is generally backwards-compatible with the 0.5.x release branches and only contains a few minor improvements.
