@@ -7,7 +7,7 @@ Join us to discuss the ongoing development of the XDI2 codebase and applications
 * Do you have an idea for something that could be done with XDI?
 * Do you have your own project and want to discuss possible synergies with XDI?
 
-## Call Information
+## Meeting Information
 
 The call is held weekly on **Thursdays at 2pm US Eastern Time**.
 
