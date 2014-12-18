@@ -1,4 +1,4 @@
-The XDI2 library supports a plugin mechanism, which makes it possible to extend its functionality in various ways.
+The XDI2 codebase supports a plugin mechanism, which makes it possible to extend its functionality in various ways.
 
 Plugins can apply to any of the XDI2 components, for example:
 * A plugin for the [[xdi2-core]] component could provide a new [backend storage mechanism](Available backend storage for XDI graphs), a new serialization format, or a new parser.
