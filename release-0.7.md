@@ -36,7 +36,7 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 - Minor updates to the existing Acmepizza demo, which shows how an individual can allow a website to access their e-mail address. This involves a connection request between a business and an individual.
 - Minor work on the existing Cloud Card demo, which shows access to "public" and "private" parts of an individual's cloud card. This involves a connection invitation between individuals.
 - Minor work on the existing XDI Ninja! browser plugin for "following" people's attributes.
-- Minor work to update Facebook connector.
+- Develop a demo to show capabilities of XDI2 connectors, e.g. Facebook connector.
 - Develop a demo that shows how to send text messages between clouds. This scenario was discussed during a "virtual XDI2 hackathon" in October.
 - Develop a TBD demo that shows how an unhosted browser application can issue a connection request/invitations.
 - Develop a TBD demo that shows how a mobile application can issue a connection request/invitation.
