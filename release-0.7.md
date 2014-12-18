@@ -10,7 +10,7 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 - Complete the [add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch: Re-introduce the $add and $mod operations, to be able to append and modify data.
 - Complete the [async-messages](async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
 - Support for data usage policies in link contracts.
-- Support for a basic publish/subscribe mechanism in link contracts.
+- Support for a basic publish/subscribe mechanism in link contracts using $copy.
 
 ## XDI Connect:
 
