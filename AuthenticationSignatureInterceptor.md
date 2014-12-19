@@ -79,4 +79,4 @@ The ***StaticSignatureAuthenticator*** as well as the ***GraphSignatureAuthentic
 
 There is currently no mechanism for key revocation.
 
-When using the ***DiscoverySignatureAuthenticator***, the discovered public keys may be cached by the [[XDI discovery client]].
+When using the ***DiscoverySignatureAuthenticator***, the discovered public keys may be cached by the [XDI discovery client](https://github.com/projectdanube/xdi2/wiki/Performing-XDI-discovery).
