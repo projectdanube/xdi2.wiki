@@ -4,13 +4,25 @@ See release notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTE
 
 See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
 
-## Missing/incomplete features:
+## Missing/incomplete XDI features:
 
 - Complete the [no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) branch: On the XDI TC, there is consensus that dedicated value context nodes are no longer needed.
 - Complete the [add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch: Re-introduce the $add and $mod operations, to be able to append and modify data.
 - Complete the [async-messages](async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
 - Support for data usage policies in link contracts.
 - Support for a basic publish/subscribe mechanism in link contracts using $copy.
+
+## Performance:
+
+- Consider mapping of XDI graph to DB records, and mapping of XDI operations to DB operations.
+- Possibly choose an alternative graph store other than MongoDB, Redis.
+- Consider cache and load balancing for graph store layer.
+- Optimize Network I/O, link contract evaluation, crypto primitives, and other computationally intensive tasks.
+- Consider DoS attacks.
+
+## Security:
+
+- TODO: Consider security topics that need work
 
 ## XDI Connect:
 
@@ -21,14 +33,6 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 - Improvements to the authorization service, to better display the details of connection requests/invitations.
 - Improvements to the actual link contract instantiation process.
 - Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
-
-## Intermediate scalability:
-
-- Discuss and review strategies for efficiently storing and retrieving (sub-)graphs.
-- Possibly choose an alternative backend storage other than MongoDB, Redis.
-- Develop better/universal caching strategies for outgoing requests from an XDI2 server.
-- Evaluate and test options for load balancing.
-- Evaluate options to reduce the risk of denial-of-service attacks.
 
 ## Demo and example development:
 
@@ -41,7 +45,3 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 - Develop a TBD demo that shows how an unhosted browser application can issue a connection request/invitations.
 - Develop a TBD demo that shows how a mobile application can issue a connection request/invitation.
 - For each one of the above demos: Create a screencast, and a technical description of the flow.
-
-## Fix some minor bugs:
-
-- See Github "issues" list
