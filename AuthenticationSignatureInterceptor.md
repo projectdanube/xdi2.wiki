@@ -53,7 +53,7 @@ This ***SignatureAuthenticator*** can authenticate an XDI message using a "publi
 
 ### DiscoverySignatureAuthenticator
 
-This ***SignatureAuthenticator*** can authenticate an XDI message by using the [[XDI discovery client]] to obtain a public key for the sender of the XDI message.
+This ***SignatureAuthenticator*** can authenticate an XDI message by using the [XDI discovery client](https://github.com/projectdanube/xdi2/wiki/Performing-XDI-discovery) to obtain a public key for the sender of the XDI message.
 
 * **xdiDiscoveryClient**: The XDI discovery client.
 
