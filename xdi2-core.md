@@ -21,7 +21,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 
 * [[Implementation of the XDI graph model]]
 * [[How to (de-)serialize XDI graphs]]
-* [[Available backend storage for XDI graphs]]
+* [[Available graph stores]]
 * [[How to work with dictionaries]]
 * [[How to work with literal data types]]
 * [[How to work with link contracts and policies]]
