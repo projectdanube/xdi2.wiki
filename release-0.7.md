@@ -32,7 +32,8 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 
 ## Security:
 
-- TODO: Consider security topics that need work
+- Instead of storing private keys in graphs, consider a better abstraction layer for crypto primitives.
+- TODO: Consider more security topics that need work
 
 ## Demo and example development:
 
