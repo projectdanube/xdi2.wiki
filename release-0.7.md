@@ -12,6 +12,16 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 - Support for data usage policies in link contracts.
 - Support for a basic publish/subscribe mechanism in link contracts using $copy.
 
+## XDI Connect:
+
+- Continue work on connection requests/invitations, which are currently at an experimental stage.
+- Support for "deferred" connection requests/invitations. This refers to scenarios when connection requests/invitations cannot be approved automatically and need user interaction (e.g. via cloud manager).
+- Support for unhosted applications to issue connection requests/invitations.
+- Support for mobile applications to issue connection requests/invitations.
+- Improvements to the authorization service, to better display the details of connection requests/invitations.
+- Improvements to the actual link contract instantiation process.
+- Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
+
 ## Performance:
 
 - Consider mapping of XDI graph to DB records, and mapping of XDI operations to DB operations.
@@ -23,16 +33,6 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 ## Security:
 
 - TODO: Consider security topics that need work
-
-## XDI Connect:
-
-- Continue work on connection requests/invitations, which are currently at an experimental stage.
-- Support for "deferred" connection requests/invitations. This refers to scenarios when connection requests/invitations cannot be approved automatically and need user interaction (e.g. via cloud manager).
-- Support for unhosted applications to issue connection requests/invitations.
-- Support for mobile applications to issue connection requests/invitations.
-- Improvements to the authorization service, to better display the details of connection requests/invitations.
-- Improvements to the actual link contract instantiation process.
-- Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
 
 ## Demo and example development:
 
