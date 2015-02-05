@@ -6,7 +6,7 @@ This branch introduces the ability for the XDI2 server to answer requests with "
 
 Active.
 
-Sample Deployment: None
+Sample Deployment: http://server.xdi2.org/async-messages
 
 ## Code Migration
 
