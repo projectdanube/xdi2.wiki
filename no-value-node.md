@@ -6,7 +6,7 @@ This branch abolishes **value context nodes**. This affects the core graph model
 
 Active.
 
-Sample Deployment: None
+Sample Deployment: http://server.xdi2.org/no-value-node
 
 ## Code Migration
 
@@ -14,4 +14,4 @@ TBD
 
 ## Graph Migration
 
-TBD
+Graphs can be migrated using the [xdi2-tools](https://github.com/projectdanube/xdi2-tools).
