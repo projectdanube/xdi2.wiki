@@ -1,6 +1,6 @@
 ## Introduction
 
-This branch abolishes **value context nodes**. This affects the core graph model, storage, and serialization formats.
+This branch implements the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift).
 
 ## Status
 
