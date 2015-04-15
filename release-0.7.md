@@ -4,13 +4,14 @@ See release notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTE
 
 See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
 
-## Additional XDI features:
+## XDI shifts and features:
 
-- Complete the [no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) branch: On the XDI TC, there is consensus that dedicated value context nodes are no longer needed.
+- Execute the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift).
+- Execute the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift).
 - Complete the [add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch: Re-introduce the $add and $mod operations, to be able to append and modify data.
-- Complete the [async-messages](async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
+- Complete the [async-messages](https://github.com/projectdanube/xdi2/wiki/async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
 - Support for data usage policies in link contracts.
-- Support for a basic publish/subscribe mechanism in link contracts using $copy.
+- Support for a publish/subscribe mechanism in link contracts using $push.
 
 ## XDI Connect:
 
