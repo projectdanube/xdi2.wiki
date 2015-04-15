@@ -1,10 +1,6 @@
 ## Introduction
 
-The **"Great Symbol Shift"** refers to a change to the XDI graph model in which context symbols have changed as follows:
-
-* **@ -> +**
-* **+ -> #**
-* **# -> @**
+This branch implements the [Great Symbol Shift](https://github.com/projectdanube/xdi2-tools/wiki/Great-Symbol-Shift)..
 
 ## Status
 
