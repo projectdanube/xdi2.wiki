@@ -15,7 +15,7 @@ Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+mile
 - Support for data usage policies in link contracts.
 - Support for a publish/subscribe mechanism in link contracts using $push.
 
-### XDI Connect:
+### Link contract establishment:
 
 - Continue work on connection requests/invitations, which are currently at an experimental stage.
 - Support for "deferred" connection requests/invitations. This refers to scenarios when connection requests/invitations cannot be approved automatically and need user interaction (e.g. via cloud manager).
