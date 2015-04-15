@@ -4,7 +4,9 @@ Release Notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
 Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
 
-## XDI shifts and features:
+## Information
+
+### XDI shifts and features:
 
 - Execute the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift). ([no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) branch)
 - Execute the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift). ([star-shift](https://github.com/projectdanube/xdi2/wiki/star-shift) branch)
@@ -13,7 +15,7 @@ Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+mile
 - Support for data usage policies in link contracts.
 - Support for a publish/subscribe mechanism in link contracts using $push.
 
-## XDI Connect:
+### XDI Connect:
 
 - Continue work on connection requests/invitations, which are currently at an experimental stage.
 - Support for "deferred" connection requests/invitations. This refers to scenarios when connection requests/invitations cannot be approved automatically and need user interaction (e.g. via cloud manager).
@@ -23,7 +25,7 @@ Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+mile
 - Improvements to the actual link contract instantiation process.
 - Add tools to the cloud manager application for creating link contract templates and connection requests/invitations.
 
-## Performance:
+### Performance:
 
 - Consider mapping of XDI graph to DB records, and mapping of XDI operations to DB operations.
 - Possibly choose an alternative graph store other than MongoDB, Redis.
@@ -31,12 +33,12 @@ Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+mile
 - Optimize Network I/O, link contract evaluation, crypto primitives, and other computationally intensive tasks.
 - Consider DoS attacks.
 
-## Security:
+### Security:
 
 - Instead of storing private keys in graphs, consider a better abstraction layer for crypto primitives.
 - TODO: Consider more security topics that need work
 
-## Demo and example development:
+### Demo and example development:
 
 - Minor updates to the existing Acmenews demo, which shows how an individual can log in to a website. This involves a connection request between a business and an individual.
 - Minor updates to the existing Acmepizza demo, which shows how an individual can allow a website to access their e-mail address. This involves a connection request between a business and an individual.
