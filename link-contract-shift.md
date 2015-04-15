@@ -1,6 +1,6 @@
 ## Introduction
 
-This branch implements the [Link Contract Shift](https://github.com/projectdanube/xdi2-tools/wiki/Link-Contract-Shift)..
+This branch implements the [Link Contract Shift](https://github.com/projectdanube/xdi2-tools/wiki/Link-Contract-Shift).
 
 ## Status
 
@@ -15,5 +15,3 @@ The [xdi2.core.features.linkcontracts](http://projectdanube.github.io/xdi2/apido
 ## Graph Migration
 
 Graphs can be migrated using the [xdi2-tools](https://github.com/projectdanube/xdi2-tools).
-
-See [Link Contract Shift](https://github.com/projectdanube/xdi2-tools/wiki/Link-Contract-Shift) for more information about graph migration.
