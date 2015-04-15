@@ -6,10 +6,10 @@ See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Ai
 
 ## XDI shifts and features:
 
-- Execute the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift).
-- Execute the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift).
-- Complete the [add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch: Re-introduce the $add and $mod operations, to be able to append and modify data.
-- Complete the [async-messages](https://github.com/projectdanube/xdi2/wiki/async-messages) branch: Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below).
+- Execute the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift). [no-value-node](https://github.com/projectdanube/xdi2/wiki/no-value-node) branch)
+- Execute the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift). ([star-shift](https://github.com/projectdanube/xdi2/wiki/star-shift) branch)
+- Re-introduce the $add and $mod operations, to be able to append and modify data. ([add-mod](https://github.com/projectdanube/xdi2/wiki/add-mod) branch)
+- Enable true "response messages" that have the same features as their corresponding "request messages". This is important for "deferred requests" in XDI Connect (see below). ([async-messages](https://github.com/projectdanube/xdi2/wiki/async-messages) branch)
 - Support for data usage policies in link contracts.
 - Support for a publish/subscribe mechanism in link contracts using $push.
 
