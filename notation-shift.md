@@ -20,3 +20,5 @@ The [XdiInnerRoot](http://projectdanube.github.io/xdi2/apidocs/xdi2/core/feature
 ## Graph Migration
 
 Graphs can be migrated using the [xdi2-tools](https://github.com/projectdanube/xdi2-tools).
+
+See [Notation Shift](https://github.com/projectdanube/xdi2-tools/wiki/Notation-Shift) for more information about graph migration.
