@@ -1,8 +1,8 @@
 XDI2 **release 0.7 ("Belgrade")** is the release currently under development.
 
-See release notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
+Release Notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
-See issues list: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
+Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+milestone%3Arelease-0.7
 
 ## XDI shifts and features:
 
