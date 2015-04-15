@@ -19,3 +19,5 @@ The [xdi2.core.constants](http://projectdanube.github.io/xdi2/apidocs/xdi2/core/
 ## Graph Migration
 
 Graphs can be migrated using the [xdi2-tools](https://github.com/projectdanube/xdi2-tools).
+
+See [Great Symbol Shift](https://github.com/projectdanube/xdi2-tools/wiki/Great-Symbol-Shift) for more information about graph migration.
