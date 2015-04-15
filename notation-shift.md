@@ -1,6 +1,6 @@
 ## Introduction
 
-This branch implements the [Notation Shift](https://github.com/projectdanube/xdi2-tools/wiki/Notation-Shift)..
+This branch implements the [Notation Shift](https://github.com/projectdanube/xdi2-tools/wiki/Notation-Shift).
 
 ## Status
 
