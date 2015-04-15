@@ -10,7 +10,7 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 | release-0.6 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.6) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.6) |
 | release-0.5.1 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5.1) | information |
 | release-0.5 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5) | information |
-| snapshot-0.5-pre-notation-shift | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.5-pre-notation-shift) | [notation-shift](https://github.com/projectdanube/xdi2/wiki/notation-shift) |
+| snapshot-0.5-pre-notation-shift | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.5-pre-notation-shift) | [information](https://github.com/projectdanube/xdi2/wiki/notation-shift) |
 | release-0.4.2 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.4.2) | information |
 | release-0.4.1 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.4.1) | information |
 | release-0.4 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.4) | information |
