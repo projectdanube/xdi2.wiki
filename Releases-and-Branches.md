@@ -7,6 +7,9 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 | Release | Download | Information |
 | ------- | -------- | ----------- |
 | release-0.7 ("Belgrade") | download | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
+| snapshot-0.7-pre-no-value-node | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-value-node) | [information](https://github.com/projectdanube/xdi2/wiki/no-value-node) |
+| snapshot-0.7-pre-websocket | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-websocket) | information |
+| snapshot-0.7-pre-no-xri | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-xri) | information |
 | release-0.6 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.6) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.6) |
 | release-0.5.1 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5.1) | information |
 | release-0.5 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.5) | information |
