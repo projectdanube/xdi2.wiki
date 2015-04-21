@@ -6,7 +6,7 @@ This branch implements the [Notation Shift](https://github.com/projectdanube/xdi
 
 Merged per [2224dd1](https://github.com/projectdanube/xdi2/commit/2224dd1c6b5cbfdbd0058928053ffca937fa17f9) on 5th Jul 2014 after [snapshot-0.5-pre-notation-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.5-pre-notation-shift).
 
-Sample deployment: https://server.xdi2.org/pre-notation-shift
+Sample deployment before merge: https://server.xdi2.org/pre-notation-shift
 
 ## Code Migration
 
