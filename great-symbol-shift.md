@@ -6,7 +6,7 @@ This branch implements the [Great Symbol Shift](https://github.com/projectdanube
 
 Merged per [946b5c8](https://github.com/projectdanube/xdi2/commit/946b5c8f8d5e2eb94bfd701ce73a4969012cfa9d) on 4th Apr 2014 into 0.2-SNAPSHOT after [snapshot-0.2-pre-symbol-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.2-pre-symbol-shift).
 
-Sample deployment: https://server.xdi2.org/pre-symbol-shift
+Sample deployment before merge: https://server.xdi2.org/pre-symbol-shift
 
 ## Code Migration
 
