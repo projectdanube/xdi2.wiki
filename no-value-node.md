@@ -10,7 +10,7 @@ Sample Deployment: http://server.xdi2.org/no-value-node
 
 ## Code Migration
 
-The **XdiValue** class is removed. The **Literal** class has been renamed to **LiteralNode**. The **ContextNode** and **LiteralNode** classes now share the common **Node** interface. Many other classes related to serialization, graph storage, and messaging have been adapted to these changes.
+The **XdiValue** class has been removed. The **Literal** class has been renamed to **LiteralNode**. The **ContextNode** and **LiteralNode** classes now share the common **Node** interface. Many other classes related to serialization, graph storage, and messaging have been adapted to these changes.
 
 ## Graph Migration
 
