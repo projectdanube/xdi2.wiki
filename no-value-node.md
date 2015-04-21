@@ -4,7 +4,7 @@ This branch implements the [No Value Node Shift](https://github.com/projectdanub
 
 ## Status
 
-Merged per [eb0bebb](https://github.com/projectdanube/xdi2/commit/eb0bebb706227aea2ddd7fbdb01fd0d5d7c77038) on 21st Apr 2015 after [snapshot-0.7-pre-no-value-node](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.5-pre-no-value-node).
+Merged per [eb0bebb](https://github.com/projectdanube/xdi2/commit/eb0bebb706227aea2ddd7fbdb01fd0d5d7c77038) on 21st Apr 2015 after [snapshot-0.7-pre-no-value-node](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-value-node).
 
 Sample Deployment: http://server.xdi2.org/no-value-node
 
