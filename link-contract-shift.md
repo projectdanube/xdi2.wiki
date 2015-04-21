@@ -6,7 +6,7 @@ This branch implements the [Link Contract Shift](https://github.com/projectdanub
 
 Merged per [1c1ae72](https://github.com/projectdanube/xdi2/commit/1c1ae72b5b1c56bd825f97b7769967208035e99b) on 30th May 2014 after [snapshot-0.4-pre-link-contract-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.4-pre-link-contract-shift).
 
-Sample deployment: https://server.xdi2.org/pre-link-contract-shift
+Sample deployment before merge: https://server.xdi2.org/pre-link-contract-shift
 
 ## Code Migration
 
