@@ -6,6 +6,8 @@ This branch implements the [Star Shift](https://github.com/projectdanube/xdi2-to
 
 [Active](https://github.com/projectdanube/xdi2/tree/star-shift).
 
+Sample Deployment: http://server.xdi2.org/star-shift
+
 ## Code Migration
 
 TBD
