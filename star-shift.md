@@ -4,7 +4,7 @@ This branch implements the [Star Shift](https://github.com/projectdanube/xdi2-to
 
 ## Status
 
-Planned.
+Active at [star-shift](https://github.com/projectdanube/xdi2/tree/star-shift).
 
 ## Code Migration
 
