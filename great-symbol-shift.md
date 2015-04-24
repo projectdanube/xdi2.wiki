@@ -1,6 +1,30 @@
 ## Introduction
 
-This branch implements the [Great Symbol Shift](https://github.com/projectdanube/xdi2-tools/wiki/Great-Symbol-Shift).
+This branch implements the **"Great Symbol Shift"**.
+
+This refers to a change to the XDI graph model in which context symbols have changed as follows:
+
+* **@ -> +**
+* **+ -> #**
+* **# -> @**
+
+### Examples
+
+Before the Great Symbol Shift:
+
+<pre>
+@projectdanube=markus[&lt;+email>]&lt;#0>&/&/"myemail1@test.com"
+@projectdanube=markus[&lt;+email>]&lt;#1>&/&/"myemail2@test.com"
+@projectdanube=markus[&lt;+email>]&lt;#2>&/&/"myemail3@test.com"
+</pre>
+
+After the Great Symbol Shift:
+
+<pre>
++projectdanube=markus[&lt;#email>]&lt;@0>&/&/"myemail1@test.com"
++projectdanube=markus[&lt;#email>]&lt;@1>&/&/"myemail2@test.com"
++projectdanube=markus[&lt;#email>]&lt;@2>&/&/"myemail3@test.com"
+</pre>
 
 ## Status
 
