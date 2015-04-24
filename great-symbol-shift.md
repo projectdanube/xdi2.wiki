@@ -2,7 +2,7 @@
 
 This branch implements the **"Great Symbol Shift"**.
 
-This refers to a change to the XDI graph model in which context symbols have changed as follows:
+This refers to a change to the XDI graph model in which context symbols have shifted as follows:
 
 * **@ -> +**
 * **+ -> #**
