@@ -1,6 +1,26 @@
 ## Introduction
 
-This branch implements the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift).
+This branch implements the **"No Value Node Shift"**.
+
+This abolishes **value context nodes**. This affects the core graph model, storage, and serialization formats.
+
+### Examples
+
+Graph before the No Value Node Shift:
+
+<pre>
+=markus&lt;#name&gt;&amp;/&amp;/"Markus Sabadello"
+=markus&lt;#email&gt;&amp;/&amp;/"markus.sabadello@gmail.com"
+=markus/#friend/=drummond
+</pre>
+
+Graph after the No Value Node Shift:
+
+<pre>
+=markus&lt;#name&gt;/&amp;/"Markus Sabadello"
+=markus&lt;#email&gt;/&amp;/"markus.sabadello@gmail.com"
+=markus/#friend/=drummond
+</pre>
 
 ## Status
 
