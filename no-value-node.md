@@ -24,9 +24,9 @@ Graph after the No Value Node Shift:
 
 ## Status
 
-Merged per [eb0bebb](https://github.com/projectdanube/xdi2/commit/eb0bebb706227aea2ddd7fbdb01fd0d5d7c77038) on 21st Apr 2015 after [snapshot-0.7-pre-no-value-node](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-value-node).
+Merged per [b77a9da](https://github.com/projectdanube/xdi2/commit/b77a9dae111fd8ba7e363ef636711d3f07674f9d) on 29th Apr 2015 after [snapshot-0.7-pre-star-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-star-shift).
 
-Sample Deployment before merge: http://server.xdi2.org/pre-no-value-node
+Sample Deployment before merge: http://server.xdi2.org/pre-star-shift
 
 ## Code Migration
 
