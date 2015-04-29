@@ -1,5 +1,3 @@
-**WARNING: This is an active branch that is not yet merged.**
-
 ## Introduction
 
 This branch implements the **"Star Shift"**.
