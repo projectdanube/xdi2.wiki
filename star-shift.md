@@ -28,9 +28,9 @@ Graph after the Star Shift:
 
 ## Status
 
-[Active](https://github.com/projectdanube/xdi2/tree/star-shift).
+Merged per [b77a9da](https://github.com/projectdanube/xdi2/commit/b77a9dae111fd8ba7e363ef636711d3f07674f9d) on 29th Apr 2015 after [snapshot-0.7-pre-star-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-star-shift).
 
-Sample Deployment: http://server.xdi2.org/star-shift
+Sample Deployment before merge: http://server.xdi2.org/pre-star-shift
 
 ## Code Migration
 
