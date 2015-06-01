@@ -9,7 +9,7 @@ Join us to discuss the ongoing development of the XDI2 codebase and applications
 
 ## Meeting Information
 
-The call is held weekly on **Thursdays at 2pm US Eastern Time**.
+The call is held weekly on **Thursdays at 4pm US Eastern Time**.
 
 Thanks to Neustar for providing the call infrastructure.
 
@@ -20,7 +20,7 @@ Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&P
 	-------------------------------------------------------
 	Topic: XDI2 Project Review
 	Date: Every Thursday, from Thursday, January 31, 2013 to no end date
-	Time: 2:00 pm, Eastern Standard Time (New York, GMT-05:00)
+	Time: 4:00 pm, Eastern Standard Time (New York, GMT-05:00)
 	Meeting Number: 651 585 318
 	Meeting Password: 5474
 	
