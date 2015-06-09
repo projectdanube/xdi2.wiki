@@ -11,3 +11,5 @@ This is the stable release that corresponds to XDI Core WD03, XDI Messaging WD03
 ## Compatibility
 
 Upgrading from release 0.6 requires graph migration as well as code changes. For details, see information about the No Value Node Shift and Star Shift above, as well as the release notes.
+
+<img src="http://projectdanube.github.com/xdi2/images/belgrade.jpg" align="middle">
