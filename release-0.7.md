@@ -6,7 +6,7 @@ Release Notes: https://github.com/projectdanube/xdi2/blob/9d901d7204ec40937bf6de
 
 ## Information
 
-This is the stable release that incorporates the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift) and the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift), some changes to the graph model and terminology, as well as work on XDI signatures and encryption.
+This is the stable release that corresponds to XDI Core WD03, XDI Messaging WD03, and XDI Bindings WD03, roughly at the time of the Respect Network restart and XDI.org transitional registry. This release incorporates the [No Value Node Shift](https://github.com/projectdanube/xdi2-tools/wiki/No-Value-Node-Shift) and the [Star Shift](https://github.com/projectdanube/xdi2-tools/wiki/Star-Shift), some changes to the graph model and terminology, as well as work on XDI signatures and encryption.
 
 ## Compatibility
 
