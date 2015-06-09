@@ -1,4 +1,4 @@
-XDI2 **release 0.8 ("Orșova")** is the release currently under development.
+XDI2 **release 0.8 ("Orșova")** is the next release currently under development.
 
 Release Notes: https://github.com/projectdanube/xdi2/blob/master/RELEASENOTES
 
