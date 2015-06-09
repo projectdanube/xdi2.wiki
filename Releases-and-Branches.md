@@ -1,6 +1,6 @@
 This page gives an overview of the release and branch history of the XDI2 code base.
 
-Also see Github's [releases](https://github.com/projectdanube/xdi2/releases) and [branches](https://github.com/projectdanube/xdi2/branches) feature.
+Also see Github's lists of [releases](https://github.com/projectdanube/xdi2/releases) and [branches](https://github.com/projectdanube/xdi2/branches).
 
 ### Releases
 
