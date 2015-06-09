@@ -7,7 +7,7 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 | Release | Download | Information |
 | ------- | -------- | ----------- |
 | snapshot-0.8 ("Orșova") (HEAD) | [download](https://github.com/projectdanube/xdi2) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.8) |
-| release-0.7 | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.7) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
+| release-0.7 ("Belgrade") | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.7) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
 | snapshot-0.7-pre-star-shift | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-star-shift) | [information](https://github.com/projectdanube/xdi2/wiki/star-shift) |
 | snapshot-0.7-pre-no-value-node | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-value-node) | [information](https://github.com/projectdanube/xdi2/wiki/no-value-node) |
 | snapshot-0.7-pre-websocket | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-websocket) | information |
