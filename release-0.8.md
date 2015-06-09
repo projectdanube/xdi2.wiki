@@ -11,3 +11,5 @@ TBD
 ## Compatibility
 
 TBD
+
+<img src="http://projectdanube.github.com/xdi2/images/orșova.jpg.jpg" align="middle">
