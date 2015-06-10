@@ -7,7 +7,7 @@ A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFac
 * **[xdi2.core.impl.memory.MemoryGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
 * **[xdi2.core.impl.keyvalue.map.MapKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapKeyValueGraphFactory.html)**: Store based on Java's Map and Set interfaces
 * **[xdi2.core.impl.keyvalue.properties.PropertiesKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesKeyValueGraphFactory.html)**: Store based on .properties files
-* **[xdi2.core.impl.keyvalue.bdb.BDBKeyValyeGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBKeyValueGraphFactory.html)**: Berkeley DB based key/value store
+* **[xdi2.core.impl.keyvalue.bdb.BDBKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBKeyValueGraphFactory.html)**: Berkeley DB based key/value store
 * **[xdi2.core.impl.json.memory.MemoryJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/memory/MemoryJSONGraphFactory.html)**: In-memory JSON storage
 * **[xdi2.core.impl.json.file.FileJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/file/FileJSONGraphFactory.html)**: File-based JSON storage
 * **[xdi2.core.impl.wrapped.file.FileWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileWrapperGraphFactory.html)**: XDI graph stored in a text file
