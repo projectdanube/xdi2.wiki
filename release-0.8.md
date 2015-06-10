@@ -10,7 +10,7 @@ Issues: https://github.com/projectdanube/xdi2/issues?q=is%3Aopen+is%3Aissue+mile
 
 ## Information
 
-TBD
+The main focus areas of this release will be improved support for XDI Messaging, XDI Bindings and XDI Connections, as well as work in security and performance.
 
 ## Compatibility
 
