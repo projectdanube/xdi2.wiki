@@ -71,7 +71,7 @@ This ***SignatureAuthenticator*** can authenticate an XDI message by using the [
 
 ### Example Link Contract Policy
 
-	($do$if/$true){$msg}<$sig><$valid>/&/true
+	(=!:uuid:1111/=!:uuid:2222)($do$if/$true){$msg}<$sig><$valid>/&/true
 
 ### Security Considerations
 
