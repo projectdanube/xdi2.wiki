@@ -1,10 +1,10 @@
-XDI2 **release 0.7 ("Belgrade")** is the current stable release.
+XDI2 **release 0.7.4 ("Belgrade")** is the current stable release.
 
 <img src="http://projectdanube.github.com/xdi2/images/belgrade.jpg">
 
-Release Notes: https://github.com/projectdanube/xdi2/blob/9d901d7204ec40937bf6de2a85acecf31b23fd82/RELEASENOTES
+Release Notes: https://github.com/projectdanube/xdi2/blob/4ca46fdc3d2a5a70d00cc61bdaa0618f5b1d309e/RELEASENOTES
 
-Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7.4
 
 ***
 
