@@ -11,7 +11,7 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 | 
 <img align="left" hspace="5" src="http://projectdanube.github.com/xdi2/images/or%C8%99ova.jpg" width="100"> **[LATEST SNAPSHOT]**<br>snapshot-0.8 ("Orșova") | [download](https://github.com/projectdanube/xdi2) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.8) |
 | 
-<img align="left" hspace="5" src="http://projectdanube.github.com/xdi2/images/belgrade.jpg" width="100"> **[LATEST RELEASE]**<br>release-0.7 ("Belgrade") | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.7) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
+<img align="left" hspace="5" src="http://projectdanube.github.com/xdi2/images/belgrade.jpg" width="100"> **[LATEST RELEASE]**<br>release-0.7.4 ("Belgrade") | [download](https://github.com/projectdanube/xdi2/releases/tag/release-0.7.4) | [information](https://github.com/projectdanube/xdi2/wiki/release-0.7) |
 | 
 | <img align="left" hspace="5" src="http://projectdanube.github.com/xdi2/images/snapshot.jpg" width="100"> snapshot-0.7-pre-star-shift | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-star-shift) | [information](https://github.com/projectdanube/xdi2/wiki/star-shift) |
 | <img align="left" hspace="5" src="http://projectdanube.github.com/xdi2/images/snapshot.jpg" width="100"> snapshot-0.7-pre-no-value-node | [download](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.7-pre-no-value-node) | [information](https://github.com/projectdanube/xdi2/wiki/no-value-node) |
