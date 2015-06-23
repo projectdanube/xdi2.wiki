@@ -1,4 +1,4 @@
-XDI2 **release 0.7.4** is the current stable release in the **0.7.x ("Belgrade") release branch**.
+XDI2 **release 0.7.4** is the current stable release in the **0.7.x ("Belgrade")** release branch.
 
 <img src="http://projectdanube.github.com/xdi2/images/belgrade.jpg">
 
