@@ -6,6 +6,14 @@ Release Notes: https://github.com/projectdanube/xdi2/blob/4ca46fdc3d2a5a70d00cc6
 
 Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7.4
 
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7.3
+
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7.2
+
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7.1
+
+Download: https://github.com/projectdanube/xdi2/releases/tag/release-0.7
+
 ***
 
 ## Information
