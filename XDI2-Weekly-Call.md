@@ -13,7 +13,7 @@ The call is held weekly on **Thursdays at 4pm US Eastern Time**.
 
 Thanks to Neustar for providing the call infrastructure.
 
-Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&PW=NZjkwZTg0ZGUx&RT=MiMxMQ%3D%3D
+Webex Link: https://neustar.webex.com/neustar/j.php?MTID=m3ba26808100f3e8eb351ea6fc27cbe98
 
 	-------------------------------------------------------
 	Meeting information
@@ -21,7 +21,7 @@ Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&P
 	Topic: XDI2 Project Review
 	Date: Every Thursday, from Thursday, January 31, 2013 to no end date
 	Time: 4:00 pm, Eastern Standard Time (New York, GMT-05:00)
-	Meeting Number: 651 585 318
+	Meeting Number: 625 481 658
 	Meeting Password: 5474
 	
 	irc://irc.freenode.net:6667/xdi
@@ -29,7 +29,7 @@ Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&P
 	-------------------------------------------------------
 	To start or join the online meeting
 	-------------------------------------------------------
-	Go to https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&PW=NZjkwZTg0ZGUx&RT=MiMxMQ%3D%3D
+	Go to https://neustar.webex.com/neustar/j.php?MTID=m3ba26808100f3e8eb351ea6fc27cbe98
 	
 	-------------------------------------------------------
 	Audio conference information
@@ -39,4 +39,4 @@ Webex Link: https://neustar.webex.com/neustar/j.php?ED=210912797&UID=504709622&P
 	Call-in toll number (US/Canada): 1-650-429-3300
 	Toll-free dialing restrictions: http://www.webex.com/pdf/tollfree_restrictions.pdf
 	
-	Access code:651 585 318
+	Access code: 625 481 658
