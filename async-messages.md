@@ -4,14 +4,14 @@ This branch introduces the ability for the XDI2 server to answer requests with "
 
 ## Status
 
-[Active](https://github.com/projectdanube/xdi2/tree/async-messages).
+[Abandoned](https://github.com/projectdanube/xdi2/tree/async-messages).
 
 Sample Deployment: http://server.xdi2.org/async-messages
 
 ## Code Migration
 
-TBD
+This branch has been abandoned. Work continues on branch [response-messages].
 
 ## Graph Migration
 
-TBD
+This branch has been abandoned. Work continues on branch [response-messages].
