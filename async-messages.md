@@ -10,8 +10,8 @@ Sample Deployment: http://server.xdi2.org/async-messages
 
 ## Code Migration
 
-This branch has been abandoned. Work continues on branch [response-messages].
+This branch has been abandoned. Work continues on branch [[response-messages]].
 
 ## Graph Migration
 
-This branch has been abandoned. Work continues on branch [response-messages].
+This branch has been abandoned. Work continues on branch [[response-messages]].
