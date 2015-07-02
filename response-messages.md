@@ -1,6 +1,6 @@
 ## Introduction
 
-This branch introduces the ability for the XDI2 server to answer requests with light and fulle "response messages".
+This branch introduces the ability for the XDI2 server to answer requests with light and full "response messages".
 
 ## Status
 
