@@ -1,4 +1,4 @@
-An HTTP transport (server) that exposes XDI endpoints at HTTP(S) URIs
+The XDI server that provides the HTTP and WebSocket transport. See [[xdi2-transport-http]] and [[xdi2-transport-websocket]].
 
 A public deployment of the XDI2 server is available at https://server.xdi2.org/xdi/.
 
@@ -6,14 +6,14 @@ A public deployment of the XDI2 server is available at https://server.xdi2.org/x
 
 	<dependency>
 		<groupId>xdi2</groupId>
-		<artifactId>xdi2-transport-http</artifactId>
+		<artifactId>xdi2-server</artifactId>
 		<version>${xdi2-version}</version>
 		<scope>compile</scope>
 	</dependency>
 
 ### Quickstart
 
-    cd transport-http-war
+    cd server-war
     mvn jetty:run
 
 Then go to:
