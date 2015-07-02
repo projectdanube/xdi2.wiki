@@ -1,0 +1,1 @@
+A local transport that executes messages directly against a local graph.
