@@ -1,3 +1,3 @@
-The HTTP transport (server) as a web application
+The XDI server as a web application.
 
-See [[xdi2-transport-http]] for more information.
+See [[xdi2-server]] for more information.
