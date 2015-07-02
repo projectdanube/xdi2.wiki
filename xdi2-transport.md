@@ -1,6 +1,6 @@
 Common transport functionality for receiving and processing XDI messages.
 
-## Available transports
+### Available transports
 
 * [[transport-http]]
 * [[transport-websocket]]
