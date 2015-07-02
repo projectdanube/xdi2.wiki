@@ -1,0 +1,1 @@
+A WebSocket transport that exposes XDI endpoints at URIs.
