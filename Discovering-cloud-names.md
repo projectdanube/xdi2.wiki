@@ -1,4 +1,4 @@
-Starting with XDI2 version 0.8-SNAPSHOT commit [5ce8fad](https://github.com/projectdanube/xdi2/commit/5ce8fad96334d1fc50fe26c7b2b115e671fa6b1d), the same discovery functionality used to discover cloud numbers, endpoint URIs, and public keys, can also be used to discover one or more cloud names for a given cloud number. For example, given a cloud number, one can discover the list of associated cloud names. Or, given a cloud name, additional cloud names can be discovered. 
+Starting with XDI2 version 0.8-SNAPSHOT commit [5ce8fad](https://github.com/projectdanube/xdi2/commit/5ce8fad96334d1fc50fe26c7b2b115e671fa6b1d), the same discovery functionality used to discover cloud numbers, endpoint URIs, and public keys, can also be used to discover one or more cloud names for a given cloud number.
 
 See [[Performing XDI discovery]] for details and an example how to use the general XDI discovery process.
 
