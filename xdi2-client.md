@@ -20,6 +20,7 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 
 * [[Sending XDI messages to an XDI endpoint]]
 * [[Performing XDI discovery]]
+* [[Discovering cloud names]]
 * [[Authenticating to an XDI endpoint]]
 * [[Retrieving a private key from an XDI endpoint]]
 * [[Applying XDI messages to a local XDI graph]]
