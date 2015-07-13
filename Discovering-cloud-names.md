@@ -19,7 +19,7 @@ The typical structure in an XDI authority's graph that enables discovery of clou
 
 ### Manual process
 
-When using an older version of XDI2 that doesn't have built-in support for discovery, the standard XDI messaging APIs can be used.
+When using an older version of XDI2 that doesn't have built-in support for discovering cloud names, the standard XDI messaging APIs can be used.
 
 For an example, see:
 
