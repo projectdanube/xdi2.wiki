@@ -23,4 +23,4 @@ When using an older version of XDI2 that doesn't have built-in support for disco
 
 For an example, see:
 
-* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/ManualCloudNameDiscovery.java]]
+* [[https://github.com/projectdanube/xdi2-example-client/blob/master/src/main/java/xdi2/example/client/CloudNameDiscovery.java]]
