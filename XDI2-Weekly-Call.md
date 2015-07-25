@@ -15,28 +15,15 @@ Thanks to Neustar for providing the call infrastructure.
 
 Webex Link: https://neustar.webex.com/neustar/j.php?MTID=m3ba26808100f3e8eb351ea6fc27cbe98
 
-	-------------------------------------------------------
-	Meeting information
-	-------------------------------------------------------
-	Topic: XDI2 Project Review
-	Date: Every Thursday, from Thursday, January 31, 2013 to no end date
-	Time: 4:00 pm, Eastern Standard Time (New York, GMT-05:00)
-	Meeting Number: 625 481 658
-	Meeting Password: 5474
-	
-	irc://irc.freenode.net:6667/xdi
-	
-	-------------------------------------------------------
-	To start or join the online meeting
-	-------------------------------------------------------
-	Go to https://neustar.webex.com/neustar/j.php?MTID=m3ba26808100f3e8eb351ea6fc27cbe98
-	
-	-------------------------------------------------------
-	Audio conference information
-	-------------------------------------------------------
-	To receive a call back, provide your phone number when you join the meeting, or call the number below and enter the access code.
-	Call-in toll-free number (US/Canada): 1-866-469-3239
-	Call-in toll number (US/Canada): 1-650-429-3300
-	Toll-free dialing restrictions: http://www.webex.com/pdf/tollfree_restrictions.pdf
-	
-	Access code: 625 481 658
+	Meeting number: 625 481 658
+	Meeting password: xdi
+
+	1-650-429-3300 Call-in toll number (US/Canada)
+	1-866-469-3239 Call-in toll-free number (US/Canada)
+
+	Having trouble dialing in? Try these backup numbers:
+
+	1-866-469-3239 Call-in toll-free number (US/Canada)
+	1-650-429-3300 Call-in toll number (US/Canada)
+
+	Global call-in numbers: https://neustar.webex.com/cmp0401lsp13/webcomponents/widget/globalcallin/globalcallin.do?siteurl=neustar&serviceType=MC&eventID=393171832&tollFree=1
