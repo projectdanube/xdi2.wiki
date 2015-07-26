@@ -11,19 +11,10 @@ Join us to discuss the ongoing development of the XDI2 codebase and applications
 
 The call is held weekly on **Thursdays at 4pm US Eastern Time**.
 
-Thanks to Neustar for providing the call infrastructure.
+	Join from PC, Mac, iOS or Android: https://zoom.us/j/7077077007
 
-Webex Link: https://neustar.webex.com/neustar/j.php?MTID=m3ba26808100f3e8eb351ea6fc27cbe98
+	Or join by phone:
 
-	Meeting number: 625 481 658
-	Meeting password: xdi
-
-	1-650-429-3300 Call-in toll number (US/Canada)
-	1-866-469-3239 Call-in toll-free number (US/Canada)
-
-	Having trouble dialing in? Try these backup numbers:
-
-	1-866-469-3239 Call-in toll-free number (US/Canada)
-	1-650-429-3300 Call-in toll number (US/Canada)
-
-Global call-in numbers: https://neustar.webex.com/cmp0401lsp13/webcomponents/widget/globalcallin/globalcallin.do?siteurl=neustar&serviceType=MC&eventID=393171832&tollFree=1
+	+43 (0) 72 011 5988 (Austria Toll)
+	Meeting ID: 707 707 7007 
+	International numbers available: https://zoom.us/zoomconference
