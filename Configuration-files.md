@@ -8,23 +8,23 @@ Its purpose is to "mount" [[messaging targets]] and [[messaging target factories
 
 Its basic structure is as follows:
 
-	<?xml version="1.0" encoding="UTF-8" ?>
-	<beans xmlns="http://www.springframework.org/schema/beans"
-		xmlns:util="http://www.springframework.org/schema/util" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-		xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans-2.0.xsd http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util-2.0.xsd">
-	
 		<!-- XDI ENDPOINT REGISTRY AND TRANSPORT -->
 	
-		<bean id="HttpMessagingTargetRegistry" class="xdi2.transport.impl.http.registry.HttpMessagingTargetRegistry" init-method="init" destroy-method="shutdown" />
+		<bean id="UriMessagingTargetRegistry" class="xdi2.transport.registry.impl.uri.UriMessagingTargetRegistry" init-method="init" destroy-method="shutdown" />
 	
 		<bean id="HttpTransport" class="xdi2.transport.impl.http.HttpTransport" init-method="init" destroy-method="shutdown">
-			<property name="httpMessagingTargetRegistry" ref="HttpMessagingTargetRegistry" />
+			<property name="uriMessagingTargetRegistry" ref="UriMessagingTargetRegistry" />
 			<property name="interceptors">
 				<util:list>
 					<bean class="xdi2.transport.impl.http.interceptor.impl.DebugHttpTransportInterceptor" />
 					<bean class="xdi2.transport.impl.http.interceptor.impl.StatusHttpTransportInterceptor" />
 				</util:list>
 			</property>
+		</bean>
+	
+		<bean id="WebSocketTransport" class="xdi2.transport.impl.websocket.WebSocketTransport" init-method="init" destroy-method="shutdown">
+			<property name="uriMessagingTargetRegistry" ref="UriMessagingTargetRegistry" />
+			<property name="endpointPath" value="/xdi/" />
 		</bean>
 	
 		<!-- SPRING -->
@@ -36,7 +36,7 @@ Its basic structure is as follows:
 				</list>
 			</property>
 		</bean>
-
+	
 		<!-- CONFIGURE MESSAGING TARGETS AND MESSAGING TARGET FACTORIES HERE -->
 	
 	</beans>
