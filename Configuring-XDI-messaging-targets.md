@@ -26,21 +26,6 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	<bean name="/mem-graph" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
 		<property name="graph" ref="graph1" />
-		<property name="interceptors">
-			<util:list>
-				<bean class="xdi2.messaging.target.interceptor.impl.VariablesInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.WriteListenerInterceptor" />
-			</util:list>
-		</property>
-		<property name="contributors">
-			<util:list>
-				<bean class="xdi2.messaging.target.contributor.impl.digest.GenerateDigestSecretTokenContributor">
-					<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
-				</bean>
-				<bean class="xdi2.messaging.target.contributor.impl.keygen.GenerateKeyContributor" />
-			</util:list>
-		</property>
 	</bean>
 
 ## A More Complex XDI Endpoint
