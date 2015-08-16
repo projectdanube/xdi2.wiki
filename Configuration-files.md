@@ -66,8 +66,8 @@ This configuration file is used if the server is started as a web application (s
 	
 		<servlet-mapping>
 			<servlet-name>EndpointServlet</servlet-name>
-			<url-pattern>/xdi/*</url-pattern>
-			<url-pattern>/xdi/</url-pattern>
+			<url-pattern>/*</url-pattern>
+			<url-pattern>/</url-pattern>
 		</servlet-mapping>
 	
 		<!-- LISTENERS -->
@@ -80,13 +80,17 @@ This configuration file is used if the server is started as a web application (s
 			<listener-class>org.springframework.web.context.ContextLoaderListener</listener-class>
 		</listener>
 	
+		<listener>
+			<listener-class>xdi2.transport.impl.websocket.impl.listener.WebSocketsListener</listener-class>
+		</listener>
+	
 	</web-app>
 
 The "root path" of the server may be modified by adjusting the **&lt;url-pattern /&gt;** as necessary.
 
 Other than that, no change to this file should be necessary under normal circumstances.
 
-## jetty-applicationContext.xml
+## server-applicationContext.xml
 
 This configuration file is used if the server is started in standalone or embedded mode (see [[Startup and shutdown]]). It should look as follows:
 
@@ -115,20 +119,23 @@ This configuration file is used if the server is started in standalone or embedd
 			<property name="contextPath" value="/" />
 		</bean>
 	
-		<bean id="EndpointServer" class="xdi2.server.EndpointServer">
-	
-			<property name="endpointServlet" ref="EndpointServlet" />
-	
+		<bean id="server" class="org.eclipse.jetty.server.Server">
 			<property name="connectors">
 				<util:list>
-					<bean id="Connector" class="org.eclipse.jetty.server.nio.SelectChannelConnector">
+					<bean id="Connector" class="org.eclipse.jetty.server.nio.NetworkTrafficSelectChannelConnector">
+						<constructor-arg ref="server" />
 						<property name="port" value="8080" />
 					</bean>
 				</util:list>
 			</property>
-	
 			<property name="handler" ref="servletContextHandler" />
-	
 		</bean>
+	
+		<bean id="XDIStandaloneServer" class="xdi2.server.impl.standalone.XDIStandaloneServer">
+			<property name="server" ref="server" />
+			<property name="endpointServlet" ref="EndpointServlet" />
+		</bean>
+	
+		<bean id="EndpointServlet" class="xdi2.transport.impl.http.impl.servlet.EndpointServlet" init-method="init" destroy-method="destroy" />
 	
 	</beans>
