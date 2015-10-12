@@ -14,4 +14,4 @@ The main focus areas of this release will be improved support for XDI Messaging,
 
 ## Compatibility
 
-Various code changes (renamed packages, classes, methods) are necessary, but it should be able maintain the same functionality that was available in version 0.7.4. See the release notes for details. No graph changes should be necessary.
+Various code changes (renamed packages, classes, methods) are necessary, but it should be able maintain the same functionality that was available in version 0.7.4. See the release notes for details. In terms of graph compatibility, a single change has occurred: For XDI relative names and numbers, the relativity symbol has changed from **_** to **~**.
