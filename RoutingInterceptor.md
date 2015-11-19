@@ -1,4 +1,4 @@
-This is an [interceptor](interceptors) uses [[XDI routing]] to forward XDI messages received by a [messaging target](messaging targets).
+This is an [interceptor](interceptors) that uses [[XDI routing]] to forward XDI messages received by a [messaging target](messaging targets).
 
 ### Interfaces and Classes
 
