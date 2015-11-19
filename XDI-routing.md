@@ -34,13 +34,17 @@ An **XDIAgentRouter** represents a specific way of finding a route for a target 
 * The **XDIWebSocketAgentRouter** can route to a single static XDI WebSocket endpoint.
 * The **XDIWebSocketTransportAgentRouter** can route to a XDI WebSocket session that is currently open on a server.
 * The **XDILocalAgentRouter** can route to a static local XDI [[graph]] or [[messaging target]].
-* The **XDIMessagingTargetRegistryRouter** can route to a [[messaging target]] that is registered in a server's [[messaging target registry]].
+* The **XDIBootstrapLocalAgentRouter** can route to the well-known static local XDI [[bootstrap graph]].
+* The **XDIMessagingTargetRegistryRouter** can route to a local [[messaging target]] that is registered in a server's [[messaging target registry]].
 * The **XDIStaticAgentRouter** can route to a static target.
-* The **XDIBootstrapLocalAgentRouter** can route to the well-known XDI [[bootstrap graph]].
 
 ### XDIClientRoute
 
 An **XDIClientRouter** represents the result of a routing process and encapsulates the information necessary to instantiate an **XDIClient**, which can be used to send XDI messages.
+
+* The **XDILocalClientRoute** can instantiate an **XDILocalClient** to send XDI messages to a local XDI graph or messaging target.
+* The **XDIHttpClientRoute** can instantiate an **XDIHttpClient** to send XDI messages to an XDI HTTP endpoint.
+* The **XDIWebSocketClientRoute** can instantiate an **XDIWebSocketClient** to send XDI messages to an XDI WebSocket endpoint.
 
 ### Interfaces and Classes
 
