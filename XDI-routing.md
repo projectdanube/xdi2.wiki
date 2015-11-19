@@ -1,4 +1,4 @@
-***XDI routing*** fulfills a similar purpose as routing in an IP network. Given a target XDI peer root such as **(+!:uuid:0000)**, XDI routing can determine the best way to send XDI messages to this target.
+**XDI routing** fulfills a similar purpose as routing in an IP network. Given a target XDI peer root such as **(+!:uuid:0000)**, XDI routing can determine the best way to send XDI messages to this target.
 
 The input of XDI routing is an XDI peer root.
 
