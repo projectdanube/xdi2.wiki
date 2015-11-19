@@ -9,7 +9,7 @@ The output of XDI routing is an instance of [[XDIClient]], which can be used to 
 Through configuration, the XDI routing process can be influenced in various ways:
 
 * Some XDI routes may be very universal and are able to route to any XDI peer root, whereas other XDI routes may work only specifically for a single XDI peer root.
-* During the XDI routing process, the target XDI peer root may be overridden in order to force XDI messages to another target.
+* During the XDI routing process, the target XDI peer root may be overridden in order to force XDI messages to a specific target.
 * "Catch-all" XDI routes can route XDI messages in a default way if all other XDI routes fail.
 * Besides influencing the XDI routing process itself, the contents of XDI messages may also be altered in various ways through the use of a [manipulator](manipulators), e.g. in order to automatically add signatures, override link contracts, etc.
 
