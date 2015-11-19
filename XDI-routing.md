@@ -22,7 +22,7 @@ XDI routing is also used internally by various components in XDI2, e.g.:
 * The [[ConnectInterceptor]] uses XDI routing to obtain link contract templates that are the object of a **$connect** operation.
 * The [[SendInterceptor]] uses XDI routing to route nested messages of a **$send** operation to their target.
 * The [[BasicPushGateway]] uses XDI routing to deliver **$push** notifications to the requesting authority of a push link contract.
-* The [[RoutingInterceptor]] uses XDI routing to forward XDI messages received by a [messaging target](messaging targets).
+* The [[RedirectInterceptor]] uses XDI routing to forward XDI messages received by a [messaging target](messaging targets).
 
 ### XDIAgent
 
