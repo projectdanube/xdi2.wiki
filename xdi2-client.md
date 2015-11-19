@@ -25,6 +25,11 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 * [[Retrieving a private key from an XDI endpoint]]
 * [[Applying XDI messages to a local XDI graph]]
 
+### Components
+
+* [[XDI clients]]
+* [[XDI agents]]
+
 ### Examples
 
 For examples, see the following Github repository:
