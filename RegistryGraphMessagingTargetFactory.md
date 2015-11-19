@@ -70,7 +70,7 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 		<property name="interceptors">
 			<util:list>
 				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
-					<property name="bootstrapOwner" value="[+]!:uuid:9999" />
+					<property name="bootstrapOwner" value="+!:uuid:9999" />
 					<property name="bootstrapOwnerSynonyms">
 						<util:list>
 							<value>+testcsp</value>
@@ -87,7 +87,7 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 							<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 							<property name="localSaltAndDigestSecretTokens">
 								<util:map>
-									<entry key="[+]!:uuid:9999" value="xdi2-digest:00000000-0000-0000-0000-000000000000:a7292f2347aef29a9e4c05d35764019106143a339b6e9bb39faee53103e1d6f55e49213d77d16a326a91bab0fc6885779d04e2e4470125720860cf54f872b3bb" />
+									<entry key="+!:uuid:9999" value="xdi2-digest:00000000-0000-0000-0000-000000000000:a7292f2347aef29a9e4c05d35764019106143a339b6e9bb39faee53103e1d6f55e49213d77d16a326a91bab0fc6885779d04e2e4470125720860cf54f872b3bb" />
 								</util:map>
 							</property>
 						</bean>
@@ -102,30 +102,30 @@ The following configuration sets up an XDI endpoint for the registry graph at th
 
 With the above configuration in place, an XDI client could send an XDI message like the following to add a peer root to the registry graph, which effectively instantiates a new messaging target:
 
-	[+]!:uuid:9999[$msg]!:uuid:1234/$is()/([+]!:uuid:9999)
-	[+]!:uuid:9999[$msg]!:uuid:1234/$do/([+]!:uuid:9999/[+]!:uuid:9999)$do
-	[+]!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
-	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)(=alice)/$ref/([=]!:uuid:1111)
-	([+]!:uuid:9999[$msg]!:uuid:1234$do/$set)([=]!:uuid:1111)/$is$ref/(=alice)
-	([+]!:uuid:9999[$msg]!:uuid:1234$do/$do&<$digest><$secret><$token>)([=]!:uuid:1111)<$digest><$secret><$token>&/&/"alicesecret"
+	+!:uuid:9999[$msg]!:uuid:1234/$is()/(+!:uuid:9999)
+	+!:uuid:9999[$msg]!:uuid:1234/$do/(+!:uuid:9999/+!:uuid:9999)$do
+	+!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
+	(+!:uuid:9999[$msg]!:uuid:1234$do/$set)(=alice)/$ref/(=!:uuid:1111)
+	(+!:uuid:9999[$msg]!:uuid:1234$do/$set)(=!:uuid:1111)/$is$ref/(=alice)
+	(+!:uuid:9999[$msg]!:uuid:1234$do/$do&<$digest><$secret><$token>)(=!:uuid:1111)<$digest><$secret><$token>&/&/"alicesecret"
 
 ### Testing the new messaging target
 
-The new messaging target then becomes available at the relative path **/users/[=]!:uuid:1111** and is initialized with a [[BootstrapInterceptor]]. It could be tested with a message like the following:
+The new messaging target then becomes available at the relative path **/users/=!:uuid:1111** and is initialized with a [[BootstrapInterceptor]]. It could be tested with a message like the following:
 
-	[=]!:uuid:1111[$msg]!1/$is()/([=]!:uuid:1111)
-	[=]!:uuid:1111[$msg]!1/$do/([=]!:uuid:1111/[=]!:uuid:1111)$do
-	[=]!:uuid:1111[$msg]!1$secret<$token>&/&/"alicesecret"
-	[=]!:uuid:1111[$msg]!1$do/$get/
+	=!:uuid:1111[$msg]!1/$is()/(=!:uuid:1111)
+	=!:uuid:1111[$msg]!1/$do/(=!:uuid:1111/=!:uuid:1111)$do
+	=!:uuid:1111[$msg]!1$secret<$token>&/&/"alicesecret"
+	=!:uuid:1111[$msg]!1$do/$get/
 
 ### Removing a messaging target from the registry
 
 An XDI client can also send an XDI message to remove a peer root from the registry graph, which effectively removes the corresponding messaging target:
 
-	[+]!:uuid:9999[$msg]!:uuid:1234/$is()/([+]!:uuid:9999)
-	[+]!:uuid:9999[$msg]!:uuid:1234/$do/([+]!:uuid:9999/[+]!:uuid:9999)$do
-	[+]!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
-	[+]!:uuid:9999[$msg]!:uuid:1234$do/$del/([=]!:uuid:1111)
-	[+]!:uuid:9999[$msg]!:uuid:1234$do/$del/(=alice)
+	+!:uuid:9999[$msg]!:uuid:1234/$is()/(+!:uuid:9999)
+	+!:uuid:9999[$msg]!:uuid:1234/$do/(+!:uuid:9999/+!:uuid:9999)$do
+	+!:uuid:9999[$msg]!:uuid:1234<$secret><$token>&/&/"cspsecret"
+	+!:uuid:9999[$msg]!:uuid:1234$do/$del/(=!:uuid:1111)
+	+!:uuid:9999[$msg]!:uuid:1234$do/$del/(=alice)
 
-After this, the messaging target at the relative path **/users/[=]!:uuid:1111** no longer exists, and the server would return an HTTP 404 error.
+After this, the messaging target at the relative path **/users/=!:uuid:1111** no longer exists, and the server would return an HTTP 404 error.
