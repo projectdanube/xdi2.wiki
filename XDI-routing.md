@@ -13,6 +13,8 @@ Through configuration, the XDI routing process can be influenced in various ways
 * "Catch-all" XDI routes can route XDI messages in a default way if all other XDI routes fail.
 * Besides influencing the XDI routing process itself, the contents of XDI messages may also be altered in various ways through the use of a [manipulator](manipulators), e.g. in order to automatically add signatures, override link contracts, etc.
 
+### Usage
+
 XDI routing can be used directly by XDI applications to send XDI messages to a target XDI peer root.
 
 XDI routing is also used internally by various components in XDI2, e.g.:
