@@ -2,7 +2,7 @@
 
 The input of XDI routing is an XDI peer root.
 
-The output of XDI routing is an instance of [[XDIClient]], which can be used to send XDI messages.
+The output of XDI routing is an instance of **XDIClient**, which can be used to send XDI messages.
 
 Through configuration, the XDI routing process can be influenced in various ways:
 
@@ -45,6 +45,28 @@ An **XDIClientRouter** represents the result of a routing process and encapsulat
 * The **XDILocalClientRoute** can instantiate an **XDILocalClient** to send XDI messages to a local XDI graph or messaging target.
 * The **XDIHttpClientRoute** can instantiate an **XDIHttpClient** to send XDI messages to an XDI HTTP endpoint.
 * The **XDIWebSocketClientRoute** can instantiate an **XDIWebSocketClient** to send XDI messages to an XDI WebSocket endpoint.
+
+### Example Configuration
+
+The following configuration sets up an ***XDIBasicAgent*** with a default list of ***XDIAgentRouter*** instances. With this configuration, an XDI message will be routed (in this order) to the XDI [[bootstrap graph]], to local [[messaging targets]], to currently open XDI WebSocket sessions, and finally, to XDI HTTP endpoint using [[XDI discovery]]:
+
+	<bean id="XdiAgent" class="xdi2.agent.impl.XDIBasicAgent">
+		<property name="agentRouters">
+			<util:list>
+				<bean class="xdi2.agent.routing.impl.bootstrap.XDIBootstrapLocalAgentRouter" />
+				<bean class="xdi2.agent.routing.impl.local.XDIMessagingTargetRegistryAgentRouter">
+					<property name="messagingTargetRegistry" ref="UriMessagingTargetRegistry" />
+				</bean>
+				<bean class="xdi2.agent.routing.impl.websocket.XDIWebSocketTransportAgentRouter">
+					<property name="webSocketTransport" ref="WebSocketTransport" />
+				</bean>
+				<bean class="xdi2.agent.routing.impl.http.XDIHttpDiscoveryAgentRouter">
+					<property name="xdiDiscoveryClient" ref="XdiDiscoveryClient" />
+				</bean>
+			</util:list>
+		</property>
+	</bean>
+
 
 ### Interfaces and Classes
 
