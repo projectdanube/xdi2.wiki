@@ -1,0 +1,1 @@
+![XDI2](http://projectdanube.github.com/xdi2/images/logo64.png)
