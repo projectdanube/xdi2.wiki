@@ -2,7 +2,7 @@
 
 The input of XDI routing is an XDI peer root.
 
-The output of XDI routing is an instance of ***XDIClient***, which can be used to send XDI messages.
+The output of XDI routing is an instance of [[XDIClient]], which can be used to send XDI messages.
 
 ### XDI routing configuration
 
