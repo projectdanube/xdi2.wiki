@@ -52,7 +52,7 @@ An ***XDIClientRouter*** represents the result of a routing process and encapsul
 
 ### Example Configuration
 
-The following configuration sets up an ***XDIBasicAgent*** with a default list of ***XDIAgentRouter*** instances. With this configuration, an XDI message will be routed (in this order) to the XDI [[bootstrap graph]], to local [[messaging targets]], to currently open XDI WebSocket sessions, and finally, to XDI HTTP endpoint using [[XDI discovery]]:
+The following configuration sets up an ***XDIBasicAgent*** with a default list of ***XDIAgentRouter*** instances. With this configuration, an XDI message will be routed (in this order) to the XDI [[bootstrap graph]], to local [[messaging targets]], to currently open XDI WebSocket sessions, and finally, to an XDI HTTP endpoint using [[XDI discovery]]:
 
 	<bean id="XdiAgent" class="xdi2.agent.impl.XDIBasicAgent">
 		<property name="agentRouters">
