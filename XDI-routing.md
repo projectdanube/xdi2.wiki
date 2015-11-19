@@ -1,8 +1,10 @@
-**XDI routing** fulfills a similar purpose as routing in an IP network. Given a target XDI peer root such as ***(+!:uuid:0000)***, XDI routing can determine the best way to send XDI messages to this target.
+***XDI routing*** fulfills a similar purpose as routing in an IP network. Given a target XDI peer root such as **(+!:uuid:0000)**, XDI routing can determine the best way to send XDI messages to this target.
 
 The input of XDI routing is an XDI peer root.
 
-The output of XDI routing is an instance of **XDIClient**, which can be used to send XDI messages.
+The output of XDI routing is an instance of ***XDIClient***, which can be used to send XDI messages.
+
+### XDI routing configuration
 
 Through configuration, the XDI routing process can be influenced in various ways:
 
@@ -15,36 +17,36 @@ XDI routing can be used directly by XDI applications to send XDI messages to a t
 
 XDI routing is also used internally by various components in XDI2, e.g.:
 
-* The **ConnectInterceptor** uses XDI routing to obtain link contract templates that are the object of a **$connect** operation.
-* The **SendInterceptor** uses XDI routing to route nested messages of a **$send** operation to their target.
-* The **BasicPushGateway** uses XDI routing to deliver **$push** notifications to the requesting authority of a push link contract.
-* The **RoutingInterceptor** uses XDI routing to forward XDI messages received by a [messaging target](messaging targets).
+* The [[ConnectInterceptor]] uses XDI routing to obtain link contract templates that are the object of a **$connect** operation.
+* The [[SendInterceptor]] uses XDI routing to route nested messages of a **$send** operation to their target.
+* The [[BasicPushGateway]] uses XDI routing to deliver **$push** notifications to the requesting authority of a push link contract.
+* The [[RoutingInterceptor]] uses XDI routing to forward XDI messages received by a [messaging target](messaging targets).
 
 ### XDIAgent
 
-The **XDIAgent** interface and its default **XDIBasicAgent** implementation are the starting point of XDI routing. They use a configurable list of **XDIAgentRouter** instances to find routes for a target XDI peer root.
+The ***XDIAgent*** interface and its default ***XDIBasicAgent*** implementation are the starting point of XDI routing. They use a configurable list of ***XDIAgentRouter*** instances to find routes for a target XDI peer root.
 
 ### XDIAgentRouter
 
-An **XDIAgentRouter** represents a specific way of finding a route for a target XDI peer root:
+An ***XDIAgentRouter*** represents a specific way of finding a route for a target XDI peer root:
 
-* The **XDIHttpDiscoveryAgentRouter** uses [[XDI discovery]] to find a route to an XDI HTTP endpoint.
-* The **XDIHttpAgentRouter** can route to a single static XDI HTTP endpoint.
-* The **XDIWebSocketDiscoveryAgentRouter** uses [[XDI discovery]] to find a route to an XDI WebSocket endpoint.
-* The **XDIWebSocketAgentRouter** can route to a single static XDI WebSocket endpoint.
-* The **XDIWebSocketTransportAgentRouter** can route to a XDI WebSocket session that is currently open on a server.
-* The **XDILocalAgentRouter** can route to a static local XDI [[graph]] or [messaging target](messaging targets).
-* The **XDIBootstrapLocalAgentRouter** can route to the well-known static local XDI [[bootstrap graph]].
-* The **XDIMessagingTargetRegistryRouter** can route to a local [messaging target](messaging targets) that is registered in a server's [[messaging target registry]].
-* The **XDIStaticAgentRouter** can route to a static target.
+* The ***XDIHttpDiscoveryAgentRouter*** uses [[XDI discovery]] to find a route to an XDI HTTP endpoint.
+* The ***XDIHttpAgentRouter*** can route to a single static XDI HTTP endpoint.
+* The ***XDIWebSocketDiscoveryAgentRouter*** uses [[XDI discovery]] to find a route to an XDI WebSocket endpoint.
+* The ***XDIWebSocketAgentRouter*** can route to a single static XDI WebSocket endpoint.
+* The ***XDIWebSocketTransportAgentRouter*** can route to a XDI WebSocket session that is currently open on a server.
+* The ***XDILocalAgentRouter*** can route to a static local XDI [[graph]] or [messaging target](messaging targets).
+* The ***XDIBootstrapLocalAgentRouter*** can route to the well-known static local XDI [[bootstrap graph]].
+* The ***XDIMessagingTargetRegistryRouter*** can route to a local [messaging target](messaging targets) that is registered in a server's [[messaging target registry]].
+* The ***XDIStaticAgentRouter*** can route to a static target.
 
 ### XDIClientRoute
 
-An **XDIClientRouter** represents the result of a routing process and encapsulates the information necessary to instantiate an **XDIClient**, which can be used to send XDI messages.
+An ***XDIClientRouter*** represents the result of a routing process and encapsulates the information necessary to instantiate an [[XDIClient]], which can be used to send XDI messages.
 
-* The **XDILocalClientRoute** can instantiate an **XDILocalClient** to send XDI messages to a local XDI graph or messaging target.
-* The **XDIHttpClientRoute** can instantiate an **XDIHttpClient** to send XDI messages to an XDI HTTP endpoint.
-* The **XDIWebSocketClientRoute** can instantiate an **XDIWebSocketClient** to send XDI messages to an XDI WebSocket endpoint.
+* The ***XDILocalClientRoute*** can instantiate an [[XDILocalClient]] to send XDI messages to a local XDI graph or messaging target.
+* The ***XDIHttpClientRoute*** can instantiate an [[XDIHttpClient]] to send XDI messages to an XDI HTTP endpoint.
+* The ***XDIWebSocketClientRoute*** can instantiate an [[XDIWebSocketClient]] to send XDI messages to an XDI WebSocket endpoint.
 
 ### Example Configuration
 
