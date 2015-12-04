@@ -1,4 +1,4 @@
-This [[interceptor|interceptors]] can initialize an empty XDI graph with basic bootstrapping data, such as the graph owner's XDI authority, or initial link contracts.
+This [[interceptor|interceptors]] can initialize an empty XDI graph with basic bootstrapping data, such as the graph owner's XDI authority, service endpoints, or initial link contracts.
 
 ### Interfaces and Classes
 
