@@ -9,7 +9,7 @@ Join us to discuss the ongoing development of the XDI2 codebase and applications
 
 ## Meeting Information
 
-The call is held weekly on **Thursdays at 4pm US Eastern Time**.
+The call is held weekly on **Thursdays at noon Eastern Time**.
 
 	Join from PC, Mac, iOS or Android: https://zoom.us/j/7077077007
 
