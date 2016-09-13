@@ -39,7 +39,7 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 
 ### Branches
 
-Note that there is a special branch called [permissive-license](https://github.com/projectdanube/xdi2/tree/permissive-license). The purpose of this branch is not dedicated to any single specific feature, but to advance a version of XDI2 that is available under the permissive MIT license. Also see https://xdi2.org/license.html for more information.
+Note that there is a special branch called [permissive-license](https://github.com/projectdanube/xdi2/tree/permissive-license). This branch is not dedicated to any single specific feature, but to advancing a version of XDI2 that is available under the permissive MIT license. Also see https://xdi2.org/license.html for more information.
 
 | Information | Code | Status |
 | ----------- | ---- | ------ |
