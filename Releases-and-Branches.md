@@ -39,6 +39,8 @@ Note that releases up to 0.6 did not yet have formal release notes or issue trac
 
 ### Branches
 
+Note that there is a special branch called [permissive-license](https://github.com/projectdanube/xdi2/wiki/permissive-license). The purpose of this branch is not dedicated to any single specific feature, but to advance a version of XDI2 that is available under the permissive MIT license. Also see https://xdi2.org/license.html for more information.
+
 | Information | Code | Status |
 | ----------- | ---- | ------ |
 | [great-symbol-shift](https://github.com/projectdanube/xdi2/wiki/great-symbol-shift) | [great-symbol-shift](https://github.com/projectdanube/xdi2/tree/great-symbol-shift) | Merged per [946b5c8](https://github.com/projectdanube/xdi2/commit/946b5c8f8d5e2eb94bfd701ce73a4969012cfa9d) on 4th Apr 2014 after [snapshot-0.2-pre-symbol-shift](https://github.com/projectdanube/xdi2/releases/tag/snapshot-0.2-pre-symbol-shift).
