@@ -1,5 +1,6 @@
 Known default HTTP ports of various XDI2 (and -related) projects.
 
+```
 8080: xdi2-server-standalone / xdi2-server-war / xdi2-webtools
 11110: danube-desktop
 11120: danube-clouds-desktop
@@ -48,3 +49,4 @@ Known default HTTP ports of various XDI2 (and -related) projects.
 7204: aeternam-xdi-db
 7205: aeternam-xdi-scnf
 7301: aevatar_server
+```
