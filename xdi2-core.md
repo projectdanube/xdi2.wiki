@@ -12,10 +12,10 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 ### Quickstart
 
 	Graph graph = MemoryGraphFactory.getInstance().openGraph();
-	graph.setStatement(XDIStatement.create("=markus<#email>&/&/\"markus@projectdanube.org\""));
+	graph.setStatement(XDIStatement.create("=markus<#email>/&/\"markus@danubetech.com\""));
 	graph.setStatement(XDIStatement.create("=markus/#friend/=animesh"));
 	
-	System.out.println(graph.toString("XDI/JSON", null));
+	System.out.println(graph.toString("JXD", null));
 
 ### Tutorials
 
