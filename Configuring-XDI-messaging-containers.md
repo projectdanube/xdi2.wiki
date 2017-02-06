@@ -1,4 +1,4 @@
-The [[xdi2-transport-http]] component uses its [[configuration files]] to configure XDI [[messaging containers]].
+The [[xdi2-server]] component uses its [[configuration files]] to configure XDI [[messaging containers]].
 
 ## Spring Beans
 
