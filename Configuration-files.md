@@ -4,7 +4,7 @@ The XDI2 server uses the following configuration files:
 
 This is the main configuration file of the XDI2 server.
 
-Its purpose is to "mount" [[messaging targets]] and [[messaging target factories]] at the specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
+Its purpose is to "mount" [[messaging containers]] and [[messaging container factories]] at the specified URLs, where they are exposed as XDI endpoints that can receive and process incoming XDI messages.
 
 Its basic structure is as follows:
 
@@ -15,10 +15,10 @@ Its basic structure is as follows:
 
 		<!-- XDI ENDPOINT REGISTRY AND TRANSPORT -->
 	
-		<bean id="UriMessagingTargetRegistry" class="xdi2.transport.registry.impl.uri.UriMessagingTargetRegistry" init-method="init" destroy-method="shutdown" />
+		<bean id="UriMessagingContainerRegistry" class="xdi2.transport.registry.impl.uri.UriMessagingContainerRegistry" init-method="init" destroy-method="shutdown" />
 	
 		<bean id="HttpTransport" class="xdi2.transport.impl.http.HttpTransport" init-method="init" destroy-method="shutdown">
-			<property name="uriMessagingTargetRegistry" ref="UriMessagingTargetRegistry" />
+			<property name="uriMessagingContainerRegistry" ref="UriMessagingContainerRegistry" />
 			<property name="interceptors">
 				<util:list>
 					<bean class="xdi2.transport.impl.http.interceptor.impl.DebugHttpTransportInterceptor" />
@@ -28,7 +28,7 @@ Its basic structure is as follows:
 		</bean>
 	
 		<bean id="WebSocketTransport" class="xdi2.transport.impl.websocket.WebSocketTransport" init-method="init" destroy-method="shutdown">
-			<property name="uriMessagingTargetRegistry" ref="UriMessagingTargetRegistry" />
+			<property name="uriMessagingContainerRegistry" ref="UriMessagingContainerRegistry" />
 			<property name="endpointPath" value="/xdi/" />
 		</bean>
 	
@@ -47,8 +47,8 @@ Its basic structure is as follows:
 	</beans>
 
 For more information, see:
-* [[Configuring XDI messaging targets]]
-* [[Configuring XDI messaging target factories]]
+* [[Configuring XDI messaging containers]]
+* [[Configuring XDI messaging container factories]]
 
 ## WEB-INF/web.xml
 
