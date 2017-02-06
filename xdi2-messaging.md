@@ -2,26 +2,7 @@ Implementation of XDI messaging [.jar]
 
 ### Topics
 
-* [[Implementation of XDI messaging]]
-* [[Messaging containers]]
-  * [[GraphMessagingContainer]]
-* [[Contributors]]
-  * [[GenerateDigestSecretTokenContributor]]
-  * [[GenerateKeyContributor]]
-  * [[ProxyContributor]]
-* [[Interceptors]]
-  * [[BootstrapInterceptor]]
-  * [[ReadOnlyInterceptor]]
-  * [[FromInterceptor]]
-  * [[ToInterceptor]]
-  * [[VariablesInterceptor]]
-  * [[RefInterceptor]]
-  * [[AuthenticationSecretTokenInterceptor]]
-  * [[AuthenticationSignatureInterceptor]]
-  * [[LinkContractInterceptor]]
-  * [[MessagePolicyInterceptor]]
-  * [[LiteralEncryptionInterceptor]]
-* [[Error handling]]
+* [[Introduction to XDI messaging]]
 
 ### Maven Dependency
 
