@@ -19,7 +19,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 
 ### Tutorials
 
-* [[Implementation of the XDI graph model]]
+* [[Introduction to the XDI graph model]]
 * [[How to (de-)serialize XDI graphs]]
 * [[Available graph stores]]
 * [[How to work with dictionaries]]
