@@ -1,4 +1,4 @@
-Messaging containers are an important concept of the [[xdi2-messaging-container]] and [[xdi2-transport]] components. They are the primary mechanism for providing the data behind an XDI endpoint, and they are responsible for executing messages and producing message results.
+Messaging containers are an important concept of the [[xdi2-messaging-container]] and [[xdi2-transport]] components. They are the primary mechanism for operating on data behind an XDI endpoint, and they are responsible for executing messages and producing message results.
 
 A messaging container can be mounted by the [[endpoint registry]] of the [[xdi2-transport-http]] component and exposed as an XDI endpoint that can receive and process XDI messages.
 
