@@ -1,5 +1,15 @@
 An XDI client that can send messages to an XDI endpoint, including discovery [.jar] 
 
+### Topics
+
+* [[Sending XDI messages to an XDI endpoint]]
+* [[XDI discovery]]
+* [[Discovering cloud names]]
+* [[Authenticating to an XDI endpoint]]
+* [[Retrieving a private key from an XDI endpoint]]
+* [[Applying XDI messages to a local XDI graph]]
+* [[XDI routing]]
+
 ### Maven Dependency
 
 	<dependency>
@@ -15,16 +25,6 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 	
 	ContextNode context = xdi.get(XDIAddress.create("=markus<#email>&"), null);
 	System.out.println(context.getLiteral().getLiteralDataString());
-
-### Topics
-
-* [[Sending XDI messages to an XDI endpoint]]
-* [[XDI discovery]]
-* [[Discovering cloud names]]
-* [[Authenticating to an XDI endpoint]]
-* [[Retrieving a private key from an XDI endpoint]]
-* [[Applying XDI messages to a local XDI graph]]
-* [[XDI routing]]
 
 ### Examples
 
