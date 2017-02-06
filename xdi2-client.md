@@ -16,7 +16,7 @@ An XDI client that can send messages to an XDI endpoint, including discovery [.j
 	ContextNode context = xdi.get(XDIAddress.create("=markus<#email>&"), null);
 	System.out.println(context.getLiteral().getLiteralDataString());
 
-### Tutorials
+### Topics
 
 * [[Sending XDI messages to an XDI endpoint]]
 * [[XDI discovery]]
