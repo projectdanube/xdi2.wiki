@@ -17,7 +17,7 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 	
 	System.out.println(graph.toString("JXD", null));
 
-### Tutorials
+### Topics
 
 * [[Introduction to the XDI graph model]]
 * [[How to (de-)serialize XDI graphs]]
