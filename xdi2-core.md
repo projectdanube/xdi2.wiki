@@ -1,5 +1,19 @@
 Implementation of the XDI graph model and several higher-level features [.jar]
 
+### Topics
+
+* [[Introduction to the XDI graph model]]
+* [[How to (de-)serialize XDI graphs]]
+* [[Available graph stores]]
+* [[How to work with dictionaries]]
+* [[How to work with literal data types]]
+* [[How to work with link contracts and policies]]
+
+### Components
+
+* [[XDI2 plugins]]
+* [[XDI2 parsers]]
+
 ### Maven Dependency
 
 	<dependency>
@@ -16,20 +30,6 @@ Implementation of the XDI graph model and several higher-level features [.jar]
 	graph.setStatement(XDIStatement.create("=markus/#friend/=animesh"));
 	
 	System.out.println(graph.toString("JXD", null));
-
-### Topics
-
-* [[Introduction to the XDI graph model]]
-* [[How to (de-)serialize XDI graphs]]
-* [[Available graph stores]]
-* [[How to work with dictionaries]]
-* [[How to work with literal data types]]
-* [[How to work with link contracts and policies]]
-
-### Components
-
-* [[XDI2 plugins]]
-* [[XDI2 parsers]]
 
 ### Examples
 
