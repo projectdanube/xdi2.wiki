@@ -1,4 +1,4 @@
-This [Messaging containers](messaging container) can expose a native XDI graph from the [[xdi2-core]] component at an XDI endpoint.
+This [messaging container](Messaging containers) can expose a native XDI graph from the [[xdi2-core]] component at an XDI endpoint.
 
 ### Interfaces and Classes
 
