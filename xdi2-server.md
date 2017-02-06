@@ -2,24 +2,6 @@ The XDI server that provides the HTTP and WebSocket transport. See [[xdi2-transp
 
 A public deployment of the XDI2 server is available at https://server.xdi2.org/xdi/.
 
-### Maven Dependency
-
-	<dependency>
-		<groupId>xdi2</groupId>
-		<artifactId>xdi2-server</artifactId>
-		<version>${xdi2-version}</version>
-		<scope>compile</scope>
-	</dependency>
-
-### Quickstart
-
-    cd server-war
-    mvn jetty:run
-
-Then go to:
-
-    http://localhost:8080/
-
 ### Topics
 
 * [[Startup and shutdown]]
@@ -38,6 +20,24 @@ Then go to:
   * [[StatusHttpTransportInterceptor]]
   * [[RedirectHttpTransportInterceptor]]
   * [[XriResolutionHttpTransportInterceptor]]
+
+### Maven Dependency
+
+	<dependency>
+		<groupId>xdi2</groupId>
+		<artifactId>xdi2-server</artifactId>
+		<version>${xdi2-version}</version>
+		<scope>compile</scope>
+	</dependency>
+
+### Quickstart
+
+    cd server-war
+    mvn jetty:run
+
+Then go to:
+
+    http://localhost:8080/
 
 ### Examples
 
