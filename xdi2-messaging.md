@@ -1,4 +1,4 @@
-Implementation of XDI messaging functionality [.jar] 
+Implementation of XDI messaging [.jar] 
 
 ### Topics
 
