@@ -1,0 +1,1 @@
+A transport that exposes XDI endpoints at URIs.
