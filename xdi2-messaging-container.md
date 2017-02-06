@@ -3,12 +3,7 @@ XDI containers that can be deployed in servers to respond to XDI messages [.jar]
 ### Topics
 
 * [[Introduction to XDI messaging containers]]
-* [[Messaging containers]]
   * [[GraphMessagingContainer]]
-* [[Contributors]]
-  * [[GenerateDigestSecretTokenContributor]]
-  * [[GenerateKeyContributor]]
-  * [[ProxyContributor]]
 * [[Interceptors]]
   * [[BootstrapInterceptor]]
   * [[ReadOnlyInterceptor]]
@@ -21,6 +16,10 @@ XDI containers that can be deployed in servers to respond to XDI messages [.jar]
   * [[LinkContractInterceptor]]
   * [[MessagePolicyInterceptor]]
   * [[LiteralEncryptionInterceptor]]
+* [[Contributors]]
+  * [[GenerateDigestSecretTokenContributor]]
+  * [[GenerateKeyContributor]]
+  * [[ProxyContributor]]
 * [[Error handling]]
 
 ### Maven Dependency
