@@ -1,10 +1,10 @@
-The [[xdi2-transport-http]] component uses its [[configuration files]] to configure XDI [[messaging targets]].
+The [[xdi2-transport-http]] component uses its [[configuration files]] to configure XDI [[messaging containers]].
 
 ## Spring Beans
 
-The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging targets.
+The [Java Spring Framework](http://www.springsource.org/) and its Inversion of Control principles are used to configure the messaging containers.
 
-Every Spring bean in the **applicationContext.xml** configuration file whose name starts with a slash ('/') is expected to be a messaging target. The bean name becomes the relative path at which the messaging target is "mounted" and exposed as an XDI endpoint that can receive and process incoming XDI messages.
+Every Spring bean in the **applicationContext.xml** configuration file whose name starts with a slash ('/') is expected to be a messaging container. The bean name becomes the relative path at which the messaging container is "mounted" and exposed as an XDI endpoint that can receive and process incoming XDI messages.
 
 Many important classes of the XDI2 library are compatible with the Spring bean mechanism, for example implementations of the **GraphFactory** and **Graph** interfaces of the [[xdi2-core]] component.
 
@@ -14,7 +14,7 @@ The simplest way to set up an XDI endpoint is as follows:
 
 1. Instantiate an implementation of the **GraphFactory** interface as a Spring bean.
 1. Use the **openGraph()** method of the **GraphFactory** bean to instantiate an implementation of the **Graph** interface.
-1. Instantiate the **GraphMessagingTarget** class and set its "graph" property to the **Graph** bean.
+1. Instantiate the **GraphMessagingContainer** class and set its "graph" property to the **Graph** bean.
 
 The following configuration sets up a simple XDI endpoint backed by an in-memory graph at the relative path **/mem-graph**.
 	
@@ -24,13 +24,13 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 
 	<bean id="graph1" factory-bean="graphfactory1" factory-method="openGraph" />
 
-	<bean name="/mem-graph" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
+	<bean name="/mem-graph" class="xdi2.messaging.container.impl.graph.GraphMessagingContainer">
 		<property name="graph" ref="graph1" />
 	</bean>
 
 ## A More Complex XDI Endpoint
 
-[[Messaging targets]] can be assigned [[interceptors]] and [[contributors]] in order to add specific functionality.
+[[Messaging containers]] can be assigned [[interceptors]] and [[contributors]] in order to add specific functionality.
 
 	<bean id="graphfactory4" class="xdi2.core.impl.memory.MemoryGraphFactory">
 	</bean>
@@ -39,11 +39,11 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 		<constructor-arg><value>(=!:uuid:1111)</value></constructor-arg>
 	</bean>
 
-	<bean name="/=alice" class="xdi2.messaging.target.impl.graph.GraphMessagingTarget">
+	<bean name="/=alice" class="xdi2.messaging.container.impl.graph.GraphMessagingContainer">
 		<property name="graph" ref="graph4" />
 		<property name="interceptors">
 			<util:list>
-				<bean class="xdi2.messaging.target.interceptor.impl.BootstrapInterceptor">
+				<bean class="xdi2.messaging.container.interceptor.impl.BootstrapInterceptor">
 					<property name="bootstrapOwner" value="=!:uuid:1111" />
 					<property name="bootstrapOwnerSynonyms">
 						<util:list>
@@ -68,11 +68,11 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 						</value>
 					</property>
 				</bean>
-				<bean class="xdi2.messaging.target.interceptor.impl.RefInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.ToInterceptor" />
-				<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
+				<bean class="xdi2.messaging.container.interceptor.impl.RefInterceptor" />
+				<bean class="xdi2.messaging.container.interceptor.impl.ToInterceptor" />
+				<bean class="xdi2.messaging.container.interceptor.impl.authentication.secrettoken.AuthenticationSecretTokenInterceptor">
 					<property name="secretTokenAuthenticator">
-						<bean class="xdi2.messaging.target.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
+						<bean class="xdi2.messaging.container.interceptor.impl.authentication.secrettoken.StaticSecretTokenAuthenticator">
 							<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 							<property name="localSaltAndDigestSecretTokens">
 								<util:map>
@@ -82,15 +82,15 @@ The following configuration sets up a simple XDI endpoint backed by an in-memory
 						</bean>
 					</property>
 				</bean>
-				<bean class="xdi2.messaging.target.interceptor.impl.linkcontract.LinkContractInterceptor" />
+				<bean class="xdi2.messaging.container.interceptor.impl.linkcontract.LinkContractInterceptor" />
 			</util:list>
 		</property>
 		<property name="contributors">
 			<util:list>
-				<bean class="xdi2.messaging.target.contributor.impl.digest.GenerateDigestSecretTokenContributor">
+				<bean class="xdi2.messaging.container.contributor.impl.digest.GenerateDigestSecretTokenContributor">
 					<property name="globalSalt" value="00000000-0000-0000-0000-000000000000" />
 				</bean>
-				<bean class="xdi2.messaging.target.contributor.impl.keygen.GenerateKeyContributor" />
+				<bean class="xdi2.messaging.container.contributor.impl.keygen.GenerateKeyContributor" />
 			</util:list>
 		</property>
 	</bean>
