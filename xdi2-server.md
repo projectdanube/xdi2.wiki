@@ -4,6 +4,8 @@ A public deployment of the XDI2 server is available at https://server.xdi2.org/x
 
 ### Topics
 
+* [[Messaging containers]]
+* [[Messaging container factories]]
 * [[Startup and shutdown]]
 * [[Configuration files]]
 * [[Configuring XDI messaging containers]]
