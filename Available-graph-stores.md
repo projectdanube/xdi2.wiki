@@ -23,10 +23,6 @@ Also see the [xdi2-redis](http://github.com/projectdanube/xdi2-redis/) project t
 
 Also see the [xdi2-mongodb](http://github.com/projectdanube/xdi2-mongodb/) project to use the [MongoDB](http://mongodb.org/) document database as graph store for XDI2.
 
-### Zephyr CloudStore [obsolete!]
-
-Also see the [xdi2-zephyr](http://github.com/projectdanube/xdi2-zephyr/) project to use the [Zephyr](http://github.com/airships/zephyr) CloudStore API as graph store for XDI2.
-
 ### Ideas for future graph stores
 
 * [Cassandra](http://cassandra.apache.org/) - Scalable, distributed key/value store
