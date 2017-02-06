@@ -19,7 +19,6 @@ A public deployment of the XDI2 server is available at https://server.xdi2.org/x
   * [[DebugHttpTransportInterceptor]]
   * [[StatusHttpTransportInterceptor]]
   * [[RedirectHttpTransportInterceptor]]
-  * [[XriResolutionHttpTransportInterceptor]]
 
 ### Maven Dependency
 
