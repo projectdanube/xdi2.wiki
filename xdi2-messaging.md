@@ -3,8 +3,8 @@ Implementation of XDI messaging functionality [.jar]
 ### Topics
 
 * [[Implementation of XDI messaging]]
-* [[Messaging targets]]
-  * [[GraphMessagingTarget]]
+* [[Messaging containers]]
+  * [[GraphMessagingContainer]]
 * [[Contributors]]
   * [[GenerateDigestSecretTokenContributor]]
   * [[GenerateKeyContributor]]
