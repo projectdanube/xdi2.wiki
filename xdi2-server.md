@@ -20,19 +20,19 @@ Then go to:
 
     http://localhost:8080/
 
-### Tutorials
+### Topics
 
 * [[Startup and shutdown]]
 * [[Configuration files]]
-* [[Configuring XDI messaging targets]]
-* [[Configuring XDI messaging target factories]]
+* [[Configuring XDI messaging containers]]
+* [[Configuring XDI messaging container factories]]
 * [[HTTP POST processing]]
 
 ### Components
 
-* [[Messaging target factories]]
-  * [[AnyGraphMessagingTargetFactory]]
-  * [[RegistryGraphMessagingTargetFactory]]
+* [[Messaging container factories]]
+  * [[AnyGraphMessagingContainerFactory]]
+  * [[RegistryGraphMessagingContainerFactory]]
 * [[Interceptors]]
   * [[DebugHttpTransportInterceptor]]
   * [[StatusHttpTransportInterceptor]]
