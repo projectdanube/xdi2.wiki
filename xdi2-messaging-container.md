@@ -2,7 +2,7 @@ XDI containers that can be deployed in servers to respond to XDI messages [.jar]
 
 ### Topics
 
-* [[Implementation of XDI messaging]]
+* [[Execution of XDI messages in a container]]
 * [[Messaging containers]]
   * [[GraphMessagingContainer]]
 * [[Contributors]]
