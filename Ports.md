@@ -50,4 +50,6 @@ Known default HTTP ports of various XDI2 (and -related) projects.
 7205: aeternam-xdi-scnf
 7301: aevatar_server
 7401: dime-people-finder
+7501: culedger-xdi-swirlds
+7502: culedger-xdi-swirlds-callcenter
 ```
