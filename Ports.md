@@ -30,6 +30,7 @@ Known default HTTP ports of various XDI2 (and -related) projects.
 9300: xdi2-selfhosted
 9301: xdi2-csp
 9400: xdi2-registry
+9501: xdi2-discovery-sovrin
 9801: xdi2-example-ec25519-server
 9802: xdi2-example-secp256k1-server
 9881: xdi2-example-advanced-server
