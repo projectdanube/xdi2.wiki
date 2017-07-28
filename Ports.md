@@ -20,6 +20,7 @@ Known default HTTP ports of various XDI2 (and -related) projects.
 9993: xdi2-ehcache
 9994: xdi2-ipfs
 9995: xdi2-tor
+9996: xdi2-bdb
 9110: xdi2-pixel
 9120: xdi2-oauth2
 9130: xdi2-filesys
