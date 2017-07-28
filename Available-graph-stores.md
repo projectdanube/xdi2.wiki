@@ -7,13 +7,15 @@ A [GraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/GraphFac
 * **[xdi2.core.impl.memory.MemoryGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/memory/MemoryGraphFactory.html)**: In-memory store
 * **[xdi2.core.impl.keyvalue.map.MapKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/map/MapKeyValueGraphFactory.html)**: Store based on Java's Map and Set interfaces
 * **[xdi2.core.impl.keyvalue.properties.PropertiesKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/properties/PropertiesKeyValueGraphFactory.html)**: Store based on .properties files
-* **[xdi2.core.impl.keyvalue.bdb.BDBKeyValueGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/keyvalue/bdb/BDBKeyValueGraphFactory.html)**: Berkeley DB based key/value store
 * **[xdi2.core.impl.json.memory.MemoryJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/memory/MemoryJSONGraphFactory.html)**: In-memory JSON storage
 * **[xdi2.core.impl.json.file.FileJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/file/FileJSONGraphFactory.html)**: File-based JSON storage
-* **[xdi2.core.impl.json.bdb.BDBJSONGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/json/bdb/BDBJSONGraphFactory.html)**: Berkeley DB based JSON storage
 * **[xdi2.core.impl.wrapped.file.FileWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/file/FileWrapperGraphFactory.html)**: XDI graph stored in a text file
 * **[xdi2.core.impl.wrapped.url.URLWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/url/URLWrapperGraphFactory.html)**: XDI graph stored at a URL
 * **[xdi2.core.impl.wrapped.classpath.ClasspathWrapperGraphFactory](http://projectdanube.github.com/xdi2/apidocs/xdi2/core/impl/wrapped/classpath/ClasspathWrapperGraphFactory.html)**: XDI graph stored at a Java classpath
+
+### BDB
+
+Also see the [xdi2-bdb](http://github.com/projectdanube/xdi2-bdb/) project to use the [Berkeley DB](https://www.oracle.com/database/berkeley-db/db.html) key/value store as graph store for XDI2.
 
 ### Redis
 
