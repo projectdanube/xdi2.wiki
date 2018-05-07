@@ -50,9 +50,9 @@ At the end, a **Graph** should be closed. Example:
 
 ### Class diagram
 
-![XDI2-CLASSES.png](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.png)
+![XDI2-CLASSES.png](https://raw.github.com/projectdanube/xdi2/master/resources/XDI2-CLASSES.png)
 
-Source: [XDI2-CLASSES.odg](https://raw.github.com/peacekeeper/xdi2/master/resources/XDI2-CLASSES.odg)
+Source: [XDI2-CLASSES.odg](https://raw.github.com/projectdanube/xdi2/master/resources/XDI2-CLASSES.odg)
 
 ### See also
 
